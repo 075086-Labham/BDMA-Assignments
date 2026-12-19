@@ -1,0 +1,450 @@
+{
+  "file": "06_problem2.json",
+  "generated_from": "assignment2/outputs/06_problem2.out",
+  "author": "Labham Jain (lj)",
+  "engine": "MongoDB 7.0.50 (mongosh)",
+  "note": "Real output of the script run; $date/$numberLong are Extended-JSON wrappers for ISODate/Long.",
+  "raw_output": [
+    "",
+    "===== P2-Q1 Population: Entire home/apt listings (no qc exclusions needed: host.listings_count and room_type have no flagged problems) =====",
+    "{",
+    "  all_listings: 69305,",
+    "  entire_home: 37212,",
+    "  entire_home_commercial: 7224",
+    "}",
+    "",
+    "===== P2-Q2 Commercial share by borough =====",
+    "[",
+    "  {",
+    "    entire_homes: 18248,",
+    "    commercial: 4825,",
+    "    borough: 'Manhattan',",
+    "    share_pct: 26.44",
+    "  },",
+    "  {",
+    "    entire_homes: 762,",
+    "    commercial: 158,",
+    "    borough: 'Bronx',",
+    "    share_pct: 20.73",
+    "  },",
+    "  {",
+    "    entire_homes: 340,",
+    "    commercial: 70,",
+    "    borough: 'Staten Island',",
+    "    share_pct: 20.59",
+    "  },",
+    "  {",
+    "    entire_homes: 3724,",
+    "    commercial: 651,",
+    "    borough: 'Queens',",
+    "    share_pct: 17.48",
+    "  },",
+    "  {",
+    "    entire_homes: 14138,",
+    "    commercial: 1520,",
+    "    borough: 'Brooklyn',",
+    "    share_pct: 10.75",
+    "  }",
+    "]",
+    "",
+    "===== P2-Q3 Top 10 neighbourhoods by commercial share (denominator >= 100 entire homes) with 95% margin of error =====",
+    "[",
+    "  {",
+    "    entire_homes: 699,",
+    "    commercial: 419,",
+    "    neighbourhood: 'Financial District',",
+    "    borough: 'Manhattan',",
+    "    share_pct: 59.9,",
+    "    margin_of_error_pp: 3.6",
+    "  },",
+    "  {",
+    "    entire_homes: 534,",
+    "    commercial: 308,",
+    "    neighbourhood: 'Murray Hill',",
+    "    borough: 'Manhattan',",
+    "    share_pct: 57.7,",
+    "    margin_of_error_pp: 4.2",
+    "  },",
+    "  {",
+    "    entire_homes: 203,",
+    "    commercial: 109,",
+    "    neighbourhood: 'Theater District',",
+    "    borough: 'Manhattan',",
+    "    share_pct: 53.7,",
+    "    margin_of_error_pp: 6.9",
+    "  },",
+    "  {",
+    "    entire_homes: 211,",
+    "    commercial: 107,",
+    "    neighbourhood: 'Flushing',",
+    "    borough: 'Queens',",
+    "    share_pct: 50.7,",
+    "    margin_of_error_pp: 6.7",
+    "  },",
+    "  {",
+    "    entire_homes: 1590,",
+    "    commercial: 790,",
+    "    neighbourhood: 'Midtown',",
+    "    borough: 'Manhattan',",
+    "    share_pct: 49.7,",
+    "    margin_of_error_pp: 2.5",
+    "  },",
+    "  {",
+    "    entire_homes: 135,",
+    "    commercial: 53,",
+    "    neighbourhood: 'Little Italy',",
+    "    borough: 'Manhattan',",
+    "    share_pct: 39.3,",
+    "    margin_of_error_pp: 8.2",
+    "  },",
+    "  {",
+    "    entire_homes: 488,",
+    "    commercial: 169,",
+    "    neighbourhood: 'Kips Bay',",
+    "    borough: 'Manhattan',",
+    "    share_pct: 34.6,",
+    "    margin_of_error_pp: 4.2",
+    "  },",
+    "  {",
+    "    entire_homes: 1709,",
+    "    commercial: 568,",
+    "    neighbourhood: \"Hell's Kitchen\",",
+    "    borough: 'Manhattan',",
+    "    share_pct: 33.2,",
+    "    margin_of_error_pp: 2.2",
+    "  },",
+    "  {",
+    "    entire_homes: 194,",
+    "    commercial: 63,",
+    "    neighbourhood: 'Tribeca',",
+    "    borough: 'Manhattan',",
+    "    share_pct: 32.5,",
+    "    margin_of_error_pp: 6.6",
+    "  },",
+    "  {",
+    "    entire_homes: 884,",
+    "    commercial: 282,",
+    "    neighbourhood: 'Lower East Side',",
+    "    borough: 'Manhattan',",
+    "    share_pct: 31.9,",
+    "    margin_of_error_pp: 3.1",
+    "  }",
+    "]",
+    "",
+    "===== P2-Q4 How many neighbourhoods qualify (>=100 entire homes), and how many were excluded by the threshold? =====",
+    "[",
+    "  {",
+    "    neighbourhoods_total: 232,",
+    "    qualifying_ge_100: 61,",
+    "    listings_in_excluded_neighbourhoods: 3679",
+    "  }",
+    "]",
+    "",
+    "===== P2-Q5 Sensitivity to the definition of \"commercial\" (host listings >= 2, 3, 5, 10) by borough =====",
+    "[",
+    "  {",
+    "    borough: 'Manhattan',",
+    "    entire_homes: 18248,",
+    "    pct_ge2: 33.7,",
+    "    pct_ge3: 26.4,",
+    "    pct_ge5: 21.8,",
+    "    pct_ge10: 18.3",
+    "  },",
+    "  {",
+    "    borough: 'Bronx',",
+    "    entire_homes: 762,",
+    "    pct_ge2: 32.9,",
+    "    pct_ge3: 20.7,",
+    "    pct_ge5: 8.9,",
+    "    pct_ge10: 3.9",
+    "  },",
+    "  {",
+    "    borough: 'Staten Island',",
+    "    entire_homes: 340,",
+    "    pct_ge2: 32.9,",
+    "    pct_ge3: 20.6,",
+    "    pct_ge5: 8.8,",
+    "    pct_ge10: 0.3",
+    "  },",
+    "  {",
+    "    borough: 'Queens',",
+    "    entire_homes: 3724,",
+    "    pct_ge2: 34,",
+    "    pct_ge3: 17.5,",
+    "    pct_ge5: 7.1,",
+    "    pct_ge10: 1.3",
+    "  },",
+    "  {",
+    "    borough: 'Brooklyn',",
+    "    entire_homes: 14138,",
+    "    pct_ge2: 25.2,",
+    "    pct_ge3: 10.8,",
+    "    pct_ge5: 3.9,",
+    "    pct_ge10: 1.6",
+    "  }",
+    "]",
+    "",
+    "===== P2-Q6 Share of ALL listings by room type that are commercial (context; $lookup to neighbourhoods reference table for a borough check) =====",
+    "[",
+    "  {",
+    "    listings: 115,",
+    "    commercial: 93,",
+    "    borough_mismatch: 0,",
+    "    room_type: 'Hotel room',",
+    "    share_pct: 80.87",
+    "  },",
+    "  {",
+    "    listings: 1470,",
+    "    commercial: 739,",
+    "    borough_mismatch: 0,",
+    "    room_type: 'Shared room',",
+    "    share_pct: 50.27",
+    "  },",
+    "  {",
+    "    listings: 30508,",
+    "    commercial: 9657,",
+    "    borough_mismatch: 0,",
+    "    room_type: 'Private room',",
+    "    share_pct: 31.65",
+    "  },",
+    "  {",
+    "    listings: 37212,",
+    "    commercial: 7224,",
+    "    borough_mismatch: 0,",
+    "    room_type: 'Entire home/apt',",
+    "    share_pct: 19.41",
+    "  }",
+    "]",
+    ""
+  ],
+  "sections": [
+    {
+      "title": "P2-Q1 Population: Entire home/apt listings (no qc exclusions needed: host.listings_count and room_type have no flagged problems)",
+      "items": [
+        {
+          "all_listings": 69305,
+          "entire_home": 37212,
+          "entire_home_commercial": 7224
+        }
+      ]
+    },
+    {
+      "title": "P2-Q2 Commercial share by borough",
+      "items": [
+        [
+          {
+            "entire_homes": 18248,
+            "commercial": 4825,
+            "borough": "Manhattan",
+            "share_pct": 26.44
+          },
+          {
+            "entire_homes": 762,
+            "commercial": 158,
+            "borough": "Bronx",
+            "share_pct": 20.73
+          },
+          {
+            "entire_homes": 340,
+            "commercial": 70,
+            "borough": "Staten Island",
+            "share_pct": 20.59
+          },
+          {
+            "entire_homes": 3724,
+            "commercial": 651,
+            "borough": "Queens",
+            "share_pct": 17.48
+          },
+          {
+            "entire_homes": 14138,
+            "commercial": 1520,
+            "borough": "Brooklyn",
+            "share_pct": 10.75
+          }
+        ]
+      ]
+    },
+    {
+      "title": "P2-Q3 Top 10 neighbourhoods by commercial share (denominator >= 100 entire homes) with 95% margin of error",
+      "items": [
+        [
+          {
+            "entire_homes": 699,
+            "commercial": 419,
+            "neighbourhood": "Financial District",
+            "borough": "Manhattan",
+            "share_pct": 59.9,
+            "margin_of_error_pp": 3.6
+          },
+          {
+            "entire_homes": 534,
+            "commercial": 308,
+            "neighbourhood": "Murray Hill",
+            "borough": "Manhattan",
+            "share_pct": 57.7,
+            "margin_of_error_pp": 4.2
+          },
+          {
+            "entire_homes": 203,
+            "commercial": 109,
+            "neighbourhood": "Theater District",
+            "borough": "Manhattan",
+            "share_pct": 53.7,
+            "margin_of_error_pp": 6.9
+          },
+          {
+            "entire_homes": 211,
+            "commercial": 107,
+            "neighbourhood": "Flushing",
+            "borough": "Queens",
+            "share_pct": 50.7,
+            "margin_of_error_pp": 6.7
+          },
+          {
+            "entire_homes": 1590,
+            "commercial": 790,
+            "neighbourhood": "Midtown",
+            "borough": "Manhattan",
+            "share_pct": 49.7,
+            "margin_of_error_pp": 2.5
+          },
+          {
+            "entire_homes": 135,
+            "commercial": 53,
+            "neighbourhood": "Little Italy",
+            "borough": "Manhattan",
+            "share_pct": 39.3,
+            "margin_of_error_pp": 8.2
+          },
+          {
+            "entire_homes": 488,
+            "commercial": 169,
+            "neighbourhood": "Kips Bay",
+            "borough": "Manhattan",
+            "share_pct": 34.6,
+            "margin_of_error_pp": 4.2
+          },
+          {
+            "entire_homes": 1709,
+            "commercial": 568,
+            "neighbourhood": "Hell's Kitchen",
+            "borough": "Manhattan",
+            "share_pct": 33.2,
+            "margin_of_error_pp": 2.2
+          },
+          {
+            "entire_homes": 194,
+            "commercial": 63,
+            "neighbourhood": "Tribeca",
+            "borough": "Manhattan",
+            "share_pct": 32.5,
+            "margin_of_error_pp": 6.6
+          },
+          {
+            "entire_homes": 884,
+            "commercial": 282,
+            "neighbourhood": "Lower East Side",
+            "borough": "Manhattan",
+            "share_pct": 31.9,
+            "margin_of_error_pp": 3.1
+          }
+        ]
+      ]
+    },
+    {
+      "title": "P2-Q4 How many neighbourhoods qualify (>=100 entire homes), and how many were excluded by the threshold?",
+      "items": [
+        [
+          {
+            "neighbourhoods_total": 232,
+            "qualifying_ge_100": 61,
+            "listings_in_excluded_neighbourhoods": 3679
+          }
+        ]
+      ]
+    },
+    {
+      "title": "P2-Q5 Sensitivity to the definition of \"commercial\" (host listings >= 2, 3, 5, 10) by borough",
+      "items": [
+        [
+          {
+            "borough": "Manhattan",
+            "entire_homes": 18248,
+            "pct_ge2": 33.7,
+            "pct_ge3": 26.4,
+            "pct_ge5": 21.8,
+            "pct_ge10": 18.3
+          },
+          {
+            "borough": "Bronx",
+            "entire_homes": 762,
+            "pct_ge2": 32.9,
+            "pct_ge3": 20.7,
+            "pct_ge5": 8.9,
+            "pct_ge10": 3.9
+          },
+          {
+            "borough": "Staten Island",
+            "entire_homes": 340,
+            "pct_ge2": 32.9,
+            "pct_ge3": 20.6,
+            "pct_ge5": 8.8,
+            "pct_ge10": 0.3
+          },
+          {
+            "borough": "Queens",
+            "entire_homes": 3724,
+            "pct_ge2": 34,
+            "pct_ge3": 17.5,
+            "pct_ge5": 7.1,
+            "pct_ge10": 1.3
+          },
+          {
+            "borough": "Brooklyn",
+            "entire_homes": 14138,
+            "pct_ge2": 25.2,
+            "pct_ge3": 10.8,
+            "pct_ge5": 3.9,
+            "pct_ge10": 1.6
+          }
+        ]
+      ]
+    },
+    {
+      "title": "P2-Q6 Share of ALL listings by room type that are commercial (context; $lookup to neighbourhoods reference table for a borough check)",
+      "items": [
+        [
+          {
+            "listings": 115,
+            "commercial": 93,
+            "borough_mismatch": 0,
+            "room_type": "Hotel room",
+            "share_pct": 80.87
+          },
+          {
+            "listings": 1470,
+            "commercial": 739,
+            "borough_mismatch": 0,
+            "room_type": "Shared room",
+            "share_pct": 50.27
+          },
+          {
+            "listings": 30508,
+            "commercial": 9657,
+            "borough_mismatch": 0,
+            "room_type": "Private room",
+            "share_pct": 31.65
+          },
+          {
+            "listings": 37212,
+            "commercial": 7224,
+            "borough_mismatch": 0,
+            "room_type": "Entire home/apt",
+            "share_pct": 19.41
+          }
+        ]
+      ]
+    }
+  ]
+}

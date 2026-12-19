@@ -1,0 +1,105 @@
+{
+  "file": "sample_document.json",
+  "generated_from": "assignment2/outputs/sample_document.out",
+  "author": "Labham Jain (lj)",
+  "engine": "MongoDB 7.0.50 (mongosh)",
+  "note": "Real output of the script run; $date/$numberLong are Extended-JSON wrappers for ISODate/Long.",
+  "raw_output": [
+    "{",
+    "  _id: 1001254,",
+    "  name: 'Clean & quiet apt home by the park',",
+    "  room_type: 'Private room',",
+    "  house_rules: \"Clean up and treat the home the way you'd like your home to be treated.  No smoking.\",",
+    "  listing_id: 1001254,",
+    "  construction_year: 2020,",
+    "  host: {",
+    "    host_id: Long('80014485718'),",
+    "    name: 'Madaline',",
+    "    identity_verified: false,",
+    "    listings_count: 6",
+    "  },",
+    "  location: {",
+    "    neighbourhood_group: 'Brooklyn',",
+    "    neighbourhood: 'Kensington',",
+    "    geo: {",
+    "      type: 'Point',",
+    "      coordinates: [",
+    "        -73.97237,",
+    "        40.64749",
+    "      ]",
+    "    }",
+    "  },",
+    "  booking: {",
+    "    instant_bookable: false,",
+    "    cancellation_policy: 'strict',",
+    "    minimum_nights: 10",
+    "  },",
+    "  pricing: {",
+    "    price: 966,",
+    "    service_fee: 193",
+    "  },",
+    "  reviews: {",
+    "    count: 9,",
+    "    last_review: ISODate('2021-10-19T00:00:00.000Z'),",
+    "    per_month: 0.21,",
+    "    rating: 4",
+    "  },",
+    "  availability_365: 286,",
+    "  qc_flags: []",
+    "}",
+    ""
+  ],
+  "sections": [
+    {
+      "title": null,
+      "items": [
+        {
+          "_id": 1001254,
+          "name": "Clean & quiet apt home by the park",
+          "room_type": "Private room",
+          "house_rules": "Clean up and treat the home the way you'd like your home to be treated.  No smoking.",
+          "listing_id": 1001254,
+          "construction_year": 2020,
+          "host": {
+            "host_id": {
+              "$numberLong": "80014485718"
+            },
+            "name": "Madaline",
+            "identity_verified": false,
+            "listings_count": 6
+          },
+          "location": {
+            "neighbourhood_group": "Brooklyn",
+            "neighbourhood": "Kensington",
+            "geo": {
+              "type": "Point",
+              "coordinates": [
+                -73.97237,
+                40.64749
+              ]
+            }
+          },
+          "booking": {
+            "instant_bookable": false,
+            "cancellation_policy": "strict",
+            "minimum_nights": 10
+          },
+          "pricing": {
+            "price": 966,
+            "service_fee": 193
+          },
+          "reviews": {
+            "count": 9,
+            "last_review": {
+              "$date": "2021-10-19T00:00:00.000Z"
+            },
+            "per_month": 0.21,
+            "rating": 4
+          },
+          "availability_365": 286,
+          "qc_flags": []
+        }
+      ]
+    }
+  ]
+}
