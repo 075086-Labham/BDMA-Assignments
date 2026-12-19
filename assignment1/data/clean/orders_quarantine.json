@@ -1,0 +1,2206 @@
+[
+ {
+  "order_id": "O01078",
+  "customer_id": "C9164",
+  "store_id": "S03",
+  "order_date": {
+   "$date": "2023-07-02T00:00:00.000Z"
+  },
+  "payment_method": "UPI",
+  "status": "Delivered",
+  "lines": [
+   {
+    "product_id": "P058",
+    "qty": 3,
+    "unit_price": 4462.55,
+    "line_total": 13387.65
+   }
+  ],
+  "order_total": 13387.65,
+  "quarantine_reasons": [
+   "unknown_customer"
+  ]
+ },
+ {
+  "order_id": "O00207",
+  "customer_id": "C0427",
+  "store_id": "S02",
+  "order_date": {
+   "$date": "2024-10-22T00:00:00.000Z"
+  },
+  "payment_method": "Card",
+  "status": "Delivered",
+  "lines": [
+   {
+    "product_id": "P013",
+    "qty": 1,
+    "unit_price": 51.25,
+    "line_total": 51.25
+   },
+   {
+    "product_id": "P971",
+    "qty": 1,
+    "unit_price": 2241.43,
+    "line_total": 2241.43
+   }
+  ],
+  "order_total": 2292.68,
+  "quarantine_reasons": [
+   "unknown_product"
+  ]
+ },
+ {
+  "order_id": "O01787",
+  "customer_id": "C0301",
+  "store_id": "S08",
+  "order_date": {
+   "$date": "2031-03-15T00:00:00.000Z"
+  },
+  "payment_method": "Cash",
+  "status": "Delivered",
+  "lines": [
+   {
+    "product_id": "P008",
+    "qty": 2,
+    "unit_price": 212.9,
+    "line_total": 425.8
+   }
+  ],
+  "order_total": 425.8,
+  "quarantine_reasons": [
+   "future_order_date"
+  ]
+ },
+ {
+  "order_id": "O01639",
+  "customer_id": "C9267",
+  "store_id": "S03",
+  "order_date": {
+   "$date": "2024-08-18T00:00:00.000Z"
+  },
+  "payment_method": "UPI",
+  "status": "Delivered",
+  "lines": [
+   {
+    "product_id": "P041",
+    "qty": 3,
+    "unit_price": 3624.33,
+    "line_total": 10872.99
+   },
+   {
+    "product_id": "P067",
+    "qty": 1,
+    "unit_price": 4280.02,
+    "line_total": 4280.02
+   },
+   {
+    "product_id": "P060",
+    "qty": 3,
+    "unit_price": 272.18,
+    "line_total": 816.54
+   }
+  ],
+  "order_total": 15969.55,
+  "quarantine_reasons": [
+   "unknown_customer"
+  ]
+ },
+ {
+  "order_id": "O01409",
+  "customer_id": "C9668",
+  "store_id": "S08",
+  "order_date": {
+   "$date": "2024-03-26T00:00:00.000Z"
+  },
+  "payment_method": "UPI",
+  "status": "Delivered",
+  "lines": [
+   {
+    "product_id": "P059",
+    "qty": 0,
+    "unit_price": 2874.68,
+    "line_total": 2874.68
+   }
+  ],
+  "order_total": 2874.68,
+  "quarantine_reasons": [
+   "unknown_customer",
+   "non_positive_qty"
+  ]
+ },
+ {
+  "order_id": "O02512",
+  "customer_id": "C0092",
+  "store_id": "S01",
+  "order_date": {
+   "$date": "2031-03-15T00:00:00.000Z"
+  },
+  "payment_method": "UPI",
+  "status": "Delivered",
+  "lines": [
+   {
+    "product_id": "P082",
+    "qty": 2,
+    "unit_price": 2440.18,
+    "line_total": 4880.36
+   },
+   {
+    "product_id": "P001",
+    "qty": 4,
+    "unit_price": 325.38,
+    "line_total": 1301.52
+   }
+  ],
+  "order_total": 6181.88,
+  "quarantine_reasons": [
+   "future_order_date"
+  ]
+ },
+ {
+  "order_id": "O02884",
+  "customer_id": "C0442",
+  "store_id": "S04",
+  "order_date": {
+   "$date": "2023-06-16T00:00:00.000Z"
+  },
+  "payment_method": "UPI",
+  "status": "Delivered",
+  "lines": [
+   {
+    "product_id": "P019",
+    "qty": 3,
+    "unit_price": 191.78,
+    "line_total": 575.34
+   },
+   {
+    "product_id": "P955",
+    "qty": 4,
+    "unit_price": 42.2,
+    "line_total": 168.8
+   }
+  ],
+  "order_total": 744.14,
+  "quarantine_reasons": [
+   "unknown_product"
+  ]
+ },
+ {
+  "order_id": "O01748",
+  "customer_id": "C9303",
+  "store_id": "S07",
+  "order_date": {
+   "$date": "2024-11-22T00:00:00.000Z"
+  },
+  "payment_method": "Cash",
+  "status": "Delivered",
+  "lines": [
+   {
+    "product_id": "P090",
+    "qty": 2,
+    "unit_price": 2533.07,
+    "line_total": 5066.14
+   },
+   {
+    "product_id": "P047",
+    "qty": 2,
+    "unit_price": 2359.01,
+    "line_total": 4718.02
+   }
+  ],
+  "order_total": 9784.16,
+  "quarantine_reasons": [
+   "unknown_customer"
+  ]
+ },
+ {
+  "order_id": "O02418",
+  "customer_id": "C0470",
+  "store_id": "S99",
+  "order_date": {
+   "$date": "2023-11-10T00:00:00.000Z"
+  },
+  "payment_method": "Wallet",
+  "status": "Delivered",
+  "lines": [
+   {
+    "product_id": "P071",
+    "qty": 1,
+    "unit_price": 4872.56,
+    "line_total": 4872.56
+   }
+  ],
+  "order_total": 4872.56,
+  "quarantine_reasons": [
+   "unknown_store"
+  ]
+ },
+ {
+  "order_id": "O02976",
+  "customer_id": "C0355",
+  "store_id": "S99",
+  "order_date": {
+   "$date": "2024-10-02T00:00:00.000Z"
+  },
+  "payment_method": "UPI",
+  "status": "Delivered",
+  "lines": [
+   {
+    "product_id": "P099",
+    "qty": 2,
+    "unit_price": 2291.38,
+    "line_total": 4582.76
+   },
+   {
+    "product_id": "P101",
+    "qty": 3,
+    "unit_price": 1835.89,
+    "line_total": 5507.67
+   }
+  ],
+  "order_total": 10090.43,
+  "quarantine_reasons": [
+   "unknown_store"
+  ]
+ },
+ {
+  "order_id": "O01430",
+  "customer_id": "C0309",
+  "store_id": "S07",
+  "order_date": {
+   "$date": "2023-01-29T00:00:00.000Z"
+  },
+  "payment_method": "Wallet",
+  "status": "Delivered",
+  "lines": [
+   {
+    "product_id": "P930",
+    "qty": 4,
+    "unit_price": 272.18,
+    "line_total": 1088.72
+   }
+  ],
+  "order_total": 1088.72,
+  "quarantine_reasons": [
+   "unknown_product"
+  ]
+ },
+ {
+  "order_id": "O00817",
+  "customer_id": "C9076",
+  "store_id": "S06",
+  "order_date": {
+   "$date": "2023-01-18T00:00:00.000Z"
+  },
+  "payment_method": "Wallet",
+  "status": "Delivered",
+  "lines": [
+   {
+    "product_id": "P029",
+    "qty": 3,
+    "unit_price": 33332.15,
+    "line_total": 99996.45
+   },
+   {
+    "product_id": "P026",
+    "qty": 2,
+    "unit_price": 41219.28,
+    "line_total": 82438.56
+   }
+  ],
+  "order_total": 182435.01,
+  "quarantine_reasons": [
+   "unknown_customer"
+  ]
+ },
+ {
+  "order_id": "O02942",
+  "customer_id": "C9316",
+  "store_id": "S07",
+  "order_date": {
+   "$date": "2023-10-21T00:00:00.000Z"
+  },
+  "payment_method": "Wallet",
+  "status": "Delivered",
+  "lines": [
+   {
+    "product_id": "P114",
+    "qty": 3,
+    "unit_price": 2459.15,
+    "line_total": 7377.45
+   }
+  ],
+  "order_total": 7377.45,
+  "quarantine_reasons": [
+   "unknown_customer"
+  ]
+ },
+ {
+  "order_id": "O02168",
+  "customer_id": "C0433",
+  "store_id": "S02",
+  "order_date": {
+   "$date": "2031-03-15T00:00:00.000Z"
+  },
+  "payment_method": "Card",
+  "status": "Delivered",
+  "lines": [
+   {
+    "product_id": "P062",
+    "qty": 2,
+    "unit_price": 2563.28,
+    "line_total": 5126.56
+   }
+  ],
+  "order_total": 5126.56,
+  "quarantine_reasons": [
+   "future_order_date"
+  ]
+ },
+ {
+  "order_id": "O01844",
+  "customer_id": "C0477",
+  "store_id": "S08",
+  "order_date": {
+   "$date": "2024-07-22T00:00:00.000Z"
+  },
+  "payment_method": "Cash",
+  "status": "Delivered",
+  "lines": [
+   {
+    "product_id": "P030",
+    "qty": 2,
+    "unit_price": 23839.22,
+    "line_total": 47678.44
+   },
+   {
+    "product_id": "P950",
+    "qty": 2,
+    "unit_price": 191.78,
+    "line_total": 383.56
+   }
+  ],
+  "order_total": 48062,
+  "quarantine_reasons": [
+   "unknown_product"
+  ]
+ },
+ {
+  "order_id": "O00245",
+  "customer_id": "C0018",
+  "store_id": "S02",
+  "order_date": {
+   "$date": "2024-01-16T00:00:00.000Z"
+  },
+  "payment_method": "UPI",
+  "status": "Delivered",
+  "lines": [
+   {
+    "product_id": "P038",
+    "qty": -1,
+    "unit_price": 51793.63,
+    "line_total": 103587.26
+   },
+   {
+    "product_id": "P049",
+    "qty": 2,
+    "unit_price": 372.33,
+    "line_total": 744.66
+   },
+   {
+    "product_id": "P101",
+    "qty": 2,
+    "unit_price": 1835.89,
+    "line_total": 3671.78
+   },
+   {
+    "product_id": "P093",
+    "qty": 1,
+    "unit_price": 765.01,
+    "line_total": 765.01
+   },
+   {
+    "product_id": "P016",
+    "qty": 1,
+    "unit_price": 176.15,
+    "line_total": 176.15
+   }
+  ],
+  "order_total": 108944.86,
+  "quarantine_reasons": [
+   "non_positive_qty"
+  ]
+ },
+ {
+  "order_id": "O02367",
+  "customer_id": "C0386",
+  "store_id": "S04",
+  "order_date": {
+   "$date": "2031-03-15T00:00:00.000Z"
+  },
+  "payment_method": "Wallet",
+  "status": "Delivered",
+  "lines": [
+   {
+    "product_id": "P085",
+    "qty": 1,
+    "unit_price": 2241.43,
+    "line_total": 2241.43
+   },
+   {
+    "product_id": "P017",
+    "qty": 3,
+    "unit_price": 47.28,
+    "line_total": 141.84
+   }
+  ],
+  "order_total": 2383.27,
+  "quarantine_reasons": [
+   "future_order_date"
+  ]
+ },
+ {
+  "order_id": "O01600",
+  "customer_id": "C0266",
+  "store_id": "S08",
+  "order_date": {
+   "$date": "2031-03-15T00:00:00.000Z"
+  },
+  "payment_method": "Wallet",
+  "status": "Delivered",
+  "lines": [
+   {
+    "product_id": "P002",
+    "qty": 2,
+    "unit_price": 137.87,
+    "line_total": 275.74
+   },
+   {
+    "product_id": "P044",
+    "qty": 3,
+    "unit_price": 2230.12,
+    "line_total": 6690.36
+   },
+   {
+    "product_id": "P105",
+    "qty": 4,
+    "unit_price": 2670.76,
+    "line_total": 10683.04
+   },
+   {
+    "product_id": "P088",
+    "qty": 3,
+    "unit_price": 521.5,
+    "line_total": 1564.5
+   }
+  ],
+  "order_total": 19213.64,
+  "quarantine_reasons": [
+   "future_order_date"
+  ]
+ },
+ {
+  "order_id": "O00393",
+  "customer_id": "C0481",
+  "store_id": "S06",
+  "order_date": {
+   "$date": "2023-04-18T00:00:00.000Z"
+  },
+  "payment_method": "Wallet",
+  "status": "Delivered",
+  "lines": [
+   {
+    "product_id": "P039",
+    "qty": 0,
+    "unit_price": 22237,
+    "line_total": 88948
+   }
+  ],
+  "order_total": 88948,
+  "quarantine_reasons": [
+   "non_positive_qty"
+  ]
+ },
+ {
+  "order_id": "O00739",
+  "customer_id": "C0344",
+  "store_id": "S99",
+  "order_date": {
+   "$date": "2023-04-20T00:00:00.000Z"
+  },
+  "payment_method": "Unknown",
+  "status": "Delivered",
+  "lines": [
+   {
+    "product_id": "P042",
+    "qty": 2,
+    "unit_price": 2629.78,
+    "line_total": 5259.56
+   },
+   {
+    "product_id": "P049",
+    "qty": 3,
+    "unit_price": 372.33,
+    "line_total": 1116.99
+   },
+   {
+    "product_id": "P011",
+    "qty": 2,
+    "unit_price": 80.47,
+    "line_total": 160.94
+   }
+  ],
+  "order_total": 6537.49,
+  "quarantine_reasons": [
+   "unknown_store"
+  ]
+ },
+ {
+  "order_id": "O00067",
+  "customer_id": "C0172",
+  "store_id": "S04",
+  "order_date": {
+   "$date": "2024-03-17T00:00:00.000Z"
+  },
+  "payment_method": "Cash",
+  "status": "Delivered",
+  "lines": [
+   {
+    "product_id": "P073",
+    "qty": -3,
+    "unit_price": 1403.45,
+    "line_total": 5613.8
+   },
+   {
+    "product_id": "P055",
+    "qty": 3,
+    "unit_price": 992.57,
+    "line_total": 2977.71
+   },
+   {
+    "product_id": "P051",
+    "qty": 4,
+    "unit_price": 1442.87,
+    "line_total": 5771.48
+   },
+   {
+    "product_id": "P117",
+    "qty": 2,
+    "unit_price": 2395.28,
+    "line_total": 4790.56
+   }
+  ],
+  "order_total": 19153.55,
+  "quarantine_reasons": [
+   "non_positive_qty"
+  ]
+ },
+ {
+  "order_id": "O00726",
+  "customer_id": "C0172",
+  "store_id": "S08",
+  "order_date": {
+   "$date": "2023-11-20T00:00:00.000Z"
+  },
+  "payment_method": "Cash",
+  "status": "Delivered",
+  "lines": [
+   {
+    "product_id": "P906",
+    "qty": 4,
+    "unit_price": 259.18,
+    "line_total": 1036.72
+   }
+  ],
+  "order_total": 1036.72,
+  "quarantine_reasons": [
+   "unknown_product"
+  ]
+ },
+ {
+  "order_id": "O01363",
+  "customer_id": "C0204",
+  "store_id": "S03",
+  "order_date": {
+   "$date": "2024-05-01T00:00:00.000Z"
+  },
+  "payment_method": "Card",
+  "status": "Returned",
+  "lines": [
+   {
+    "product_id": "P051",
+    "qty": 3,
+    "unit_price": 1442.87,
+    "line_total": 4328.61
+   },
+   {
+    "product_id": "P930",
+    "qty": 1,
+    "unit_price": 600.62,
+    "line_total": 600.62
+   },
+   {
+    "product_id": "P120",
+    "qty": 4,
+    "unit_price": 3217.66,
+    "line_total": 12870.64
+   }
+  ],
+  "order_total": 17799.87,
+  "quarantine_reasons": [
+   "unknown_product"
+  ]
+ },
+ {
+  "order_id": "O02044",
+  "customer_id": "C0223",
+  "store_id": "S01",
+  "order_date": {
+   "$date": "2031-03-15T00:00:00.000Z"
+  },
+  "payment_method": "Card",
+  "status": "Returned",
+  "lines": [
+   {
+    "product_id": "P103",
+    "qty": 3,
+    "unit_price": 452.54,
+    "line_total": 1357.62
+   },
+   {
+    "product_id": "P118",
+    "qty": 4,
+    "unit_price": 226.9,
+    "line_total": 907.6
+   },
+   {
+    "product_id": "P044",
+    "qty": 3,
+    "unit_price": 2230.12,
+    "line_total": 6690.36
+   },
+   {
+    "product_id": "P039",
+    "qty": 2,
+    "unit_price": 22237,
+    "line_total": 44474
+   }
+  ],
+  "order_total": 53429.58,
+  "quarantine_reasons": [
+   "future_order_date"
+  ]
+ },
+ {
+  "order_id": "O00722",
+  "customer_id": "C0065",
+  "store_id": "S99",
+  "order_date": {
+   "$date": "2023-02-03T00:00:00.000Z"
+  },
+  "payment_method": "UPI",
+  "status": "Delivered",
+  "lines": [
+   {
+    "product_id": "P032",
+    "qty": 1,
+    "unit_price": 49411.7,
+    "line_total": 49411.7
+   },
+   {
+    "product_id": "P111",
+    "qty": 3,
+    "unit_price": 1807.02,
+    "line_total": 5421.06
+   },
+   {
+    "product_id": "P053",
+    "qty": 4,
+    "unit_price": 641.3,
+    "line_total": 2565.2
+   },
+   {
+    "product_id": "P036",
+    "qty": 3,
+    "unit_price": 16283.52,
+    "line_total": 48850.56
+   },
+   {
+    "product_id": "P067",
+    "qty": 4,
+    "unit_price": 4280.02,
+    "line_total": 17120.08
+   }
+  ],
+  "order_total": 123368.6,
+  "quarantine_reasons": [
+   "unknown_store"
+  ]
+ },
+ {
+  "order_id": "O01877",
+  "customer_id": "C9555",
+  "store_id": "S08",
+  "order_date": {
+   "$date": "2023-09-11T00:00:00.000Z"
+  },
+  "payment_method": "Wallet",
+  "status": "Delivered",
+  "lines": [
+   {
+    "product_id": "P071",
+    "qty": 1,
+    "unit_price": 4872.56,
+    "line_total": 4872.56
+   },
+   {
+    "product_id": "P059",
+    "qty": 4,
+    "unit_price": 2874.68,
+    "line_total": 11498.72
+   }
+  ],
+  "order_total": 16371.28,
+  "quarantine_reasons": [
+   "unknown_customer"
+  ]
+ },
+ {
+  "order_id": "O02521",
+  "customer_id": "C0400",
+  "store_id": "S06",
+  "order_date": {
+   "$date": "2031-03-15T00:00:00.000Z"
+  },
+  "payment_method": "Card",
+  "status": "Delivered",
+  "lines": [
+   {
+    "product_id": "P105",
+    "qty": 3,
+    "unit_price": 2670.76,
+    "line_total": 8012.28
+   }
+  ],
+  "order_total": 8012.28,
+  "quarantine_reasons": [
+   "future_order_date"
+  ]
+ },
+ {
+  "order_id": "O00213",
+  "customer_id": "C0117",
+  "store_id": "S06",
+  "order_date": {
+   "$date": "2023-10-25T00:00:00.000Z"
+  },
+  "payment_method": "Card",
+  "status": "Delivered",
+  "lines": [
+   {
+    "product_id": "P070",
+    "qty": -1,
+    "unit_price": 646.24,
+    "line_total": 1938.72
+   },
+   {
+    "product_id": "P085",
+    "qty": 4,
+    "unit_price": 2241.43,
+    "line_total": 8965.72
+   }
+  ],
+  "order_total": 10904.44,
+  "quarantine_reasons": [
+   "non_positive_qty"
+  ]
+ },
+ {
+  "order_id": "O02042",
+  "customer_id": "C0335",
+  "store_id": "S99",
+  "order_date": {
+   "$date": "2024-06-06T00:00:00.000Z"
+  },
+  "payment_method": "Card",
+  "status": "Delivered",
+  "lines": [
+   {
+    "product_id": "P025",
+    "qty": 4,
+    "unit_price": 4564.99,
+    "line_total": 18259.96
+   },
+   {
+    "product_id": "P050",
+    "qty": 2,
+    "unit_price": 3685.18,
+    "line_total": 7370.36
+   },
+   {
+    "product_id": "P098",
+    "qty": 2,
+    "unit_price": 201.83,
+    "line_total": 403.66
+   },
+   {
+    "product_id": "P115",
+    "qty": 2,
+    "unit_price": 2134.77,
+    "line_total": 4269.54
+   }
+  ],
+  "order_total": 30303.52,
+  "quarantine_reasons": [
+   "unknown_store"
+  ]
+ },
+ {
+  "order_id": "O01614",
+  "customer_id": "C0047",
+  "store_id": "S08",
+  "order_date": {
+   "$date": "2024-08-20T00:00:00.000Z"
+  },
+  "payment_method": "Cash",
+  "status": "Delivered",
+  "lines": [
+   {
+    "product_id": "P092",
+    "qty": -1,
+    "unit_price": 2388.46,
+    "line_total": 2388.46
+   }
+  ],
+  "order_total": 2388.46,
+  "quarantine_reasons": [
+   "non_positive_qty"
+  ]
+ },
+ {
+  "order_id": "O00778",
+  "customer_id": "C0393",
+  "store_id": "S03",
+  "order_date": {
+   "$date": "2023-07-02T00:00:00.000Z"
+  },
+  "payment_method": "UPI",
+  "status": "Delivered",
+  "lines": [
+   {
+    "product_id": "P105",
+    "qty": 0,
+    "unit_price": 2670.76,
+    "line_total": 2670.76
+   },
+   {
+    "product_id": "P056",
+    "qty": 1,
+    "unit_price": 1092.45,
+    "line_total": 1092.45
+   },
+   {
+    "product_id": "P118",
+    "qty": 2,
+    "unit_price": 226.9,
+    "line_total": 453.8
+   }
+  ],
+  "order_total": 4217.01,
+  "quarantine_reasons": [
+   "non_positive_qty"
+  ]
+ },
+ {
+  "order_id": "O01796",
+  "customer_id": "C0340",
+  "store_id": "S03",
+  "order_date": {
+   "$date": "2031-03-15T00:00:00.000Z"
+  },
+  "payment_method": "Wallet",
+  "status": "Delivered",
+  "lines": [
+   {
+    "product_id": "P035",
+    "qty": 2,
+    "unit_price": 37431.73,
+    "line_total": 74863.46
+   },
+   {
+    "product_id": "P053",
+    "qty": 4,
+    "unit_price": 641.3,
+    "line_total": 2565.2
+   },
+   {
+    "product_id": "P010",
+    "qty": 2,
+    "unit_price": 57.69,
+    "line_total": 115.38
+   },
+   {
+    "product_id": "P035",
+    "qty": 3,
+    "unit_price": 37431.73,
+    "line_total": 112295.19
+   }
+  ],
+  "order_total": 189839.23,
+  "quarantine_reasons": [
+   "future_order_date"
+  ]
+ },
+ {
+  "order_id": "O01419",
+  "customer_id": "C9415",
+  "store_id": "S05",
+  "order_date": {
+   "$date": "2024-05-19T00:00:00.000Z"
+  },
+  "payment_method": "Card",
+  "status": "Delivered",
+  "lines": [
+   {
+    "product_id": "P107",
+    "qty": 2,
+    "unit_price": 3944.72,
+    "line_total": 7889.44
+   },
+   {
+    "product_id": "P082",
+    "qty": 2,
+    "unit_price": 2440.18,
+    "line_total": 4880.36
+   },
+   {
+    "product_id": "P024",
+    "qty": 3,
+    "unit_price": 22553.52,
+    "line_total": 67660.56
+   }
+  ],
+  "order_total": 80430.36,
+  "quarantine_reasons": [
+   "unknown_customer"
+  ]
+ },
+ {
+  "order_id": "O02617",
+  "customer_id": "C9946",
+  "store_id": "S06",
+  "order_date": {
+   "$date": "2024-11-16T00:00:00.000Z"
+  },
+  "payment_method": "Cash",
+  "status": "Delivered",
+  "lines": [
+   {
+    "product_id": "P039",
+    "qty": 3,
+    "unit_price": 22237,
+    "line_total": 66711
+   },
+   {
+    "product_id": "P027",
+    "qty": 3,
+    "unit_price": 48516.81,
+    "line_total": 145550.43
+   }
+  ],
+  "order_total": 212261.43,
+  "quarantine_reasons": [
+   "unknown_customer"
+  ]
+ },
+ {
+  "order_id": "O00270",
+  "customer_id": "C0025",
+  "store_id": "S02",
+  "order_date": {
+   "$date": "2024-04-12T00:00:00.000Z"
+  },
+  "payment_method": "UPI",
+  "status": "Delivered",
+  "lines": [
+   {
+    "product_id": "P068",
+    "qty": 3,
+    "unit_price": 7399.25,
+    "line_total": 22197.75
+   },
+   {
+    "product_id": "P909",
+    "qty": 3,
+    "unit_price": 19851.93,
+    "line_total": 59555.79
+   },
+   {
+    "product_id": "P001",
+    "qty": 4,
+    "unit_price": 325.38,
+    "line_total": 1301.52
+   }
+  ],
+  "order_total": 83055.06,
+  "quarantine_reasons": [
+   "unknown_product"
+  ]
+ },
+ {
+  "order_id": "O01152",
+  "customer_id": "C9924",
+  "store_id": "S03",
+  "order_date": {
+   "$date": "2023-10-09T00:00:00.000Z"
+  },
+  "payment_method": "Cash",
+  "status": "Delivered",
+  "lines": [
+   {
+    "product_id": "P054",
+    "qty": 1,
+    "unit_price": 2915.99,
+    "line_total": 2915.99
+   }
+  ],
+  "order_total": 2915.99,
+  "quarantine_reasons": [
+   "unknown_customer"
+  ]
+ },
+ {
+  "order_id": "O02108",
+  "customer_id": "C0296",
+  "store_id": "S03",
+  "order_date": {
+   "$date": "2031-03-15T00:00:00.000Z"
+  },
+  "payment_method": "Cash",
+  "status": "Cancelled",
+  "lines": [
+   {
+    "product_id": "P113",
+    "qty": -3,
+    "unit_price": 1913.67,
+    "line_total": 1913.67
+   }
+  ],
+  "order_total": 1913.67,
+  "quarantine_reasons": [
+   "future_order_date",
+   "non_positive_qty"
+  ]
+ },
+ {
+  "order_id": "O00634",
+  "customer_id": "C9120",
+  "store_id": "S08",
+  "order_date": {
+   "$date": "2023-02-06T00:00:00.000Z"
+  },
+  "payment_method": "Cash",
+  "status": "Delivered",
+  "lines": [
+   {
+    "product_id": "P059",
+    "qty": 4,
+    "unit_price": 2874.68,
+    "line_total": 11498.72
+   },
+   {
+    "product_id": "P105",
+    "qty": 1,
+    "unit_price": 2670.76,
+    "line_total": 2670.76
+   },
+   {
+    "product_id": "P003",
+    "qty": 2,
+    "unit_price": 197.51,
+    "line_total": 395.02
+   }
+  ],
+  "order_total": 14564.5,
+  "quarantine_reasons": [
+   "unknown_customer"
+  ]
+ },
+ {
+  "order_id": "O02509",
+  "customer_id": "C0204",
+  "store_id": "S03",
+  "order_date": {
+   "$date": "2023-12-18T00:00:00.000Z"
+  },
+  "payment_method": "UPI",
+  "status": "Cancelled",
+  "lines": [
+   {
+    "product_id": "P028",
+    "qty": -1,
+    "unit_price": 16864.07,
+    "line_total": 33728.14
+   },
+   {
+    "product_id": "P112",
+    "qty": 2,
+    "unit_price": 1580.4,
+    "line_total": 3160.8
+   },
+   {
+    "product_id": "P021",
+    "qty": 4,
+    "unit_price": 57377.64,
+    "line_total": 229510.56
+   },
+   {
+    "product_id": "P021",
+    "qty": 4,
+    "unit_price": 57377.64,
+    "line_total": 229510.56
+   }
+  ],
+  "order_total": 495910.06,
+  "quarantine_reasons": [
+   "non_positive_qty"
+  ]
+ },
+ {
+  "order_id": "O00328",
+  "customer_id": "C0498",
+  "store_id": "S99",
+  "order_date": {
+   "$date": "2023-02-19T00:00:00.000Z"
+  },
+  "payment_method": "Cash",
+  "status": "Delivered",
+  "lines": [
+   {
+    "product_id": "P019",
+    "qty": 1,
+    "unit_price": 191.78,
+    "line_total": 191.78
+   },
+   {
+    "product_id": "P090",
+    "qty": 2,
+    "unit_price": 2533.07,
+    "line_total": 5066.14
+   }
+  ],
+  "order_total": 5257.92,
+  "quarantine_reasons": [
+   "unknown_store"
+  ]
+ },
+ {
+  "order_id": "O00081",
+  "customer_id": "C0466",
+  "store_id": "S99",
+  "order_date": {
+   "$date": "2024-06-02T00:00:00.000Z"
+  },
+  "payment_method": "Card",
+  "status": "Delivered",
+  "lines": [
+   {
+    "product_id": "P104",
+    "qty": 1,
+    "unit_price": 2821.33,
+    "line_total": 2821.33
+   }
+  ],
+  "order_total": 2821.33,
+  "quarantine_reasons": [
+   "unknown_store"
+  ]
+ },
+ {
+  "order_id": "O01960",
+  "customer_id": "C0396",
+  "store_id": "S04",
+  "order_date": {
+   "$date": "2031-03-15T00:00:00.000Z"
+  },
+  "payment_method": "Card",
+  "status": "Delivered",
+  "lines": [
+   {
+    "product_id": "P038",
+    "qty": 2,
+    "unit_price": 51793.63,
+    "line_total": 103587.26
+   }
+  ],
+  "order_total": 103587.26,
+  "quarantine_reasons": [
+   "future_order_date"
+  ]
+ },
+ {
+  "order_id": "O02785",
+  "customer_id": "C0084",
+  "store_id": "S07",
+  "order_date": {
+   "$date": "2024-03-13T00:00:00.000Z"
+  },
+  "payment_method": "Card",
+  "status": "Delivered",
+  "lines": [
+   {
+    "product_id": "P070",
+    "qty": -1,
+    "unit_price": 646.24,
+    "line_total": 1292.48
+   }
+  ],
+  "order_total": 1292.48,
+  "quarantine_reasons": [
+   "non_positive_qty"
+  ]
+ },
+ {
+  "order_id": "O02500",
+  "customer_id": "C9592",
+  "store_id": "S08",
+  "order_date": {
+   "$date": "2024-06-15T00:00:00.000Z"
+  },
+  "payment_method": "Wallet",
+  "status": "Delivered",
+  "lines": [
+   {
+    "product_id": "P094",
+    "qty": 2,
+    "unit_price": 154.9,
+    "line_total": 309.8
+   },
+   {
+    "product_id": "P093",
+    "qty": 3,
+    "unit_price": 765.01,
+    "line_total": 2295.03
+   },
+   {
+    "product_id": "P093",
+    "qty": 3,
+    "unit_price": 765.01,
+    "line_total": 2295.03
+   },
+   {
+    "product_id": "P101",
+    "qty": 4,
+    "unit_price": 1835.89,
+    "line_total": 7343.56
+   }
+  ],
+  "order_total": 12243.42,
+  "quarantine_reasons": [
+   "unknown_customer"
+  ]
+ },
+ {
+  "order_id": "O02674",
+  "customer_id": "C0438",
+  "store_id": "S99",
+  "order_date": {
+   "$date": "2024-12-30T00:00:00.000Z"
+  },
+  "payment_method": "UPI",
+  "status": "Delivered",
+  "lines": [
+   {
+    "product_id": "P093",
+    "qty": 2,
+    "unit_price": 765.01,
+    "line_total": 1530.02
+   }
+  ],
+  "order_total": 1530.02,
+  "quarantine_reasons": [
+   "unknown_store"
+  ]
+ },
+ {
+  "order_id": "O01742",
+  "customer_id": "C0046",
+  "store_id": "S01",
+  "order_date": {
+   "$date": "2023-05-20T00:00:00.000Z"
+  },
+  "payment_method": "Card",
+  "status": "Delivered",
+  "lines": [
+   {
+    "product_id": "P958",
+    "qty": 1,
+    "unit_price": 16283.52,
+    "line_total": 16283.52
+   }
+  ],
+  "order_total": 16283.52,
+  "quarantine_reasons": [
+   "unknown_product"
+  ]
+ },
+ {
+  "order_id": "O01578",
+  "customer_id": "C9652",
+  "store_id": "S03",
+  "order_date": {
+   "$date": "2024-12-04T00:00:00.000Z"
+  },
+  "payment_method": "Wallet",
+  "status": "Delivered",
+  "lines": [
+   {
+    "product_id": "P002",
+    "qty": 4,
+    "unit_price": 137.87,
+    "line_total": 551.48
+   },
+   {
+    "product_id": "P087",
+    "qty": 2,
+    "unit_price": 365.38,
+    "line_total": 730.76
+   }
+  ],
+  "order_total": 1282.24,
+  "quarantine_reasons": [
+   "unknown_customer"
+  ]
+ },
+ {
+  "order_id": "O02324",
+  "customer_id": "C0095",
+  "store_id": "S07",
+  "order_date": {
+   "$date": "2023-07-10T00:00:00.000Z"
+  },
+  "payment_method": "Card",
+  "status": "Delivered",
+  "lines": [
+   {
+    "product_id": "P029",
+    "qty": 1,
+    "unit_price": 33332.15,
+    "line_total": 33332.15
+   },
+   {
+    "product_id": "P905",
+    "qty": 3,
+    "unit_price": 436.69,
+    "line_total": 1310.07
+   },
+   {
+    "product_id": "P100",
+    "qty": 3,
+    "unit_price": 1355.35,
+    "line_total": 4066.05
+   }
+  ],
+  "order_total": 38708.27,
+  "quarantine_reasons": [
+   "unknown_product"
+  ]
+ },
+ {
+  "order_id": "O02743",
+  "customer_id": "C9858",
+  "store_id": "S07",
+  "order_date": {
+   "$date": "2024-06-22T00:00:00.000Z"
+  },
+  "payment_method": "UPI",
+  "status": "Delivered",
+  "lines": [
+   {
+    "product_id": "P101",
+    "qty": 3,
+    "unit_price": 1835.89,
+    "line_total": 5507.67
+   }
+  ],
+  "order_total": 5507.67,
+  "quarantine_reasons": [
+   "unknown_customer"
+  ]
+ },
+ {
+  "order_id": "O00906",
+  "customer_id": "C9069",
+  "store_id": "S02",
+  "order_date": {
+   "$date": "2024-05-09T00:00:00.000Z"
+  },
+  "payment_method": "Wallet",
+  "status": "Delivered",
+  "lines": [
+   {
+    "product_id": "P039",
+    "qty": 1,
+    "unit_price": 22237,
+    "line_total": 22237
+   },
+   {
+    "product_id": "P033",
+    "qty": 2,
+    "unit_price": 57935.1,
+    "line_total": 115870.2
+   }
+  ],
+  "order_total": 138107.2,
+  "quarantine_reasons": [
+   "unknown_customer"
+  ]
+ },
+ {
+  "order_id": "O01383",
+  "customer_id": "C0033",
+  "store_id": "S05",
+  "order_date": {
+   "$date": "2024-09-21T00:00:00.000Z"
+  },
+  "payment_method": "Card",
+  "status": "Delivered",
+  "lines": [
+   {
+    "product_id": "P107",
+    "qty": 2,
+    "unit_price": 3944.72,
+    "line_total": 7889.44
+   },
+   {
+    "product_id": "P981",
+    "qty": 2,
+    "unit_price": 1580.4,
+    "line_total": 3160.8
+   }
+  ],
+  "order_total": 11050.24,
+  "quarantine_reasons": [
+   "unknown_product"
+  ]
+ },
+ {
+  "order_id": "O01527",
+  "customer_id": "C0200",
+  "store_id": "S05",
+  "order_date": {
+   "$date": "2023-05-22T00:00:00.000Z"
+  },
+  "payment_method": "Cash",
+  "status": "Delivered",
+  "lines": [
+   {
+    "product_id": "P064",
+    "qty": 3,
+    "unit_price": 11988.65,
+    "line_total": 35965.95
+   },
+   {
+    "product_id": "P920",
+    "qty": 3,
+    "unit_price": 8738.2,
+    "line_total": 26214.6
+   },
+   {
+    "product_id": "P074",
+    "qty": 3,
+    "unit_price": 10873.67,
+    "line_total": 32621.01
+   },
+   {
+    "product_id": "P001",
+    "qty": 4,
+    "unit_price": 325.38,
+    "line_total": 1301.52
+   }
+  ],
+  "order_total": 96103.08,
+  "quarantine_reasons": [
+   "unknown_product"
+  ]
+ },
+ {
+  "order_id": "O01281",
+  "customer_id": "C0262",
+  "store_id": "S01",
+  "order_date": {
+   "$date": "2024-02-26T00:00:00.000Z"
+  },
+  "payment_method": "Card",
+  "status": "Returned",
+  "lines": [
+   {
+    "product_id": "P088",
+    "qty": 0,
+    "unit_price": 521.5,
+    "line_total": 521.5
+   },
+   {
+    "product_id": "P049",
+    "qty": 1,
+    "unit_price": 372.33,
+    "line_total": 372.33
+   }
+  ],
+  "order_total": 893.83,
+  "quarantine_reasons": [
+   "non_positive_qty"
+  ]
+ },
+ {
+  "order_id": "O02105",
+  "customer_id": "C0064",
+  "store_id": "S06",
+  "order_date": {
+   "$date": "2024-03-08T00:00:00.000Z"
+  },
+  "payment_method": "Cash",
+  "status": "Delivered",
+  "lines": [
+   {
+    "product_id": "P012",
+    "qty": -3,
+    "unit_price": 42.2,
+    "line_total": 168.8
+   },
+   {
+    "product_id": "P081",
+    "qty": 2,
+    "unit_price": 2944.57,
+    "line_total": 5889.14
+   },
+   {
+    "product_id": "P026",
+    "qty": 2,
+    "unit_price": 41219.28,
+    "line_total": 82438.56
+   },
+   {
+    "product_id": "P028",
+    "qty": 1,
+    "unit_price": 16864.07,
+    "line_total": 16864.07
+   }
+  ],
+  "order_total": 105360.57,
+  "quarantine_reasons": [
+   "non_positive_qty"
+  ]
+ },
+ {
+  "order_id": "O01707",
+  "customer_id": "C9043",
+  "store_id": "S04",
+  "order_date": {
+   "$date": "2023-07-14T00:00:00.000Z"
+  },
+  "payment_method": "Card",
+  "status": "Delivered",
+  "lines": [
+   {
+    "product_id": "P106",
+    "qty": 2,
+    "unit_price": 1937.15,
+    "line_total": 3874.3
+   },
+   {
+    "product_id": "P087",
+    "qty": 1,
+    "unit_price": 365.38,
+    "line_total": 365.38
+   },
+   {
+    "product_id": "P084",
+    "qty": 1,
+    "unit_price": 436.69,
+    "line_total": 436.69
+   }
+  ],
+  "order_total": 4676.37,
+  "quarantine_reasons": [
+   "unknown_customer"
+  ]
+ },
+ {
+  "order_id": "O02173",
+  "customer_id": "C0308",
+  "store_id": "S05",
+  "order_date": {
+   "$date": "2023-09-25T00:00:00.000Z"
+  },
+  "payment_method": "Wallet",
+  "status": "Delivered",
+  "lines": [
+   {
+    "product_id": "P047",
+    "qty": -3,
+    "unit_price": 2359.01,
+    "line_total": 2359.01
+   },
+   {
+    "product_id": "P052",
+    "qty": 2,
+    "unit_price": 3502.3,
+    "line_total": 7004.6
+   }
+  ],
+  "order_total": 9363.61,
+  "quarantine_reasons": [
+   "non_positive_qty"
+  ]
+ },
+ {
+  "order_id": "O02745",
+  "customer_id": "C9254",
+  "store_id": "S01",
+  "order_date": {
+   "$date": "2024-12-22T00:00:00.000Z"
+  },
+  "payment_method": "Cash",
+  "status": "Delivered",
+  "lines": [
+   {
+    "product_id": "P052",
+    "qty": 3,
+    "unit_price": 3502.3,
+    "line_total": 10506.9
+   },
+   {
+    "product_id": "P037",
+    "qty": 4,
+    "unit_price": 56803.12,
+    "line_total": 227212.48
+   }
+  ],
+  "order_total": 237719.38,
+  "quarantine_reasons": [
+   "unknown_customer"
+  ]
+ },
+ {
+  "order_id": "O02741",
+  "customer_id": "C0302",
+  "store_id": "S99",
+  "order_date": {
+   "$date": "2024-12-22T00:00:00.000Z"
+  },
+  "payment_method": "Wallet",
+  "status": "Delivered",
+  "lines": [
+   {
+    "product_id": "P057",
+    "qty": 4,
+    "unit_price": 4048.51,
+    "line_total": 16194.04
+   },
+   {
+    "product_id": "P044",
+    "qty": 3,
+    "unit_price": 2230.12,
+    "line_total": 6690.36
+   },
+   {
+    "product_id": "P083",
+    "qty": 4,
+    "unit_price": 813.04,
+    "line_total": 3252.16
+   }
+  ],
+  "order_total": 26136.56,
+  "quarantine_reasons": [
+   "unknown_store"
+  ]
+ },
+ {
+  "order_id": "O01130",
+  "customer_id": "C0116",
+  "store_id": "S05",
+  "order_date": {
+   "$date": "2024-11-20T00:00:00.000Z"
+  },
+  "payment_method": "UPI",
+  "status": "Delivered",
+  "lines": [
+   {
+    "product_id": "P078",
+    "qty": -1,
+    "unit_price": 9772.3,
+    "line_total": 9772.3
+   },
+   {
+    "product_id": "P002",
+    "qty": 3,
+    "unit_price": 137.87,
+    "line_total": 413.61
+   },
+   {
+    "product_id": "P073",
+    "qty": 2,
+    "unit_price": 1403.45,
+    "line_total": 2806.9
+   }
+  ],
+  "order_total": 12992.81,
+  "quarantine_reasons": [
+   "non_positive_qty"
+  ]
+ },
+ {
+  "order_id": "O02712",
+  "customer_id": "C0198",
+  "store_id": "S99",
+  "order_date": {
+   "$date": "2024-10-01T00:00:00.000Z"
+  },
+  "payment_method": "UPI",
+  "status": "Delivered",
+  "lines": [
+   {
+    "product_id": "P044",
+    "qty": 2,
+    "unit_price": 2230.12,
+    "line_total": 4460.24
+   }
+  ],
+  "order_total": 4460.24,
+  "quarantine_reasons": [
+   "unknown_store"
+  ]
+ },
+ {
+  "order_id": "O01978",
+  "customer_id": "C0202",
+  "store_id": "S06",
+  "order_date": {
+   "$date": "2023-07-03T00:00:00.000Z"
+  },
+  "payment_method": "Card",
+  "status": "Delivered",
+  "lines": [
+   {
+    "product_id": "P018",
+    "qty": 2,
+    "unit_price": 321.32,
+    "line_total": 642.64
+   },
+   {
+    "product_id": "P940",
+    "qty": 3,
+    "unit_price": 4280.02,
+    "line_total": 12840.06
+   },
+   {
+    "product_id": "P056",
+    "qty": 3,
+    "unit_price": 1092.45,
+    "line_total": 3277.35
+   },
+   {
+    "product_id": "P049",
+    "qty": 2,
+    "unit_price": 372.33,
+    "line_total": 744.66
+   }
+  ],
+  "order_total": 17504.71,
+  "quarantine_reasons": [
+   "unknown_product"
+  ]
+ },
+ {
+  "order_id": "O02493",
+  "customer_id": "C0361",
+  "store_id": "S05",
+  "order_date": {
+   "$date": "2023-06-15T00:00:00.000Z"
+  },
+  "payment_method": "Card",
+  "status": "Delivered",
+  "lines": [
+   {
+    "product_id": "P952",
+    "qty": 4,
+    "unit_price": 42.2,
+    "line_total": 168.8
+   }
+  ],
+  "order_total": 168.8,
+  "quarantine_reasons": [
+   "unknown_product"
+  ]
+ },
+ {
+  "order_id": "O00892",
+  "customer_id": "C0373",
+  "store_id": "S02",
+  "order_date": {
+   "$date": "2023-12-18T00:00:00.000Z"
+  },
+  "payment_method": "UPI",
+  "status": "Delivered",
+  "lines": [
+   {
+    "product_id": "P065",
+    "qty": -1,
+    "unit_price": 8738.2,
+    "line_total": 8738.2
+   },
+   {
+    "product_id": "P097",
+    "qty": 1,
+    "unit_price": 2802.61,
+    "line_total": 2802.61
+   },
+   {
+    "product_id": "P046",
+    "qty": 3,
+    "unit_price": 600.62,
+    "line_total": 1801.86
+   },
+   {
+    "product_id": "P072",
+    "qty": 3,
+    "unit_price": 3992.61,
+    "line_total": 11977.83
+   }
+  ],
+  "order_total": 25320.5,
+  "quarantine_reasons": [
+   "non_positive_qty"
+  ]
+ },
+ {
+  "order_id": "O02701",
+  "customer_id": "C9629",
+  "store_id": "S02",
+  "order_date": {
+   "$date": "2024-05-27T00:00:00.000Z"
+  },
+  "payment_method": "Cash",
+  "status": "Delivered",
+  "lines": [
+   {
+    "product_id": "P100",
+    "qty": 3,
+    "unit_price": 1355.35,
+    "line_total": 4066.05
+   }
+  ],
+  "order_total": 4066.05,
+  "quarantine_reasons": [
+   "unknown_customer"
+  ]
+ },
+ {
+  "order_id": "O02953",
+  "customer_id": "C0365",
+  "store_id": "S01",
+  "order_date": {
+   "$date": "2023-04-17T00:00:00.000Z"
+  },
+  "payment_method": "UPI",
+  "status": "Delivered",
+  "lines": [
+   {
+    "product_id": "P979",
+    "qty": 3,
+    "unit_price": 161.24,
+    "line_total": 483.72
+   }
+  ],
+  "order_total": 483.72,
+  "quarantine_reasons": [
+   "unknown_product"
+  ]
+ },
+ {
+  "order_id": "O01312",
+  "customer_id": "C0248",
+  "store_id": "S99",
+  "order_date": {
+   "$date": "2023-08-14T00:00:00.000Z"
+  },
+  "payment_method": "Wallet",
+  "status": "Delivered",
+  "lines": [
+   {
+    "product_id": "P081",
+    "qty": 2,
+    "unit_price": 2944.57,
+    "line_total": 5889.14
+   },
+   {
+    "product_id": "P083",
+    "qty": 2,
+    "unit_price": 813.04,
+    "line_total": 1626.08
+   }
+  ],
+  "order_total": 7515.22,
+  "quarantine_reasons": [
+   "unknown_store"
+  ]
+ },
+ {
+  "order_id": "O01621",
+  "customer_id": "C0203",
+  "store_id": "S99",
+  "order_date": {
+   "$date": "2023-02-10T00:00:00.000Z"
+  },
+  "payment_method": "Card",
+  "status": "Delivered",
+  "lines": [
+   {
+    "product_id": "P057",
+    "qty": 4,
+    "unit_price": 4048.51,
+    "line_total": 16194.04
+   },
+   {
+    "product_id": "P117",
+    "qty": 1,
+    "unit_price": 2395.28,
+    "line_total": 2395.28
+   }
+  ],
+  "order_total": 18589.32,
+  "quarantine_reasons": [
+   "unknown_store"
+  ]
+ },
+ {
+  "order_id": "O00273",
+  "customer_id": "C0278",
+  "store_id": "S04",
+  "order_date": {
+   "$date": "2031-03-15T00:00:00.000Z"
+  },
+  "payment_method": "Card",
+  "status": "Cancelled",
+  "lines": [
+   {
+    "product_id": "P040",
+    "qty": 2,
+    "unit_price": 57434.07,
+    "line_total": 114868.14
+   },
+   {
+    "product_id": "P025",
+    "qty": 2,
+    "unit_price": 4564.99,
+    "line_total": 9129.98
+   },
+   {
+    "product_id": "P029",
+    "qty": 3,
+    "unit_price": 33332.15,
+    "line_total": 99996.45
+   },
+   {
+    "product_id": "P097",
+    "qty": 4,
+    "unit_price": 2802.61,
+    "line_total": 11210.44
+   }
+  ],
+  "order_total": 235205.01,
+  "quarantine_reasons": [
+   "future_order_date"
+  ]
+ },
+ {
+  "order_id": "O00445",
+  "customer_id": "C0153",
+  "store_id": "S04",
+  "order_date": {
+   "$date": "2031-03-15T00:00:00.000Z"
+  },
+  "payment_method": "Wallet",
+  "status": "Delivered",
+  "lines": [
+   {
+    "product_id": "P056",
+    "qty": 2,
+    "unit_price": 1092.45,
+    "line_total": 2184.9
+   },
+   {
+    "product_id": "P032",
+    "qty": 2,
+    "unit_price": 49411.7,
+    "line_total": 98823.4
+   }
+  ],
+  "order_total": 101008.3,
+  "quarantine_reasons": [
+   "future_order_date"
+  ]
+ },
+ {
+  "order_id": "O02275",
+  "customer_id": "C0166",
+  "store_id": "S02",
+  "order_date": {
+   "$date": "2031-03-15T00:00:00.000Z"
+  },
+  "payment_method": "Wallet",
+  "status": "Cancelled",
+  "lines": [
+   {
+    "product_id": "P055",
+    "qty": 4,
+    "unit_price": 992.57,
+    "line_total": 3970.28
+   },
+   {
+    "product_id": "P112",
+    "qty": 1,
+    "unit_price": 1580.4,
+    "line_total": 1580.4
+   }
+  ],
+  "order_total": 5550.68,
+  "quarantine_reasons": [
+   "future_order_date"
+  ]
+ },
+ {
+  "order_id": "O02182",
+  "customer_id": "C9249",
+  "store_id": "S03",
+  "order_date": {
+   "$date": "2023-08-13T00:00:00.000Z"
+  },
+  "payment_method": "Wallet",
+  "status": "Delivered",
+  "lines": [
+   {
+    "product_id": "P063",
+    "qty": 3,
+    "unit_price": 2586.09,
+    "line_total": 7758.27
+   },
+   {
+    "product_id": "P029",
+    "qty": 3,
+    "unit_price": 33332.15,
+    "line_total": 99996.45
+   },
+   {
+    "product_id": "P052",
+    "qty": 4,
+    "unit_price": 3502.3,
+    "line_total": 14009.2
+   },
+   {
+    "product_id": "P022",
+    "qty": 3,
+    "unit_price": 9261.35,
+    "line_total": 27784.05
+   }
+  ],
+  "order_total": 149547.97,
+  "quarantine_reasons": [
+   "unknown_customer"
+  ]
+ },
+ {
+  "order_id": "O02411",
+  "customer_id": "C0121",
+  "store_id": "S05",
+  "order_date": {
+   "$date": "2023-03-19T00:00:00.000Z"
+  },
+  "payment_method": "Cash",
+  "status": "Delivered",
+  "lines": [
+   {
+    "product_id": "P975",
+    "qty": 1,
+    "unit_price": 4280.02,
+    "line_total": 4280.02
+   }
+  ],
+  "order_total": 4280.02,
+  "quarantine_reasons": [
+   "unknown_product"
+  ]
+ },
+ {
+  "order_id": "O01689",
+  "customer_id": "C0217",
+  "store_id": "S01",
+  "order_date": {
+   "$date": "2023-12-08T00:00:00.000Z"
+  },
+  "payment_method": "Card",
+  "status": "Delivered",
+  "lines": [
+   {
+    "product_id": "P946",
+    "qty": 1,
+    "unit_price": 2241.43,
+    "line_total": 2241.43
+   }
+  ],
+  "order_total": 2241.43,
+  "quarantine_reasons": [
+   "unknown_product"
+  ]
+ },
+ {
+  "order_id": "O00484",
+  "customer_id": "C0091",
+  "store_id": "S03",
+  "order_date": {
+   "$date": "2023-09-06T00:00:00.000Z"
+  },
+  "payment_method": "Wallet",
+  "status": "Delivered",
+  "lines": [
+   {
+    "product_id": "P103",
+    "qty": 1,
+    "unit_price": 452.54,
+    "line_total": 452.54
+   },
+   {
+    "product_id": "P974",
+    "qty": 2,
+    "unit_price": 37431.73,
+    "line_total": 74863.46
+   }
+  ],
+  "order_total": 75316,
+  "quarantine_reasons": [
+   "unknown_product"
+  ]
+ },
+ {
+  "order_id": "O02415",
+  "customer_id": "C0414",
+  "store_id": "S08",
+  "order_date": {
+   "$date": "2031-03-15T00:00:00.000Z"
+  },
+  "payment_method": "UPI",
+  "status": "Delivered",
+  "lines": [
+   {
+    "product_id": "P025",
+    "qty": 3,
+    "unit_price": 4564.99,
+    "line_total": 13694.97
+   }
+  ],
+  "order_total": 13694.97,
+  "quarantine_reasons": [
+   "future_order_date"
+  ]
+ }
+]

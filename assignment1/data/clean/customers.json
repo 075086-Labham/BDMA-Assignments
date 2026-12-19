@@ -1,0 +1,4982 @@
+[
+ {
+  "customer_id": "C0001",
+  "name": "Sneha Reddy",
+  "email": "user1@example.com",
+  "city": "Chennai",
+  "joined": {
+   "$date": "2022-05-30T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0002",
+  "name": "Aarav Mehta",
+  "email": "user2@example.com",
+  "city": "Chennai",
+  "joined": {
+   "$date": "2021-10-11T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0003",
+  "name": "Arjun Iyer",
+  "email": "user3@example.com",
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2022-07-20T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0004",
+  "name": "Rohan Gupta",
+  "email": null,
+  "city": "Jaipur",
+  "joined": {
+   "$date": "2021-07-12T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0005",
+  "name": "Kabir Iyer",
+  "email": "user5@example.com",
+  "city": "Mumbai",
+  "joined": {
+   "$date": "2021-03-24T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0006",
+  "name": "Saanvi Sharma",
+  "email": "user6@example.com",
+  "city": "Pune",
+  "joined": {
+   "$date": "2021-07-04T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0007",
+  "name": "Arjun Verma",
+  "email": "user7@example.com",
+  "city": "Mumbai",
+  "joined": {
+   "$date": "2023-02-04T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0008",
+  "name": "Aarav Mehta",
+  "email": "user8@example.com",
+  "city": "Kolkata",
+  "joined": {
+   "$date": "2021-05-24T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0009",
+  "name": "Kabir Iyer",
+  "email": "user9@example.com",
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2021-11-27T00:00:00.000Z"
+  },
+  "loyalty_tier": "Unassigned"
+ },
+ {
+  "customer_id": "C0010",
+  "name": "Rohan Mehta",
+  "email": "user10@example.com",
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2023-04-14T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0011",
+  "name": "Neha Reddy",
+  "email": "user11@example.com",
+  "city": "Chennai",
+  "joined": {
+   "$date": "2021-11-11T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0012",
+  "name": "Saanvi Gupta",
+  "email": "user12@example.com",
+  "city": "Pune",
+  "joined": {
+   "$date": "2021-10-20T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0013",
+  "name": "Anaya Gupta",
+  "email": "user13@example.com",
+  "city": "Bengaluru",
+  "joined": {
+   "$date": "2023-02-06T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0014",
+  "name": "Arjun Nair",
+  "email": "user14@example.com",
+  "city": "Bengaluru",
+  "joined": {
+   "$date": "2022-06-07T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0015",
+  "name": "Aarav Verma",
+  "email": "user15@example.com",
+  "city": "Delhi",
+  "joined": {
+   "$date": "2023-05-29T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0016",
+  "name": "Anaya Singh",
+  "email": "user16@example.com",
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2021-11-07T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0017",
+  "name": "Diya Joshi",
+  "email": "user17@example.com",
+  "city": "Mumbai",
+  "joined": {
+   "$date": "2021-03-09T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0018",
+  "name": "Saanvi Khan",
+  "email": "user18@example.com",
+  "city": "Delhi",
+  "joined": {
+   "$date": "2021-07-17T00:00:00.000Z"
+  },
+  "loyalty_tier": "Unassigned"
+ },
+ {
+  "customer_id": "C0019",
+  "name": "Rohan Nair",
+  "email": "user19@example.com",
+  "city": "Pune",
+  "joined": {
+   "$date": "2023-05-18T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0020",
+  "name": "Kabir Singh",
+  "email": "user20@example.com",
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2021-05-04T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0021",
+  "name": "Karan Singh",
+  "email": null,
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2023-02-03T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0022",
+  "name": "Diya Gupta",
+  "email": null,
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2022-04-02T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0023",
+  "name": "Vivaan Reddy",
+  "email": "user23@example.com",
+  "city": "Chennai",
+  "joined": null,
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0024",
+  "name": "Riya Joshi",
+  "email": "user24@example.com",
+  "city": "Chennai",
+  "joined": {
+   "$date": "2022-01-01T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0025",
+  "name": "Vivaan Joshi",
+  "email": "user25@example.com",
+  "city": "Mumbai",
+  "joined": {
+   "$date": "2022-12-25T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0026",
+  "name": "Neha Patel",
+  "email": "user26@example.com",
+  "city": "Jaipur",
+  "joined": {
+   "$date": "2022-02-01T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0027",
+  "name": "Aarav Iyer",
+  "email": "user27@example.com",
+  "city": "Pune",
+  "joined": {
+   "$date": "2021-09-11T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0028",
+  "name": "Riya Gupta",
+  "email": "user28@example.com",
+  "city": "Chennai",
+  "joined": {
+   "$date": "2021-07-25T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0029",
+  "name": "Riya Reddy",
+  "email": "user29@example.com",
+  "city": "Bengaluru",
+  "joined": {
+   "$date": "2021-10-04T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0030",
+  "name": "Sneha Mehta",
+  "email": "user30@example.com",
+  "city": "Mumbai",
+  "joined": {
+   "$date": "2022-04-13T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0031",
+  "name": "Meera Gupta",
+  "email": "user31@example.com",
+  "city": "Bengaluru",
+  "joined": {
+   "$date": "2022-09-28T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0032",
+  "name": "Neha Joshi",
+  "email": "user32@example.com",
+  "city": "Delhi",
+  "joined": {
+   "$date": "2021-01-10T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0033",
+  "name": "Ishaan Mehta",
+  "email": "user33@example.com",
+  "city": "Bengaluru",
+  "joined": {
+   "$date": "2023-01-12T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0034",
+  "name": "Aarav Joshi",
+  "email": "user34@example.com",
+  "city": "Mumbai",
+  "joined": {
+   "$date": "2021-11-18T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0035",
+  "name": "Aditya Joshi",
+  "email": "user35@example.com",
+  "city": "Pune",
+  "joined": {
+   "$date": "2022-09-07T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0036",
+  "name": "Sneha Singh",
+  "email": "user36@example.com",
+  "city": "Chennai",
+  "joined": {
+   "$date": "2023-01-30T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0037",
+  "name": "Diya Gupta",
+  "email": "user37@example.com",
+  "city": "Jaipur",
+  "joined": {
+   "$date": "2021-10-12T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0038",
+  "name": "Saanvi Gupta",
+  "email": null,
+  "city": "Mumbai",
+  "joined": {
+   "$date": "2023-03-30T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0039",
+  "name": "Arjun Khan",
+  "email": "user39@example.com",
+  "city": "Delhi",
+  "joined": {
+   "$date": "2022-10-05T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0040",
+  "name": "Ishaan Patel",
+  "email": "user40@example.com",
+  "city": "Chennai",
+  "joined": {
+   "$date": "2022-07-08T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0041",
+  "name": "Kabir Reddy",
+  "email": "user41@example.com",
+  "city": "Mumbai",
+  "joined": {
+   "$date": "2021-04-10T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0042",
+  "name": "Ishaan Joshi",
+  "email": "user42@example.com",
+  "city": "Jaipur",
+  "joined": {
+   "$date": "2022-09-27T00:00:00.000Z"
+  },
+  "loyalty_tier": "Gold"
+ },
+ {
+  "customer_id": "C0043",
+  "name": "Diya Joshi",
+  "email": "user43@example.com",
+  "city": "Pune",
+  "joined": {
+   "$date": "2022-02-06T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0044",
+  "name": "Anaya Sharma",
+  "email": "user44@example.com",
+  "city": "Jaipur",
+  "joined": {
+   "$date": "2021-10-10T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0045",
+  "name": "Vivaan Sharma",
+  "email": "user45@example.com",
+  "city": "Bengaluru",
+  "joined": {
+   "$date": "2023-03-19T00:00:00.000Z"
+  },
+  "loyalty_tier": "Unassigned"
+ },
+ {
+  "customer_id": "C0046",
+  "name": "Aarav Verma",
+  "email": "user46@example.com",
+  "city": "Bengaluru",
+  "joined": {
+   "$date": "2021-09-27T00:00:00.000Z"
+  },
+  "loyalty_tier": "Gold"
+ },
+ {
+  "customer_id": "C0047",
+  "name": "Anaya Verma",
+  "email": "user47@example.com",
+  "city": "Jaipur",
+  "joined": {
+   "$date": "2022-09-03T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0048",
+  "name": "Riya Sharma",
+  "email": null,
+  "city": "Mumbai",
+  "joined": {
+   "$date": "2022-02-12T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0049",
+  "name": "Ishaan Reddy",
+  "email": "user49@example.com",
+  "city": "Delhi",
+  "joined": {
+   "$date": "2022-09-03T00:00:00.000Z"
+  },
+  "loyalty_tier": "Gold"
+ },
+ {
+  "customer_id": "C0050",
+  "name": "Arjun Das",
+  "email": "user50@example.com",
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2021-10-12T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0051",
+  "name": "Anaya Gupta",
+  "email": "user51@example.com",
+  "city": "Chennai",
+  "joined": {
+   "$date": "2022-12-29T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0052",
+  "name": "Riya Iyer",
+  "email": "user52@example.com",
+  "city": "Chennai",
+  "joined": {
+   "$date": "2021-08-30T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0053",
+  "name": "Aarav Sharma",
+  "email": "user53@example.com",
+  "city": "Mumbai",
+  "joined": {
+   "$date": "2022-07-10T00:00:00.000Z"
+  },
+  "loyalty_tier": "Gold"
+ },
+ {
+  "customer_id": "C0054",
+  "name": "Arjun Mehta",
+  "email": "user54@example.com",
+  "city": "Jaipur",
+  "joined": {
+   "$date": "2022-05-14T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0055",
+  "name": "Pooja Khan",
+  "email": "user55@example.com",
+  "city": "Mumbai",
+  "joined": {
+   "$date": "2022-03-18T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0056",
+  "name": "Karan Joshi",
+  "email": "user56@example.com",
+  "city": "Kolkata",
+  "joined": {
+   "$date": "2021-12-08T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0057",
+  "name": "Aarav Sharma",
+  "email": null,
+  "city": "Delhi",
+  "joined": {
+   "$date": "2023-06-02T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0058",
+  "name": "Neha Mehta",
+  "email": "user58@example.com",
+  "city": "Delhi",
+  "joined": null,
+  "loyalty_tier": "Gold"
+ },
+ {
+  "customer_id": "C0059",
+  "name": "Meera Mehta",
+  "email": "user59@example.com",
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2023-05-24T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0060",
+  "name": "Rohan Patel",
+  "email": "user60@example.com",
+  "city": "Chennai",
+  "joined": {
+   "$date": "2021-06-30T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0061",
+  "name": "Sneha Nair",
+  "email": "user61@example.com",
+  "city": "Jaipur",
+  "joined": {
+   "$date": "2022-03-06T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0062",
+  "name": "Diya Patel",
+  "email": "user62@example.com",
+  "city": "Jaipur",
+  "joined": {
+   "$date": "2023-02-02T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0063",
+  "name": "Sneha Sharma",
+  "email": "user63@example.com",
+  "city": "Chennai",
+  "joined": {
+   "$date": "2022-11-16T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0064",
+  "name": "Arjun Singh",
+  "email": "user64@example.com",
+  "city": "Chennai",
+  "joined": {
+   "$date": "2021-07-25T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0065",
+  "name": "Arjun Nair",
+  "email": "user65@example.com",
+  "city": "Kolkata",
+  "joined": {
+   "$date": "2022-06-15T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0066",
+  "name": "Pooja Mehta",
+  "email": "user66@example.com",
+  "city": "Jaipur",
+  "joined": {
+   "$date": "2022-01-24T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0067",
+  "name": "Meera Joshi",
+  "email": "user67@example.com",
+  "city": "Chennai",
+  "joined": null,
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0068",
+  "name": "Ishaan Nair",
+  "email": "user68@example.com",
+  "city": "Pune",
+  "joined": {
+   "$date": "2022-03-13T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0069",
+  "name": "Riya Mehta",
+  "email": "user69@example.com",
+  "city": "Chennai",
+  "joined": {
+   "$date": "2021-05-03T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0070",
+  "name": "Aditya Patel",
+  "email": null,
+  "city": "Chennai",
+  "joined": {
+   "$date": "2021-05-09T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0071",
+  "name": "Vivaan Khan",
+  "email": "user71@example.com",
+  "city": "Kolkata",
+  "joined": {
+   "$date": "2023-05-15T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0072",
+  "name": "Sneha Gupta",
+  "email": "user72@example.com",
+  "city": "Mumbai",
+  "joined": {
+   "$date": "2021-08-02T00:00:00.000Z"
+  },
+  "loyalty_tier": "Gold"
+ },
+ {
+  "customer_id": "C0073",
+  "name": "Rohan Verma",
+  "email": "user73@example.com",
+  "city": "Chennai",
+  "joined": {
+   "$date": "2021-07-31T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0074",
+  "name": "Ishaan Singh",
+  "email": "user74@example.com",
+  "city": "Pune",
+  "joined": {
+   "$date": "2021-08-02T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0075",
+  "name": "Riya Verma",
+  "email": "user75@example.com",
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2022-05-16T00:00:00.000Z"
+  },
+  "loyalty_tier": "Gold"
+ },
+ {
+  "customer_id": "C0076",
+  "name": "Diya Das",
+  "email": "user76@example.com",
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2021-08-13T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0077",
+  "name": "Vivaan Verma",
+  "email": "user77@example.com",
+  "city": "Bengaluru",
+  "joined": {
+   "$date": "2023-02-13T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0078",
+  "name": "Anaya Nair",
+  "email": "user78@example.com",
+  "city": "Bengaluru",
+  "joined": {
+   "$date": "2022-07-05T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0079",
+  "name": "Pooja Khan",
+  "email": "user79@example.com",
+  "city": "Delhi",
+  "joined": {
+   "$date": "2021-11-04T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0080",
+  "name": "Neha Gupta",
+  "email": "user80@example.com",
+  "city": "Mumbai",
+  "joined": {
+   "$date": "2022-04-04T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0081",
+  "name": "Karan Singh",
+  "email": "user81@example.com",
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2023-02-05T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0082",
+  "name": "Saanvi Das",
+  "email": "user82@example.com",
+  "city": "Pune",
+  "joined": {
+   "$date": "2023-04-06T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0083",
+  "name": "Neha Nair",
+  "email": "user83@example.com",
+  "city": "Mumbai",
+  "joined": {
+   "$date": "2022-03-17T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0084",
+  "name": "Kabir Iyer",
+  "email": "user84@example.com",
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2021-06-01T00:00:00.000Z"
+  },
+  "loyalty_tier": "Gold"
+ },
+ {
+  "customer_id": "C0085",
+  "name": "Riya Reddy",
+  "email": "user85@example.com",
+  "city": "Chennai",
+  "joined": {
+   "$date": "2021-04-22T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0086",
+  "name": "Aditya Patel",
+  "email": "user86@example.com",
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2023-03-22T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0087",
+  "name": "Pooja Sharma",
+  "email": "user87@example.com",
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2021-12-12T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0088",
+  "name": "Arjun Iyer",
+  "email": null,
+  "city": "Jaipur",
+  "joined": {
+   "$date": "2023-05-18T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0089",
+  "name": "Aarav Nair",
+  "email": "user89@example.com",
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2021-11-18T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0090",
+  "name": "Saanvi Reddy",
+  "email": "user90@example.com",
+  "city": "Kolkata",
+  "joined": {
+   "$date": "2021-06-24T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0091",
+  "name": "Saanvi Iyer",
+  "email": "user91@example.com",
+  "city": "Pune",
+  "joined": {
+   "$date": "2022-03-22T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0092",
+  "name": "Riya Singh",
+  "email": "user92@example.com",
+  "city": "Mumbai",
+  "joined": {
+   "$date": "2023-05-04T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0093",
+  "name": "Arjun Das",
+  "email": "user93@example.com",
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2023-01-26T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0094",
+  "name": "Aditya Sharma",
+  "email": "user94@example.com",
+  "city": "Jaipur",
+  "joined": {
+   "$date": "2023-01-12T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0095",
+  "name": "Pooja Singh",
+  "email": "user95@example.com",
+  "city": "Mumbai",
+  "joined": {
+   "$date": "2022-03-18T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0096",
+  "name": "Aditya Joshi",
+  "email": null,
+  "city": "Kolkata",
+  "joined": {
+   "$date": "2021-05-13T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0097",
+  "name": "Karan Sharma",
+  "email": "user97@example.com",
+  "city": "Mumbai",
+  "joined": {
+   "$date": "2021-10-30T00:00:00.000Z"
+  },
+  "loyalty_tier": "Unassigned"
+ },
+ {
+  "customer_id": "C0098",
+  "name": "Ishaan Verma",
+  "email": "user98@example.com",
+  "city": "Kolkata",
+  "joined": {
+   "$date": "2021-04-22T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0099",
+  "name": "Riya Nair",
+  "email": "user99@example.com",
+  "city": "Delhi",
+  "joined": {
+   "$date": "2021-05-30T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0100",
+  "name": "Arjun Patel",
+  "email": "user100@example.com",
+  "city": "Jaipur",
+  "joined": {
+   "$date": "2022-01-10T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0101",
+  "name": "Arjun Singh",
+  "email": "user101@example.com",
+  "city": "Delhi",
+  "joined": {
+   "$date": "2023-03-17T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0102",
+  "name": "Pooja Nair",
+  "email": "user102@example.com",
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2023-05-30T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0103",
+  "name": "Riya Gupta",
+  "email": "user103@example.com",
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2023-04-30T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0104",
+  "name": "Diya Das",
+  "email": "user104@example.com",
+  "city": "Chennai",
+  "joined": {
+   "$date": "2021-10-20T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0105",
+  "name": "Saanvi Khan",
+  "email": "user105@example.com",
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2023-05-05T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0106",
+  "name": "Sneha Reddy",
+  "email": "user106@example.com",
+  "city": "Bengaluru",
+  "joined": {
+   "$date": "2022-07-06T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0107",
+  "name": "Ishaan Reddy",
+  "email": "user107@example.com",
+  "city": "Jaipur",
+  "joined": {
+   "$date": "2021-10-25T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0108",
+  "name": "Diya Sharma",
+  "email": "user108@example.com",
+  "city": "Pune",
+  "joined": {
+   "$date": "2023-03-28T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0109",
+  "name": "Riya Khan",
+  "email": "user109@example.com",
+  "city": "Delhi",
+  "joined": {
+   "$date": "2021-08-17T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0110",
+  "name": "Ishaan Joshi",
+  "email": "user110@example.com",
+  "city": "Mumbai",
+  "joined": {
+   "$date": "2022-07-19T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0111",
+  "name": "Neha Patel",
+  "email": "user111@example.com",
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2021-11-19T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0112",
+  "name": "Rohan Mehta",
+  "email": "user112@example.com",
+  "city": "Chennai",
+  "joined": {
+   "$date": "2022-08-18T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0113",
+  "name": "Riya Nair",
+  "email": "user113@example.com",
+  "city": "Bengaluru",
+  "joined": {
+   "$date": "2021-10-29T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0114",
+  "name": "Sneha Nair",
+  "email": "user114@example.com",
+  "city": "Bengaluru",
+  "joined": {
+   "$date": "2021-12-07T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0115",
+  "name": "Rohan Mehta",
+  "email": "user115@example.com",
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2021-09-05T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0116",
+  "name": "Arjun Nair",
+  "email": "user116@example.com",
+  "city": "Jaipur",
+  "joined": {
+   "$date": "2021-05-09T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0117",
+  "name": "Vivaan Sharma",
+  "email": "user117@example.com",
+  "city": "Pune",
+  "joined": {
+   "$date": "2021-12-20T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0118",
+  "name": "Anaya Nair",
+  "email": "user118@example.com",
+  "city": "Kolkata",
+  "joined": {
+   "$date": "2023-03-29T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0119",
+  "name": "Pooja Singh",
+  "email": "user119@example.com",
+  "city": "Chennai",
+  "joined": {
+   "$date": "2022-07-22T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0120",
+  "name": "Pooja Singh",
+  "email": "user120@example.com",
+  "city": "Delhi",
+  "joined": {
+   "$date": "2021-10-10T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0121",
+  "name": "Anaya Reddy",
+  "email": "user121@example.com",
+  "city": "Mumbai",
+  "joined": {
+   "$date": "2021-05-12T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0122",
+  "name": "Karan Patel",
+  "email": "user122@example.com",
+  "city": "Mumbai",
+  "joined": {
+   "$date": "2021-03-05T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0123",
+  "name": "Karan Patel",
+  "email": "user123@example.com",
+  "city": "Delhi",
+  "joined": {
+   "$date": "2023-04-01T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0124",
+  "name": "Ishaan Verma",
+  "email": "user124@example.com",
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2023-02-25T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0125",
+  "name": "Kabir Joshi",
+  "email": "user125@example.com",
+  "city": "Mumbai",
+  "joined": {
+   "$date": "2021-09-30T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0126",
+  "name": "Pooja Mehta",
+  "email": "user126@example.com",
+  "city": "Bengaluru",
+  "joined": {
+   "$date": "2021-12-21T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0127",
+  "name": "Anaya Sharma",
+  "email": "user127@example.com",
+  "city": "Mumbai",
+  "joined": {
+   "$date": "2021-05-27T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0128",
+  "name": "Anaya Das",
+  "email": null,
+  "city": "Kolkata",
+  "joined": {
+   "$date": "2023-01-11T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0129",
+  "name": "Pooja Patel",
+  "email": "user129@example.com",
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2021-05-09T00:00:00.000Z"
+  },
+  "loyalty_tier": "Gold"
+ },
+ {
+  "customer_id": "C0130",
+  "name": "Arjun Sharma",
+  "email": "user130@example.com",
+  "city": "Bengaluru",
+  "joined": {
+   "$date": "2021-05-25T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0131",
+  "name": "Meera Reddy",
+  "email": "user131@example.com",
+  "city": "Pune",
+  "joined": {
+   "$date": "2021-02-21T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0132",
+  "name": "Rohan Iyer",
+  "email": "user132@example.com",
+  "city": "Mumbai",
+  "joined": {
+   "$date": "2022-01-19T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0133",
+  "name": "Sneha Iyer",
+  "email": "user133@example.com",
+  "city": "Pune",
+  "joined": {
+   "$date": "2021-06-10T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0134",
+  "name": "Kabir Das",
+  "email": "user134@example.com",
+  "city": "Mumbai",
+  "joined": {
+   "$date": "2022-06-16T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0135",
+  "name": "Aarav Das",
+  "email": null,
+  "city": "Pune",
+  "joined": {
+   "$date": "2023-03-03T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0136",
+  "name": "Kabir Nair",
+  "email": "user136@example.com",
+  "city": "Jaipur",
+  "joined": {
+   "$date": "2022-01-22T00:00:00.000Z"
+  },
+  "loyalty_tier": "Unassigned"
+ },
+ {
+  "customer_id": "C0137",
+  "name": "Vivaan Patel",
+  "email": "user137@example.com",
+  "city": "Mumbai",
+  "joined": {
+   "$date": "2021-10-16T00:00:00.000Z"
+  },
+  "loyalty_tier": "Gold"
+ },
+ {
+  "customer_id": "C0138",
+  "name": "Diya Joshi",
+  "email": "user138@example.com",
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2021-06-06T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0139",
+  "name": "Aditya Joshi",
+  "email": "user139@example.com",
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2023-05-12T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0140",
+  "name": "Ishaan Singh",
+  "email": "user140@example.com",
+  "city": "Jaipur",
+  "joined": {
+   "$date": "2021-03-09T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0141",
+  "name": "Riya Iyer",
+  "email": null,
+  "city": "Kolkata",
+  "joined": {
+   "$date": "2022-09-14T00:00:00.000Z"
+  },
+  "loyalty_tier": "Unassigned"
+ },
+ {
+  "customer_id": "C0142",
+  "name": "Meera Singh",
+  "email": "user142@example.com",
+  "city": "Jaipur",
+  "joined": {
+   "$date": "2023-02-15T00:00:00.000Z"
+  },
+  "loyalty_tier": "Gold"
+ },
+ {
+  "customer_id": "C0143",
+  "name": "Sneha Verma",
+  "email": "user143@example.com",
+  "city": "Delhi",
+  "joined": {
+   "$date": "2022-07-29T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0144",
+  "name": "Meera Mehta",
+  "email": "user144@example.com",
+  "city": "Delhi",
+  "joined": {
+   "$date": "2021-05-30T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0145",
+  "name": "Rohan Iyer",
+  "email": "user145@example.com",
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2022-10-08T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0146",
+  "name": "Saanvi Joshi",
+  "email": "user146@example.com",
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2023-02-07T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0147",
+  "name": "Neha Verma",
+  "email": "user147@example.com",
+  "city": "Delhi",
+  "joined": {
+   "$date": "2021-12-05T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0148",
+  "name": "Rohan Joshi",
+  "email": "user148@example.com",
+  "city": "Mumbai",
+  "joined": {
+   "$date": "2022-12-25T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0149",
+  "name": "Neha Patel",
+  "email": "user149@example.com",
+  "city": "Chennai",
+  "joined": {
+   "$date": "2021-04-17T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0150",
+  "name": "Rohan Verma",
+  "email": "user150@example.com",
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2022-04-19T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0151",
+  "name": "Ishaan Sharma",
+  "email": "user151@example.com",
+  "city": "Delhi",
+  "joined": {
+   "$date": "2021-01-02T00:00:00.000Z"
+  },
+  "loyalty_tier": "Unassigned"
+ },
+ {
+  "customer_id": "C0152",
+  "name": "Kabir Verma",
+  "email": "user152@example.com",
+  "city": "Delhi",
+  "joined": {
+   "$date": "2023-01-23T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0153",
+  "name": "Ishaan Joshi",
+  "email": "user153@example.com",
+  "city": "Chennai",
+  "joined": {
+   "$date": "2022-01-17T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0154",
+  "name": "Saanvi Khan",
+  "email": "user154@example.com",
+  "city": "Mumbai",
+  "joined": {
+   "$date": "2022-04-20T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0155",
+  "name": "Aditya Patel",
+  "email": "user155@example.com",
+  "city": "Chennai",
+  "joined": {
+   "$date": "2022-06-23T00:00:00.000Z"
+  },
+  "loyalty_tier": "Gold"
+ },
+ {
+  "customer_id": "C0156",
+  "name": "Aarav Gupta",
+  "email": "user156@example.com",
+  "city": "Chennai",
+  "joined": {
+   "$date": "2023-04-29T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0157",
+  "name": "Anaya Nair",
+  "email": "user157@example.com",
+  "city": "Bengaluru",
+  "joined": {
+   "$date": "2021-08-14T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0158",
+  "name": "Arjun Joshi",
+  "email": "user158@example.com",
+  "city": "Pune",
+  "joined": {
+   "$date": "2022-07-29T00:00:00.000Z"
+  },
+  "loyalty_tier": "Unassigned"
+ },
+ {
+  "customer_id": "C0159",
+  "name": "Meera Verma",
+  "email": "user159@example.com",
+  "city": "Delhi",
+  "joined": {
+   "$date": "2022-06-08T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0160",
+  "name": "Saanvi Verma",
+  "email": "user160@example.com",
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2021-07-27T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0161",
+  "name": "Anaya Mehta",
+  "email": "user161@example.com",
+  "city": "Bengaluru",
+  "joined": {
+   "$date": "2022-02-05T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0162",
+  "name": "Rohan Iyer",
+  "email": "user162@example.com",
+  "city": "Mumbai",
+  "joined": {
+   "$date": "2022-06-05T00:00:00.000Z"
+  },
+  "loyalty_tier": "Gold"
+ },
+ {
+  "customer_id": "C0163",
+  "name": "Rohan Reddy",
+  "email": "user163@example.com",
+  "city": "Mumbai",
+  "joined": {
+   "$date": "2021-03-30T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0164",
+  "name": "Saanvi Mehta",
+  "email": "user164@example.com",
+  "city": "Bengaluru",
+  "joined": {
+   "$date": "2022-11-23T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0165",
+  "name": "Riya Iyer",
+  "email": "user165@example.com",
+  "city": "Delhi",
+  "joined": {
+   "$date": "2022-01-31T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0166",
+  "name": "Karan Singh",
+  "email": "user166@example.com",
+  "city": "Jaipur",
+  "joined": {
+   "$date": "2022-04-27T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0167",
+  "name": "Arjun Gupta",
+  "email": "user167@example.com",
+  "city": "Kolkata",
+  "joined": {
+   "$date": "2021-04-21T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0168",
+  "name": "Diya Iyer",
+  "email": "user168@example.com",
+  "city": "Mumbai",
+  "joined": {
+   "$date": "2023-03-15T00:00:00.000Z"
+  },
+  "loyalty_tier": "Gold"
+ },
+ {
+  "customer_id": "C0169",
+  "name": "Sneha Reddy",
+  "email": null,
+  "city": "Pune",
+  "joined": {
+   "$date": "2021-01-30T00:00:00.000Z"
+  },
+  "loyalty_tier": "Gold"
+ },
+ {
+  "customer_id": "C0170",
+  "name": "Diya Gupta",
+  "email": "user170@example.com",
+  "city": "Kolkata",
+  "joined": {
+   "$date": "2023-02-09T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0171",
+  "name": "Pooja Mehta",
+  "email": "user171@example.com",
+  "city": "Chennai",
+  "joined": {
+   "$date": "2022-09-21T00:00:00.000Z"
+  },
+  "loyalty_tier": "Unassigned"
+ },
+ {
+  "customer_id": "C0172",
+  "name": "Ishaan Khan",
+  "email": null,
+  "city": "Jaipur",
+  "joined": {
+   "$date": "2022-11-09T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0173",
+  "name": "Vivaan Nair",
+  "email": "user173@example.com",
+  "city": "Bengaluru",
+  "joined": {
+   "$date": "2021-02-12T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0174",
+  "name": "Aditya Verma",
+  "email": "user174@example.com",
+  "city": "Delhi",
+  "joined": {
+   "$date": "2021-05-23T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0175",
+  "name": "Neha Joshi",
+  "email": "user175@example.com",
+  "city": "Kolkata",
+  "joined": {
+   "$date": "2023-05-09T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0176",
+  "name": "Rohan Gupta",
+  "email": "user176@example.com",
+  "city": "Delhi",
+  "joined": {
+   "$date": "2023-04-27T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0177",
+  "name": "Rohan Joshi",
+  "email": "user177@example.com",
+  "city": "Delhi",
+  "joined": {
+   "$date": "2022-10-07T00:00:00.000Z"
+  },
+  "loyalty_tier": "Gold"
+ },
+ {
+  "customer_id": "C0178",
+  "name": "Vivaan Verma",
+  "email": null,
+  "city": "Jaipur",
+  "joined": {
+   "$date": "2021-11-25T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0179",
+  "name": "Vivaan Joshi",
+  "email": "user179@example.com",
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2023-06-10T00:00:00.000Z"
+  },
+  "loyalty_tier": "Unassigned"
+ },
+ {
+  "customer_id": "C0180",
+  "name": "Neha Reddy",
+  "email": "user180@example.com",
+  "city": "Bengaluru",
+  "joined": {
+   "$date": "2022-10-21T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0181",
+  "name": "Neha Nair",
+  "email": "user181@example.com",
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2021-08-16T00:00:00.000Z"
+  },
+  "loyalty_tier": "Unassigned"
+ },
+ {
+  "customer_id": "C0182",
+  "name": "Arjun Das",
+  "email": "user182@example.com",
+  "city": "Chennai",
+  "joined": {
+   "$date": "2022-08-28T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0183",
+  "name": "Saanvi Khan",
+  "email": "user183@example.com",
+  "city": "Kolkata",
+  "joined": {
+   "$date": "2021-09-09T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0184",
+  "name": "Rohan Nair",
+  "email": "user184@example.com",
+  "city": "Bengaluru",
+  "joined": {
+   "$date": "2021-08-04T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0185",
+  "name": "Saanvi Patel",
+  "email": "user185@example.com",
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2022-05-08T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0186",
+  "name": "Meera Iyer",
+  "email": "user186@example.com",
+  "city": "Delhi",
+  "joined": {
+   "$date": "2022-06-01T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0187",
+  "name": "Riya Joshi",
+  "email": "user187@example.com",
+  "city": "Kolkata",
+  "joined": {
+   "$date": "2023-05-07T00:00:00.000Z"
+  },
+  "loyalty_tier": "Gold"
+ },
+ {
+  "customer_id": "C0188",
+  "name": "Karan Mehta",
+  "email": "user188@example.com",
+  "city": "Pune",
+  "joined": {
+   "$date": "2021-03-08T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0189",
+  "name": "Rohan Mehta",
+  "email": "user189@example.com",
+  "city": "Kolkata",
+  "joined": {
+   "$date": "2023-04-15T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0190",
+  "name": "Neha Joshi",
+  "email": "user190@example.com",
+  "city": "Delhi",
+  "joined": {
+   "$date": "2021-02-05T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0191",
+  "name": "Aditya Reddy",
+  "email": "user191@example.com",
+  "city": "Pune",
+  "joined": {
+   "$date": "2021-05-12T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0192",
+  "name": "Arjun Mehta",
+  "email": "user192@example.com",
+  "city": "Pune",
+  "joined": {
+   "$date": "2021-05-20T00:00:00.000Z"
+  },
+  "loyalty_tier": "Gold"
+ },
+ {
+  "customer_id": "C0193",
+  "name": "Diya Reddy",
+  "email": "user193@example.com",
+  "city": "Mumbai",
+  "joined": {
+   "$date": "2021-02-14T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0194",
+  "name": "Vivaan Joshi",
+  "email": "user194@example.com",
+  "city": "Pune",
+  "joined": {
+   "$date": "2022-10-11T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0195",
+  "name": "Kabir Sharma",
+  "email": "user195@example.com",
+  "city": "Bengaluru",
+  "joined": {
+   "$date": "2022-10-20T00:00:00.000Z"
+  },
+  "loyalty_tier": "Gold"
+ },
+ {
+  "customer_id": "C0196",
+  "name": "Ishaan Mehta",
+  "email": "user196@example.com",
+  "city": "Mumbai",
+  "joined": {
+   "$date": "2022-04-17T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0197",
+  "name": "Arjun Iyer",
+  "email": "user197@example.com",
+  "city": "Bengaluru",
+  "joined": {
+   "$date": "2021-05-16T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0198",
+  "name": "Vivaan Mehta",
+  "email": null,
+  "city": "Pune",
+  "joined": {
+   "$date": "2022-12-26T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0199",
+  "name": "Aditya Khan",
+  "email": "user199@example.com",
+  "city": "Bengaluru",
+  "joined": {
+   "$date": "2022-07-31T00:00:00.000Z"
+  },
+  "loyalty_tier": "Unassigned"
+ },
+ {
+  "customer_id": "C0200",
+  "name": "Karan Reddy",
+  "email": "user200@example.com",
+  "city": "Jaipur",
+  "joined": {
+   "$date": "2023-03-04T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0201",
+  "name": "Diya Gupta",
+  "email": "user201@example.com",
+  "city": "Chennai",
+  "joined": {
+   "$date": "2021-08-01T00:00:00.000Z"
+  },
+  "loyalty_tier": "Gold"
+ },
+ {
+  "customer_id": "C0202",
+  "name": "Pooja Reddy",
+  "email": "user202@example.com",
+  "city": "Chennai",
+  "joined": null,
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0203",
+  "name": "Karan Das",
+  "email": "user203@example.com",
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2022-08-21T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0204",
+  "name": "Karan Das",
+  "email": "user204@example.com",
+  "city": "Bengaluru",
+  "joined": {
+   "$date": "2022-05-17T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0205",
+  "name": "Karan Nair",
+  "email": "user205@example.com",
+  "city": "Pune",
+  "joined": {
+   "$date": "2022-11-25T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0206",
+  "name": "Diya Patel",
+  "email": "user206@example.com",
+  "city": "Bengaluru",
+  "joined": {
+   "$date": "2022-12-04T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0207",
+  "name": "Saanvi Mehta",
+  "email": "user207@example.com",
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2023-04-09T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0208",
+  "name": "Karan Joshi",
+  "email": "user208@example.com",
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2022-08-21T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0209",
+  "name": "Karan Singh",
+  "email": "user209@example.com",
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2021-11-13T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0210",
+  "name": "Pooja Khan",
+  "email": "user210@example.com",
+  "city": "Mumbai",
+  "joined": {
+   "$date": "2022-02-20T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0211",
+  "name": "Anaya Mehta",
+  "email": "user211@example.com",
+  "city": "Mumbai",
+  "joined": {
+   "$date": "2022-08-04T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0212",
+  "name": "Meera Sharma",
+  "email": "user212@example.com",
+  "city": "Delhi",
+  "joined": {
+   "$date": "2022-08-08T00:00:00.000Z"
+  },
+  "loyalty_tier": "Unassigned"
+ },
+ {
+  "customer_id": "C0213",
+  "name": "Aarav Iyer",
+  "email": "user213@example.com",
+  "city": "Delhi",
+  "joined": {
+   "$date": "2022-08-20T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0214",
+  "name": "Kabir Reddy",
+  "email": "user214@example.com",
+  "city": "Chennai",
+  "joined": {
+   "$date": "2023-02-15T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0215",
+  "name": "Anaya Patel",
+  "email": "user215@example.com",
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2022-02-15T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0216",
+  "name": "Kabir Reddy",
+  "email": "user216@example.com",
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2021-07-08T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0217",
+  "name": "Vivaan Singh",
+  "email": "user217@example.com",
+  "city": "Kolkata",
+  "joined": {
+   "$date": "2021-03-16T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0218",
+  "name": "Diya Iyer",
+  "email": "user218@example.com",
+  "city": "Delhi",
+  "joined": {
+   "$date": "2022-01-10T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0219",
+  "name": "Diya Sharma",
+  "email": "user219@example.com",
+  "city": "Bengaluru",
+  "joined": {
+   "$date": "2021-05-03T00:00:00.000Z"
+  },
+  "loyalty_tier": "Unassigned"
+ },
+ {
+  "customer_id": "C0220",
+  "name": "Aditya Nair",
+  "email": "user220@example.com",
+  "city": "Mumbai",
+  "joined": {
+   "$date": "2021-08-31T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0221",
+  "name": "Vivaan Patel",
+  "email": "user221@example.com",
+  "city": "Chennai",
+  "joined": {
+   "$date": "2022-07-01T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0222",
+  "name": "Aditya Das",
+  "email": "user222@example.com",
+  "city": "Pune",
+  "joined": {
+   "$date": "2021-05-28T00:00:00.000Z"
+  },
+  "loyalty_tier": "Gold"
+ },
+ {
+  "customer_id": "C0223",
+  "name": "Rohan Khan",
+  "email": "user223@example.com",
+  "city": "Delhi",
+  "joined": {
+   "$date": "2023-04-28T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0224",
+  "name": "Arjun Patel",
+  "email": "user224@example.com",
+  "city": "Chennai",
+  "joined": {
+   "$date": "2022-01-19T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0225",
+  "name": "Pooja Sharma",
+  "email": "user225@example.com",
+  "city": "Mumbai",
+  "joined": {
+   "$date": "2022-03-25T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0226",
+  "name": "Arjun Gupta",
+  "email": "user226@example.com",
+  "city": "Delhi",
+  "joined": {
+   "$date": "2021-05-17T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0227",
+  "name": "Ishaan Singh",
+  "email": "user227@example.com",
+  "city": "Pune",
+  "joined": {
+   "$date": "2021-06-24T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0228",
+  "name": "Ishaan Sharma",
+  "email": "user228@example.com",
+  "city": "Chennai",
+  "joined": {
+   "$date": "2022-08-09T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0229",
+  "name": "Riya Verma",
+  "email": "user229@example.com",
+  "city": "Bengaluru",
+  "joined": {
+   "$date": "2021-03-12T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0230",
+  "name": "Karan Das",
+  "email": "user230@example.com",
+  "city": "Kolkata",
+  "joined": {
+   "$date": "2021-05-24T00:00:00.000Z"
+  },
+  "loyalty_tier": "Gold"
+ },
+ {
+  "customer_id": "C0231",
+  "name": "Karan Khan",
+  "email": null,
+  "city": "Kolkata",
+  "joined": {
+   "$date": "2021-02-03T00:00:00.000Z"
+  },
+  "loyalty_tier": "Unassigned"
+ },
+ {
+  "customer_id": "C0232",
+  "name": "Arjun Das",
+  "email": "user232@example.com",
+  "city": "Bengaluru",
+  "joined": {
+   "$date": "2022-11-09T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0233",
+  "name": "Neha Reddy",
+  "email": "user233@example.com",
+  "city": "Kolkata",
+  "joined": {
+   "$date": "2021-03-09T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0234",
+  "name": "Aarav Gupta",
+  "email": "user234@example.com",
+  "city": "Mumbai",
+  "joined": {
+   "$date": "2021-02-27T00:00:00.000Z"
+  },
+  "loyalty_tier": "Gold"
+ },
+ {
+  "customer_id": "C0235",
+  "name": "Kabir Nair",
+  "email": "user235@example.com",
+  "city": "Bengaluru",
+  "joined": {
+   "$date": "2022-12-13T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0236",
+  "name": "Riya Nair",
+  "email": "user236@example.com",
+  "city": "Mumbai",
+  "joined": {
+   "$date": "2022-02-01T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0237",
+  "name": "Kabir Mehta",
+  "email": "user237@example.com",
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2021-11-22T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0238",
+  "name": "Kabir Verma",
+  "email": "user238@example.com",
+  "city": "Bengaluru",
+  "joined": {
+   "$date": "2022-02-28T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0239",
+  "name": "Aarav Das",
+  "email": "user239@example.com",
+  "city": "Delhi",
+  "joined": {
+   "$date": "2022-04-29T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0240",
+  "name": "Meera Khan",
+  "email": "user240@example.com",
+  "city": "Pune",
+  "joined": {
+   "$date": "2021-12-04T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0241",
+  "name": "Saanvi Joshi",
+  "email": "user241@example.com",
+  "city": "Kolkata",
+  "joined": {
+   "$date": "2023-05-07T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0242",
+  "name": "Kabir Patel",
+  "email": null,
+  "city": "Kolkata",
+  "joined": {
+   "$date": "2023-01-10T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0243",
+  "name": "Meera Nair",
+  "email": "user243@example.com",
+  "city": "Pune",
+  "joined": {
+   "$date": "2022-04-16T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0244",
+  "name": "Ishaan Joshi",
+  "email": null,
+  "city": "Chennai",
+  "joined": {
+   "$date": "2021-09-01T00:00:00.000Z"
+  },
+  "loyalty_tier": "Gold"
+ },
+ {
+  "customer_id": "C0245",
+  "name": "Anaya Iyer",
+  "email": "user245@example.com",
+  "city": "Mumbai",
+  "joined": {
+   "$date": "2021-03-28T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0246",
+  "name": "Sneha Das",
+  "email": "user246@example.com",
+  "city": "Kolkata",
+  "joined": {
+   "$date": "2023-06-10T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0247",
+  "name": "Sneha Mehta",
+  "email": "user247@example.com",
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2021-08-27T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0248",
+  "name": "Kabir Mehta",
+  "email": "user248@example.com",
+  "city": "Bengaluru",
+  "joined": {
+   "$date": "2021-04-11T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0249",
+  "name": "Aditya Reddy",
+  "email": "user249@example.com",
+  "city": "Jaipur",
+  "joined": {
+   "$date": "2021-10-19T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0250",
+  "name": "Riya Verma",
+  "email": "user250@example.com",
+  "city": "Kolkata",
+  "joined": {
+   "$date": "2022-07-29T00:00:00.000Z"
+  },
+  "loyalty_tier": "Unassigned"
+ },
+ {
+  "customer_id": "C0251",
+  "name": "Pooja Iyer",
+  "email": "user251@example.com",
+  "city": "Bengaluru",
+  "joined": {
+   "$date": "2022-09-06T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0252",
+  "name": "Kabir Joshi",
+  "email": "user252@example.com",
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2022-02-14T00:00:00.000Z"
+  },
+  "loyalty_tier": "Gold"
+ },
+ {
+  "customer_id": "C0253",
+  "name": "Kabir Sharma",
+  "email": null,
+  "city": "Pune",
+  "joined": {
+   "$date": "2021-11-04T00:00:00.000Z"
+  },
+  "loyalty_tier": "Unassigned"
+ },
+ {
+  "customer_id": "C0254",
+  "name": "Aditya Iyer",
+  "email": "user254@example.com",
+  "city": "Bengaluru",
+  "joined": {
+   "$date": "2021-10-17T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0255",
+  "name": "Sneha Mehta",
+  "email": "user255@example.com",
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2021-07-12T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0256",
+  "name": "Diya Iyer",
+  "email": "user256@example.com",
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2022-06-10T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0257",
+  "name": "Aditya Nair",
+  "email": null,
+  "city": "Bengaluru",
+  "joined": {
+   "$date": "2023-03-09T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0258",
+  "name": "Kabir Verma",
+  "email": "user258@example.com",
+  "city": "Kolkata",
+  "joined": {
+   "$date": "2023-04-25T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0259",
+  "name": "Rohan Iyer",
+  "email": "user259@example.com",
+  "city": "Pune",
+  "joined": {
+   "$date": "2022-07-11T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0260",
+  "name": "Riya Reddy",
+  "email": "user260@example.com",
+  "city": "Mumbai",
+  "joined": {
+   "$date": "2021-02-11T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0261",
+  "name": "Aarav Das",
+  "email": "user261@example.com",
+  "city": "Mumbai",
+  "joined": null,
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0262",
+  "name": "Diya Iyer",
+  "email": "user262@example.com",
+  "city": "Kolkata",
+  "joined": {
+   "$date": "2021-05-11T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0263",
+  "name": "Karan Patel",
+  "email": "user263@example.com",
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2022-05-21T00:00:00.000Z"
+  },
+  "loyalty_tier": "Unassigned"
+ },
+ {
+  "customer_id": "C0264",
+  "name": "Aditya Singh",
+  "email": "user264@example.com",
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2022-11-12T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0265",
+  "name": "Aarav Das",
+  "email": "user265@example.com",
+  "city": "Delhi",
+  "joined": {
+   "$date": "2023-01-21T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0266",
+  "name": "Aarav Sharma",
+  "email": "user266@example.com",
+  "city": "Pune",
+  "joined": {
+   "$date": "2022-12-21T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0267",
+  "name": "Vivaan Mehta",
+  "email": "user267@example.com",
+  "city": "Mumbai",
+  "joined": {
+   "$date": "2022-05-24T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0268",
+  "name": "Kabir Mehta",
+  "email": "user268@example.com",
+  "city": "Chennai",
+  "joined": {
+   "$date": "2022-02-02T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0269",
+  "name": "Meera Mehta",
+  "email": "user269@example.com",
+  "city": "Kolkata",
+  "joined": {
+   "$date": "2021-05-05T00:00:00.000Z"
+  },
+  "loyalty_tier": "Gold"
+ },
+ {
+  "customer_id": "C0270",
+  "name": "Karan Reddy",
+  "email": "user270@example.com",
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2022-03-03T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0271",
+  "name": "Pooja Singh",
+  "email": "user271@example.com",
+  "city": "Pune",
+  "joined": {
+   "$date": "2021-11-15T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0272",
+  "name": "Diya Sharma",
+  "email": "user272@example.com",
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2022-12-12T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0273",
+  "name": "Meera Patel",
+  "email": "user273@example.com",
+  "city": "Pune",
+  "joined": {
+   "$date": "2022-02-06T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0274",
+  "name": "Aarav Nair",
+  "email": "user274@example.com",
+  "city": "Chennai",
+  "joined": {
+   "$date": "2023-04-20T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0275",
+  "name": "Rohan Mehta",
+  "email": "user275@example.com",
+  "city": "Chennai",
+  "joined": {
+   "$date": "2023-05-11T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0276",
+  "name": "Sneha Patel",
+  "email": "user276@example.com",
+  "city": "Jaipur",
+  "joined": {
+   "$date": "2021-08-14T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0277",
+  "name": "Aarav Verma",
+  "email": "user277@example.com",
+  "city": "Mumbai",
+  "joined": {
+   "$date": "2022-04-24T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0278",
+  "name": "Rohan Verma",
+  "email": "user278@example.com",
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2021-04-01T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0279",
+  "name": "Saanvi Verma",
+  "email": "user279@example.com",
+  "city": "Chennai",
+  "joined": {
+   "$date": "2022-03-20T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0280",
+  "name": "Aarav Nair",
+  "email": "user280@example.com",
+  "city": "Chennai",
+  "joined": {
+   "$date": "2021-01-30T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0281",
+  "name": "Karan Sharma",
+  "email": "user281@example.com",
+  "city": "Pune",
+  "joined": {
+   "$date": "2023-03-25T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0282",
+  "name": "Vivaan Sharma",
+  "email": "user282@example.com",
+  "city": "Mumbai",
+  "joined": {
+   "$date": "2022-09-08T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0283",
+  "name": "Arjun Mehta",
+  "email": "user283@example.com",
+  "city": "Kolkata",
+  "joined": {
+   "$date": "2023-05-21T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0284",
+  "name": "Pooja Nair",
+  "email": "user284@example.com",
+  "city": "Delhi",
+  "joined": {
+   "$date": "2021-03-23T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0285",
+  "name": "Arjun Das",
+  "email": "user285@example.com",
+  "city": "Kolkata",
+  "joined": {
+   "$date": "2021-05-04T00:00:00.000Z"
+  },
+  "loyalty_tier": "Gold"
+ },
+ {
+  "customer_id": "C0286",
+  "name": "Arjun Verma",
+  "email": "user286@example.com",
+  "city": "Kolkata",
+  "joined": {
+   "$date": "2021-12-09T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0287",
+  "name": "Karan Verma",
+  "email": "user287@example.com",
+  "city": "Bengaluru",
+  "joined": {
+   "$date": "2023-06-18T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0288",
+  "name": "Aarav Nair",
+  "email": "user288@example.com",
+  "city": "Kolkata",
+  "joined": {
+   "$date": "2023-04-03T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0289",
+  "name": "Aarav Das",
+  "email": "user289@example.com",
+  "city": "Mumbai",
+  "joined": {
+   "$date": "2021-03-08T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0290",
+  "name": "Sneha Reddy",
+  "email": "user290@example.com",
+  "city": "Kolkata",
+  "joined": {
+   "$date": "2021-06-27T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0291",
+  "name": "Neha Singh",
+  "email": "user291@example.com",
+  "city": "Mumbai",
+  "joined": {
+   "$date": "2022-02-07T00:00:00.000Z"
+  },
+  "loyalty_tier": "Gold"
+ },
+ {
+  "customer_id": "C0292",
+  "name": "Arjun Mehta",
+  "email": "user292@example.com",
+  "city": "Bengaluru",
+  "joined": {
+   "$date": "2021-09-02T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0293",
+  "name": "Pooja Verma",
+  "email": "user293@example.com",
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2022-07-08T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0294",
+  "name": "Diya Verma",
+  "email": "user294@example.com",
+  "city": "Kolkata",
+  "joined": {
+   "$date": "2021-04-13T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0295",
+  "name": "Meera Singh",
+  "email": null,
+  "city": "Mumbai",
+  "joined": {
+   "$date": "2023-02-27T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0296",
+  "name": "Saanvi Gupta",
+  "email": "user296@example.com",
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2021-11-27T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0297",
+  "name": "Sneha Patel",
+  "email": "user297@example.com",
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2021-01-23T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0298",
+  "name": "Aarav Iyer",
+  "email": "user298@example.com",
+  "city": "Chennai",
+  "joined": {
+   "$date": "2022-03-08T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0299",
+  "name": "Pooja Das",
+  "email": "user299@example.com",
+  "city": "Kolkata",
+  "joined": {
+   "$date": "2021-02-21T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0300",
+  "name": "Karan Reddy",
+  "email": "user300@example.com",
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2022-07-13T00:00:00.000Z"
+  },
+  "loyalty_tier": "Gold"
+ },
+ {
+  "customer_id": "C0301",
+  "name": "Aarav Khan",
+  "email": "user301@example.com",
+  "city": "Kolkata",
+  "joined": {
+   "$date": "2021-08-06T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0302",
+  "name": "Arjun Nair",
+  "email": "user302@example.com",
+  "city": "Jaipur",
+  "joined": {
+   "$date": "2023-02-27T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0303",
+  "name": "Vivaan Singh",
+  "email": "user303@example.com",
+  "city": "Bengaluru",
+  "joined": {
+   "$date": "2022-04-02T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0304",
+  "name": "Anaya Joshi",
+  "email": "user304@example.com",
+  "city": "Delhi",
+  "joined": {
+   "$date": "2022-11-01T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0305",
+  "name": "Kabir Gupta",
+  "email": "user305@example.com",
+  "city": "Delhi",
+  "joined": {
+   "$date": "2022-02-14T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0306",
+  "name": "Diya Patel",
+  "email": "user306@example.com",
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2021-06-20T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0307",
+  "name": "Sneha Singh",
+  "email": null,
+  "city": "Mumbai",
+  "joined": {
+   "$date": "2022-12-20T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0308",
+  "name": "Rohan Sharma",
+  "email": "user308@example.com",
+  "city": "Delhi",
+  "joined": {
+   "$date": "2021-07-17T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0309",
+  "name": "Arjun Verma",
+  "email": "user309@example.com",
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2022-03-30T00:00:00.000Z"
+  },
+  "loyalty_tier": "Gold"
+ },
+ {
+  "customer_id": "C0310",
+  "name": "Ishaan Nair",
+  "email": "user310@example.com",
+  "city": "Bengaluru",
+  "joined": {
+   "$date": "2023-01-16T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0311",
+  "name": "Sneha Singh",
+  "email": "user311@example.com",
+  "city": "Bengaluru",
+  "joined": {
+   "$date": "2022-12-31T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0312",
+  "name": "Ishaan Nair",
+  "email": "user312@example.com",
+  "city": "Delhi",
+  "joined": {
+   "$date": "2023-04-24T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0313",
+  "name": "Riya Verma",
+  "email": null,
+  "city": "Bengaluru",
+  "joined": {
+   "$date": "2022-07-08T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0314",
+  "name": "Aarav Nair",
+  "email": "user314@example.com",
+  "city": "Pune",
+  "joined": {
+   "$date": "2021-10-23T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0315",
+  "name": "Saanvi Joshi",
+  "email": "user315@example.com",
+  "city": "Pune",
+  "joined": {
+   "$date": "2023-05-17T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0316",
+  "name": "Kabir Joshi",
+  "email": "user316@example.com",
+  "city": "Delhi",
+  "joined": {
+   "$date": "2021-03-23T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0317",
+  "name": "Vivaan Iyer",
+  "email": "user317@example.com",
+  "city": "Mumbai",
+  "joined": {
+   "$date": "2021-09-02T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0318",
+  "name": "Kabir Verma",
+  "email": "user318@example.com",
+  "city": "Kolkata",
+  "joined": {
+   "$date": "2022-03-10T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0319",
+  "name": "Anaya Singh",
+  "email": "user319@example.com",
+  "city": "Delhi",
+  "joined": {
+   "$date": "2021-08-31T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0320",
+  "name": "Neha Khan",
+  "email": "user320@example.com",
+  "city": "Chennai",
+  "joined": {
+   "$date": "2021-04-04T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0321",
+  "name": "Ishaan Gupta",
+  "email": "user321@example.com",
+  "city": "Chennai",
+  "joined": {
+   "$date": "2022-01-07T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0322",
+  "name": "Diya Patel",
+  "email": "user322@example.com",
+  "city": "Jaipur",
+  "joined": {
+   "$date": "2022-12-07T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0323",
+  "name": "Aarav Nair",
+  "email": null,
+  "city": "Bengaluru",
+  "joined": {
+   "$date": "2021-03-01T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0324",
+  "name": "Aarav Singh",
+  "email": "user324@example.com",
+  "city": "Pune",
+  "joined": {
+   "$date": "2021-10-06T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0325",
+  "name": "Pooja Singh",
+  "email": "user325@example.com",
+  "city": "Mumbai",
+  "joined": {
+   "$date": "2022-02-21T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0326",
+  "name": "Rohan Sharma",
+  "email": "user326@example.com",
+  "city": "Bengaluru",
+  "joined": {
+   "$date": "2022-05-15T00:00:00.000Z"
+  },
+  "loyalty_tier": "Gold"
+ },
+ {
+  "customer_id": "C0327",
+  "name": "Riya Gupta",
+  "email": "user327@example.com",
+  "city": "Kolkata",
+  "joined": {
+   "$date": "2023-03-19T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0328",
+  "name": "Anaya Sharma",
+  "email": "user328@example.com",
+  "city": "Mumbai",
+  "joined": {
+   "$date": "2022-05-28T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0329",
+  "name": "Anaya Joshi",
+  "email": "user329@example.com",
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2022-02-26T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0330",
+  "name": "Neha Joshi",
+  "email": null,
+  "city": "Bengaluru",
+  "joined": {
+   "$date": "2022-07-24T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0331",
+  "name": "Vivaan Mehta",
+  "email": "user331@example.com",
+  "city": "Bengaluru",
+  "joined": {
+   "$date": "2022-02-02T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0332",
+  "name": "Neha Mehta",
+  "email": "user332@example.com",
+  "city": "Mumbai",
+  "joined": {
+   "$date": "2022-02-19T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0333",
+  "name": "Ishaan Khan",
+  "email": "user333@example.com",
+  "city": "Chennai",
+  "joined": {
+   "$date": "2022-09-05T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0334",
+  "name": "Karan Nair",
+  "email": "user334@example.com",
+  "city": "Bengaluru",
+  "joined": {
+   "$date": "2021-01-22T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0335",
+  "name": "Kabir Reddy",
+  "email": "user335@example.com",
+  "city": "Delhi",
+  "joined": {
+   "$date": "2021-07-29T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0336",
+  "name": "Riya Reddy",
+  "email": "user336@example.com",
+  "city": "Chennai",
+  "joined": {
+   "$date": "2021-02-10T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0337",
+  "name": "Sneha Das",
+  "email": "user337@example.com",
+  "city": "Kolkata",
+  "joined": {
+   "$date": "2021-01-23T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0338",
+  "name": "Aarav Joshi",
+  "email": "user338@example.com",
+  "city": "Delhi",
+  "joined": {
+   "$date": "2022-08-07T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0339",
+  "name": "Meera Iyer",
+  "email": "user339@example.com",
+  "city": "Delhi",
+  "joined": {
+   "$date": "2021-05-31T00:00:00.000Z"
+  },
+  "loyalty_tier": "Gold"
+ },
+ {
+  "customer_id": "C0340",
+  "name": "Ishaan Mehta",
+  "email": "user340@example.com",
+  "city": "Kolkata",
+  "joined": {
+   "$date": "2021-04-08T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0341",
+  "name": "Riya Das",
+  "email": "user341@example.com",
+  "city": "Delhi",
+  "joined": {
+   "$date": "2022-10-22T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0342",
+  "name": "Ishaan Das",
+  "email": "user342@example.com",
+  "city": "Bengaluru",
+  "joined": {
+   "$date": "2021-02-17T00:00:00.000Z"
+  },
+  "loyalty_tier": "Gold"
+ },
+ {
+  "customer_id": "C0343",
+  "name": "Diya Gupta",
+  "email": "user343@example.com",
+  "city": "Delhi",
+  "joined": {
+   "$date": "2021-04-28T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0344",
+  "name": "Riya Khan",
+  "email": "user344@example.com",
+  "city": "Kolkata",
+  "joined": {
+   "$date": "2023-02-02T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0345",
+  "name": "Aarav Sharma",
+  "email": "user345@example.com",
+  "city": "Kolkata",
+  "joined": {
+   "$date": "2023-05-29T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0346",
+  "name": "Kabir Nair",
+  "email": "user346@example.com",
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2022-07-02T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0347",
+  "name": "Riya Patel",
+  "email": "user347@example.com",
+  "city": "Kolkata",
+  "joined": {
+   "$date": "2022-12-01T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0348",
+  "name": "Saanvi Singh",
+  "email": "user348@example.com",
+  "city": "Jaipur",
+  "joined": {
+   "$date": "2022-09-22T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0349",
+  "name": "Saanvi Singh",
+  "email": "user349@example.com",
+  "city": "Chennai",
+  "joined": {
+   "$date": "2022-04-21T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0350",
+  "name": "Vivaan Patel",
+  "email": "user350@example.com",
+  "city": "Delhi",
+  "joined": {
+   "$date": "2021-12-08T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0351",
+  "name": "Pooja Sharma",
+  "email": "user351@example.com",
+  "city": "Delhi",
+  "joined": {
+   "$date": "2023-02-05T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0352",
+  "name": "Aditya Reddy",
+  "email": "user352@example.com",
+  "city": "Jaipur",
+  "joined": {
+   "$date": "2023-04-27T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0353",
+  "name": "Kabir Mehta",
+  "email": "user353@example.com",
+  "city": "Bengaluru",
+  "joined": {
+   "$date": "2021-09-17T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0354",
+  "name": "Sneha Nair",
+  "email": "user354@example.com",
+  "city": "Pune",
+  "joined": {
+   "$date": "2021-03-27T00:00:00.000Z"
+  },
+  "loyalty_tier": "Gold"
+ },
+ {
+  "customer_id": "C0355",
+  "name": "Kabir Gupta",
+  "email": "user355@example.com",
+  "city": "Bengaluru",
+  "joined": {
+   "$date": "2021-11-03T00:00:00.000Z"
+  },
+  "loyalty_tier": "Gold"
+ },
+ {
+  "customer_id": "C0356",
+  "name": "Saanvi Sharma",
+  "email": "user356@example.com",
+  "city": "Delhi",
+  "joined": {
+   "$date": "2022-06-05T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0357",
+  "name": "Saanvi Nair",
+  "email": "user357@example.com",
+  "city": "Bengaluru",
+  "joined": {
+   "$date": "2022-04-11T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0358",
+  "name": "Rohan Sharma",
+  "email": "user358@example.com",
+  "city": "Pune",
+  "joined": {
+   "$date": "2021-07-29T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0359",
+  "name": "Aarav Verma",
+  "email": "user359@example.com",
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2023-04-29T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0360",
+  "name": "Karan Singh",
+  "email": "user360@example.com",
+  "city": "Chennai",
+  "joined": {
+   "$date": "2021-10-22T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0361",
+  "name": "Aditya Khan",
+  "email": "user361@example.com",
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2021-11-01T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0362",
+  "name": "Anaya Mehta",
+  "email": null,
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2021-09-05T00:00:00.000Z"
+  },
+  "loyalty_tier": "Gold"
+ },
+ {
+  "customer_id": "C0363",
+  "name": "Karan Das",
+  "email": "user363@example.com",
+  "city": "Kolkata",
+  "joined": {
+   "$date": "2022-04-11T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0364",
+  "name": "Aarav Iyer",
+  "email": "user364@example.com",
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2021-09-03T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0365",
+  "name": "Sneha Patel",
+  "email": "user365@example.com",
+  "city": "Mumbai",
+  "joined": {
+   "$date": "2022-08-14T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0366",
+  "name": "Kabir Nair",
+  "email": "user366@example.com",
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2022-08-09T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0367",
+  "name": "Arjun Gupta",
+  "email": "user367@example.com",
+  "city": "Mumbai",
+  "joined": {
+   "$date": "2022-03-17T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0368",
+  "name": "Ishaan Singh",
+  "email": "user368@example.com",
+  "city": "Jaipur",
+  "joined": {
+   "$date": "2022-08-29T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0369",
+  "name": "Ishaan Singh",
+  "email": "user369@example.com",
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2021-02-13T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0370",
+  "name": "Meera Iyer",
+  "email": "user370@example.com",
+  "city": "Pune",
+  "joined": {
+   "$date": "2021-03-17T00:00:00.000Z"
+  },
+  "loyalty_tier": "Unassigned"
+ },
+ {
+  "customer_id": "C0371",
+  "name": "Ishaan Sharma",
+  "email": "user371@example.com",
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2022-08-17T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0372",
+  "name": "Neha Nair",
+  "email": "user372@example.com",
+  "city": "Delhi",
+  "joined": {
+   "$date": "2022-02-19T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0373",
+  "name": "Pooja Das",
+  "email": "user373@example.com",
+  "city": "Pune",
+  "joined": {
+   "$date": "2023-05-04T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0374",
+  "name": "Riya Reddy",
+  "email": "user374@example.com",
+  "city": "Kolkata",
+  "joined": {
+   "$date": "2021-10-29T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0375",
+  "name": "Sneha Nair",
+  "email": "user375@example.com",
+  "city": "Mumbai",
+  "joined": {
+   "$date": "2021-06-23T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0376",
+  "name": "Arjun Singh",
+  "email": "user376@example.com",
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2022-01-03T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0377",
+  "name": "Neha Sharma",
+  "email": "user377@example.com",
+  "city": "Kolkata",
+  "joined": {
+   "$date": "2021-10-05T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0378",
+  "name": "Saanvi Nair",
+  "email": "user378@example.com",
+  "city": "Mumbai",
+  "joined": {
+   "$date": "2021-10-09T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0379",
+  "name": "Aarav Iyer",
+  "email": null,
+  "city": "Mumbai",
+  "joined": {
+   "$date": "2022-05-06T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0380",
+  "name": "Saanvi Mehta",
+  "email": null,
+  "city": "Delhi",
+  "joined": {
+   "$date": "2022-05-13T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0381",
+  "name": "Karan Reddy",
+  "email": "user381@example.com",
+  "city": "Bengaluru",
+  "joined": {
+   "$date": "2022-06-26T00:00:00.000Z"
+  },
+  "loyalty_tier": "Gold"
+ },
+ {
+  "customer_id": "C0382",
+  "name": "Aditya Nair",
+  "email": "user382@example.com",
+  "city": "Bengaluru",
+  "joined": {
+   "$date": "2021-09-04T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0383",
+  "name": "Meera Mehta",
+  "email": "user383@example.com",
+  "city": "Kolkata",
+  "joined": {
+   "$date": "2022-06-27T00:00:00.000Z"
+  },
+  "loyalty_tier": "Gold"
+ },
+ {
+  "customer_id": "C0384",
+  "name": "Aarav Gupta",
+  "email": "user384@example.com",
+  "city": "Mumbai",
+  "joined": {
+   "$date": "2021-10-21T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0385",
+  "name": "Rohan Reddy",
+  "email": "user385@example.com",
+  "city": "Pune",
+  "joined": {
+   "$date": "2022-02-06T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0386",
+  "name": "Anaya Gupta",
+  "email": "user386@example.com",
+  "city": "Mumbai",
+  "joined": {
+   "$date": "2021-11-28T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0387",
+  "name": "Pooja Das",
+  "email": "user387@example.com",
+  "city": "Chennai",
+  "joined": null,
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0388",
+  "name": "Neha Joshi",
+  "email": "user388@example.com",
+  "city": "Chennai",
+  "joined": {
+   "$date": "2021-05-13T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0389",
+  "name": "Pooja Das",
+  "email": "user389@example.com",
+  "city": "Bengaluru",
+  "joined": {
+   "$date": "2022-09-02T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0390",
+  "name": "Ishaan Patel",
+  "email": "user390@example.com",
+  "city": "Bengaluru",
+  "joined": {
+   "$date": "2022-08-20T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0391",
+  "name": "Arjun Iyer",
+  "email": "user391@example.com",
+  "city": "Delhi",
+  "joined": {
+   "$date": "2021-08-15T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0392",
+  "name": "Anaya Khan",
+  "email": "user392@example.com",
+  "city": "Kolkata",
+  "joined": {
+   "$date": "2022-02-28T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0393",
+  "name": "Aditya Iyer",
+  "email": "user393@example.com",
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2022-09-07T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0394",
+  "name": "Anaya Reddy",
+  "email": "user394@example.com",
+  "city": "Delhi",
+  "joined": {
+   "$date": "2022-04-29T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0395",
+  "name": "Saanvi Sharma",
+  "email": "user395@example.com",
+  "city": "Mumbai",
+  "joined": {
+   "$date": "2021-01-29T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0396",
+  "name": "Sneha Das",
+  "email": "user396@example.com",
+  "city": "Pune",
+  "joined": {
+   "$date": "2022-11-15T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0397",
+  "name": "Anaya Mehta",
+  "email": "user397@example.com",
+  "city": "Kolkata",
+  "joined": {
+   "$date": "2022-07-21T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0398",
+  "name": "Aditya Singh",
+  "email": "user398@example.com",
+  "city": "Mumbai",
+  "joined": {
+   "$date": "2021-10-30T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0399",
+  "name": "Diya Joshi",
+  "email": "user399@example.com",
+  "city": "Mumbai",
+  "joined": {
+   "$date": "2021-04-06T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0400",
+  "name": "Aarav Singh",
+  "email": "user400@example.com",
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2023-02-23T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0401",
+  "name": "Diya Das",
+  "email": "user401@example.com",
+  "city": "Bengaluru",
+  "joined": {
+   "$date": "2021-07-26T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0402",
+  "name": "Kabir Reddy",
+  "email": "user402@example.com",
+  "city": "Jaipur",
+  "joined": {
+   "$date": "2022-09-25T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0403",
+  "name": "Karan Khan",
+  "email": "user403@example.com",
+  "city": "Bengaluru",
+  "joined": {
+   "$date": "2021-12-11T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0404",
+  "name": "Diya Khan",
+  "email": "user404@example.com",
+  "city": "Kolkata",
+  "joined": null,
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0405",
+  "name": "Anaya Sharma",
+  "email": "user405@example.com",
+  "city": "Jaipur",
+  "joined": {
+   "$date": "2021-06-13T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0406",
+  "name": "Vivaan Das",
+  "email": "user406@example.com",
+  "city": "Bengaluru",
+  "joined": {
+   "$date": "2022-05-21T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0407",
+  "name": "Anaya Mehta",
+  "email": "user407@example.com",
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2023-03-30T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0408",
+  "name": "Riya Das",
+  "email": "user408@example.com",
+  "city": "Mumbai",
+  "joined": {
+   "$date": "2023-01-17T00:00:00.000Z"
+  },
+  "loyalty_tier": "Unassigned"
+ },
+ {
+  "customer_id": "C0409",
+  "name": "Aarav Iyer",
+  "email": "user409@example.com",
+  "city": "Chennai",
+  "joined": {
+   "$date": "2021-07-10T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0410",
+  "name": "Sneha Gupta",
+  "email": "user410@example.com",
+  "city": "Kolkata",
+  "joined": {
+   "$date": "2021-06-30T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0411",
+  "name": "Ishaan Sharma",
+  "email": "user411@example.com",
+  "city": "Pune",
+  "joined": {
+   "$date": "2021-06-26T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0412",
+  "name": "Anaya Verma",
+  "email": "user412@example.com",
+  "city": "Mumbai",
+  "joined": {
+   "$date": "2021-06-08T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0413",
+  "name": "Rohan Nair",
+  "email": "user413@example.com",
+  "city": "Jaipur",
+  "joined": {
+   "$date": "2021-01-16T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0414",
+  "name": "Riya Joshi",
+  "email": "user414@example.com",
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2022-11-02T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0415",
+  "name": "Diya Sharma",
+  "email": "user415@example.com",
+  "city": "Delhi",
+  "joined": {
+   "$date": "2022-03-24T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0416",
+  "name": "Aarav Patel",
+  "email": "user416@example.com",
+  "city": "Delhi",
+  "joined": {
+   "$date": "2023-01-19T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0417",
+  "name": "Ishaan Nair",
+  "email": "user417@example.com",
+  "city": "Delhi",
+  "joined": {
+   "$date": "2021-03-29T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0418",
+  "name": "Saanvi Khan",
+  "email": "user418@example.com",
+  "city": "Pune",
+  "joined": {
+   "$date": "2022-09-03T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0419",
+  "name": "Diya Nair",
+  "email": "user419@example.com",
+  "city": "Mumbai",
+  "joined": {
+   "$date": "2022-03-05T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0420",
+  "name": "Anaya Patel",
+  "email": "user420@example.com",
+  "city": "Pune",
+  "joined": {
+   "$date": "2021-12-06T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0421",
+  "name": "Anaya Reddy",
+  "email": "user421@example.com",
+  "city": "Bengaluru",
+  "joined": {
+   "$date": "2022-05-28T00:00:00.000Z"
+  },
+  "loyalty_tier": "Gold"
+ },
+ {
+  "customer_id": "C0422",
+  "name": "Neha Patel",
+  "email": null,
+  "city": "Kolkata",
+  "joined": {
+   "$date": "2022-05-08T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0423",
+  "name": "Saanvi Gupta",
+  "email": "user423@example.com",
+  "city": "Jaipur",
+  "joined": {
+   "$date": "2021-11-26T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0424",
+  "name": "Karan Iyer",
+  "email": "user424@example.com",
+  "city": "Delhi",
+  "joined": {
+   "$date": "2022-07-22T00:00:00.000Z"
+  },
+  "loyalty_tier": "Gold"
+ },
+ {
+  "customer_id": "C0425",
+  "name": "Aditya Mehta",
+  "email": "user425@example.com",
+  "city": "Delhi",
+  "joined": {
+   "$date": "2021-06-09T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0426",
+  "name": "Aditya Patel",
+  "email": "user426@example.com",
+  "city": "Hyderabad",
+  "joined": null,
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0427",
+  "name": "Rohan Khan",
+  "email": "user427@example.com",
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2021-06-24T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0428",
+  "name": "Saanvi Mehta",
+  "email": "user428@example.com",
+  "city": "Jaipur",
+  "joined": {
+   "$date": "2021-07-15T00:00:00.000Z"
+  },
+  "loyalty_tier": "Gold"
+ },
+ {
+  "customer_id": "C0429",
+  "name": "Ishaan Iyer",
+  "email": "user429@example.com",
+  "city": "Pune",
+  "joined": {
+   "$date": "2021-08-02T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0430",
+  "name": "Aditya Verma",
+  "email": "user430@example.com",
+  "city": "Delhi",
+  "joined": {
+   "$date": "2023-02-16T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0431",
+  "name": "Anaya Singh",
+  "email": "user431@example.com",
+  "city": "Chennai",
+  "joined": {
+   "$date": "2022-09-19T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0432",
+  "name": "Aarav Verma",
+  "email": "user432@example.com",
+  "city": "Kolkata",
+  "joined": {
+   "$date": "2021-04-15T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0433",
+  "name": "Anaya Khan",
+  "email": "user433@example.com",
+  "city": "Delhi",
+  "joined": {
+   "$date": "2021-09-05T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0434",
+  "name": "Kabir Das",
+  "email": "user434@example.com",
+  "city": "Bengaluru",
+  "joined": {
+   "$date": "2021-10-16T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0435",
+  "name": "Meera Joshi",
+  "email": "user435@example.com",
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2022-05-30T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0436",
+  "name": "Aditya Joshi",
+  "email": "user436@example.com",
+  "city": "Delhi",
+  "joined": {
+   "$date": "2022-02-06T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0437",
+  "name": "Anaya Gupta",
+  "email": "user437@example.com",
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2022-12-21T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0438",
+  "name": "Neha Gupta",
+  "email": "user438@example.com",
+  "city": "Chennai",
+  "joined": {
+   "$date": "2021-05-28T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0439",
+  "name": "Riya Singh",
+  "email": "user439@example.com",
+  "city": "Jaipur",
+  "joined": {
+   "$date": "2023-03-12T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0440",
+  "name": "Rohan Sharma",
+  "email": "user440@example.com",
+  "city": "Kolkata",
+  "joined": {
+   "$date": "2022-05-27T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0441",
+  "name": "Sneha Iyer",
+  "email": "user441@example.com",
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2021-02-11T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0442",
+  "name": "Karan Nair",
+  "email": null,
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2022-08-23T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0443",
+  "name": "Neha Verma",
+  "email": "user443@example.com",
+  "city": "Pune",
+  "joined": {
+   "$date": "2022-09-12T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0444",
+  "name": "Diya Iyer",
+  "email": "user444@example.com",
+  "city": "Jaipur",
+  "joined": null,
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0445",
+  "name": "Ishaan Mehta",
+  "email": "user445@example.com",
+  "city": "Mumbai",
+  "joined": {
+   "$date": "2021-03-21T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0446",
+  "name": "Vivaan Patel",
+  "email": "user446@example.com",
+  "city": "Pune",
+  "joined": {
+   "$date": "2023-06-12T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0447",
+  "name": "Diya Khan",
+  "email": "user447@example.com",
+  "city": "Mumbai",
+  "joined": {
+   "$date": "2022-11-03T00:00:00.000Z"
+  },
+  "loyalty_tier": "Gold"
+ },
+ {
+  "customer_id": "C0448",
+  "name": "Aarav Singh",
+  "email": "user448@example.com",
+  "city": "Jaipur",
+  "joined": {
+   "$date": "2021-11-03T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0449",
+  "name": "Neha Sharma",
+  "email": "user449@example.com",
+  "city": "Pune",
+  "joined": {
+   "$date": "2022-04-11T00:00:00.000Z"
+  },
+  "loyalty_tier": "Gold"
+ },
+ {
+  "customer_id": "C0450",
+  "name": "Vivaan Reddy",
+  "email": "user450@example.com",
+  "city": "Pune",
+  "joined": {
+   "$date": "2022-09-08T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0451",
+  "name": "Arjun Mehta",
+  "email": "user451@example.com",
+  "city": "Mumbai",
+  "joined": {
+   "$date": "2021-08-17T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0452",
+  "name": "Arjun Reddy",
+  "email": "user452@example.com",
+  "city": "Kolkata",
+  "joined": {
+   "$date": "2021-07-16T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0453",
+  "name": "Kabir Verma",
+  "email": "user453@example.com",
+  "city": "Jaipur",
+  "joined": {
+   "$date": "2021-02-04T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0454",
+  "name": "Ishaan Reddy",
+  "email": "user454@example.com",
+  "city": "Jaipur",
+  "joined": {
+   "$date": "2022-08-15T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0455",
+  "name": "Arjun Khan",
+  "email": "user455@example.com",
+  "city": "Jaipur",
+  "joined": {
+   "$date": "2021-10-18T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0456",
+  "name": "Meera Joshi",
+  "email": "user456@example.com",
+  "city": "Delhi",
+  "joined": {
+   "$date": "2021-12-18T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0457",
+  "name": "Anaya Patel",
+  "email": "user457@example.com",
+  "city": "Mumbai",
+  "joined": {
+   "$date": "2022-07-29T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0458",
+  "name": "Pooja Das",
+  "email": "user458@example.com",
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2021-06-18T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0459",
+  "name": "Anaya Nair",
+  "email": "user459@example.com",
+  "city": "Mumbai",
+  "joined": {
+   "$date": "2021-06-29T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0460",
+  "name": "Aarav Nair",
+  "email": "user460@example.com",
+  "city": "Pune",
+  "joined": null,
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0461",
+  "name": "Saanvi Mehta",
+  "email": "user461@example.com",
+  "city": "Mumbai",
+  "joined": {
+   "$date": "2021-10-08T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0462",
+  "name": "Riya Sharma",
+  "email": "user462@example.com",
+  "city": "Jaipur",
+  "joined": {
+   "$date": "2021-01-10T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0463",
+  "name": "Diya Verma",
+  "email": "user463@example.com",
+  "city": "Jaipur",
+  "joined": {
+   "$date": "2022-06-08T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0464",
+  "name": "Karan Nair",
+  "email": "user464@example.com",
+  "city": "Bengaluru",
+  "joined": {
+   "$date": "2023-05-12T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0465",
+  "name": "Ishaan Nair",
+  "email": "user465@example.com",
+  "city": "Bengaluru",
+  "joined": {
+   "$date": "2021-03-14T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0466",
+  "name": "Diya Sharma",
+  "email": "user466@example.com",
+  "city": "Jaipur",
+  "joined": {
+   "$date": "2023-04-28T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0467",
+  "name": "Vivaan Iyer",
+  "email": "user467@example.com",
+  "city": "Delhi",
+  "joined": {
+   "$date": "2021-08-06T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0468",
+  "name": "Sneha Das",
+  "email": "user468@example.com",
+  "city": "Chennai",
+  "joined": {
+   "$date": "2022-07-23T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0469",
+  "name": "Saanvi Singh",
+  "email": "user469@example.com",
+  "city": "Mumbai",
+  "joined": {
+   "$date": "2021-05-22T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0470",
+  "name": "Aarav Mehta",
+  "email": "user470@example.com",
+  "city": "Pune",
+  "joined": {
+   "$date": "2021-09-08T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0471",
+  "name": "Riya Joshi",
+  "email": "user471@example.com",
+  "city": "Pune",
+  "joined": {
+   "$date": "2023-03-05T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0472",
+  "name": "Meera Singh",
+  "email": "user472@example.com",
+  "city": "Mumbai",
+  "joined": {
+   "$date": "2022-10-24T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0473",
+  "name": "Arjun Joshi",
+  "email": "user473@example.com",
+  "city": "Jaipur",
+  "joined": {
+   "$date": "2023-03-24T00:00:00.000Z"
+  },
+  "loyalty_tier": "Gold"
+ },
+ {
+  "customer_id": "C0474",
+  "name": "Aditya Sharma",
+  "email": "user474@example.com",
+  "city": "Pune",
+  "joined": {
+   "$date": "2021-07-23T00:00:00.000Z"
+  },
+  "loyalty_tier": "Gold"
+ },
+ {
+  "customer_id": "C0475",
+  "name": "Kabir Singh",
+  "email": "user475@example.com",
+  "city": "Kolkata",
+  "joined": {
+   "$date": "2021-01-18T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0476",
+  "name": "Ishaan Gupta",
+  "email": "user476@example.com",
+  "city": "Mumbai",
+  "joined": {
+   "$date": "2021-02-20T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0477",
+  "name": "Aditya Reddy",
+  "email": "user477@example.com",
+  "city": "Pune",
+  "joined": {
+   "$date": "2021-06-13T00:00:00.000Z"
+  },
+  "loyalty_tier": "Gold"
+ },
+ {
+  "customer_id": "C0478",
+  "name": "Riya Iyer",
+  "email": null,
+  "city": "Jaipur",
+  "joined": {
+   "$date": "2021-12-05T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0479",
+  "name": "Riya Patel",
+  "email": "user479@example.com",
+  "city": "Jaipur",
+  "joined": {
+   "$date": "2021-04-19T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0480",
+  "name": "Sneha Reddy",
+  "email": "user480@example.com",
+  "city": "Pune",
+  "joined": {
+   "$date": "2021-08-07T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0481",
+  "name": "Kabir Gupta",
+  "email": null,
+  "city": "Mumbai",
+  "joined": {
+   "$date": "2021-04-01T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0482",
+  "name": "Anaya Patel",
+  "email": null,
+  "city": "Mumbai",
+  "joined": {
+   "$date": "2022-06-10T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0483",
+  "name": "Aarav Das",
+  "email": "user483@example.com",
+  "city": "Kolkata",
+  "joined": {
+   "$date": "2022-02-19T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0484",
+  "name": "Meera Reddy",
+  "email": "user484@example.com",
+  "city": "Kolkata",
+  "joined": {
+   "$date": "2022-09-04T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0485",
+  "name": "Kabir Khan",
+  "email": "user485@example.com",
+  "city": "Pune",
+  "joined": {
+   "$date": "2021-11-26T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0486",
+  "name": "Ishaan Iyer",
+  "email": "user486@example.com",
+  "city": "Kolkata",
+  "joined": {
+   "$date": "2022-03-14T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0487",
+  "name": "Arjun Reddy",
+  "email": "user487@example.com",
+  "city": "Kolkata",
+  "joined": {
+   "$date": "2021-05-23T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0488",
+  "name": "Saanvi Patel",
+  "email": "user488@example.com",
+  "city": "Delhi",
+  "joined": {
+   "$date": "2021-07-08T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0489",
+  "name": "Rohan Verma",
+  "email": "user489@example.com",
+  "city": "Pune",
+  "joined": {
+   "$date": "2023-01-12T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0490",
+  "name": "Aarav Khan",
+  "email": "user490@example.com",
+  "city": "Bengaluru",
+  "joined": {
+   "$date": "2021-08-23T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0491",
+  "name": "Vivaan Singh",
+  "email": "user491@example.com",
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2021-10-05T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0492",
+  "name": "Karan Joshi",
+  "email": "user492@example.com",
+  "city": "Kolkata",
+  "joined": {
+   "$date": "2022-01-06T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0493",
+  "name": "Aditya Singh",
+  "email": "user493@example.com",
+  "city": "Hyderabad",
+  "joined": {
+   "$date": "2023-06-15T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0494",
+  "name": "Saanvi Singh",
+  "email": null,
+  "city": "Kolkata",
+  "joined": {
+   "$date": "2022-12-17T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0495",
+  "name": "Karan Reddy",
+  "email": "user495@example.com",
+  "city": "Bengaluru",
+  "joined": {
+   "$date": "2021-07-18T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0496",
+  "name": "Saanvi Gupta",
+  "email": "user496@example.com",
+  "city": "Mumbai",
+  "joined": {
+   "$date": "2021-09-20T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0497",
+  "name": "Ishaan Das",
+  "email": "user497@example.com",
+  "city": "Kolkata",
+  "joined": {
+   "$date": "2023-05-23T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0498",
+  "name": "Neha Verma",
+  "email": "user498@example.com",
+  "city": "Pune",
+  "joined": {
+   "$date": "2021-05-28T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ },
+ {
+  "customer_id": "C0499",
+  "name": "Diya Patel",
+  "email": "user499@example.com",
+  "city": "Bengaluru",
+  "joined": {
+   "$date": "2021-10-03T00:00:00.000Z"
+  },
+  "loyalty_tier": "Silver"
+ },
+ {
+  "customer_id": "C0500",
+  "name": "Meera Sharma",
+  "email": "user500@example.com",
+  "city": "Delhi",
+  "joined": {
+   "$date": "2021-02-26T00:00:00.000Z"
+  },
+  "loyalty_tier": "Bronze"
+ }
+]

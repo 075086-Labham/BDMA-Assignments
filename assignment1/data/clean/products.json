@@ -1,0 +1,842 @@
+[
+ {
+  "product_id": "P001",
+  "name": "Grocery Item 1",
+  "category": "Grocery",
+  "unit_price": 325.38,
+  "cost": 226.12
+ },
+ {
+  "product_id": "P002",
+  "name": "Grocery Item 2",
+  "category": "Grocery",
+  "unit_price": 137.87,
+  "cost": 79.84
+ },
+ {
+  "product_id": "P003",
+  "name": "Grocery Item 3",
+  "category": "Grocery",
+  "unit_price": 197.51,
+  "cost": 140.52
+ },
+ {
+  "product_id": "P004",
+  "name": "Grocery Item 4",
+  "category": "Grocery",
+  "unit_price": 245.34,
+  "cost": 159.79
+ },
+ {
+  "product_id": "P005",
+  "name": "Grocery Item 5",
+  "category": "Grocery",
+  "unit_price": 211.75,
+  "cost": 119.76
+ },
+ {
+  "product_id": "P006",
+  "name": "Grocery Item 6",
+  "category": "Grocery",
+  "unit_price": 43.28,
+  "cost": 30.92
+ },
+ {
+  "product_id": "P007",
+  "name": "Grocery Item 7",
+  "category": "Grocery",
+  "unit_price": 262.31,
+  "cost": 152.48
+ },
+ {
+  "product_id": "P008",
+  "name": "Grocery Item 8",
+  "category": "Grocery",
+  "unit_price": 212.9,
+  "cost": 157.68
+ },
+ {
+  "product_id": "P009",
+  "name": "Grocery Item 9",
+  "category": "Grocery",
+  "unit_price": 27.81,
+  "cost": 22.95
+ },
+ {
+  "product_id": "P010",
+  "name": "Grocery Item 10",
+  "category": "Grocery",
+  "unit_price": 57.69,
+  "cost": 33.98
+ },
+ {
+  "product_id": "P011",
+  "name": "Grocery Item 11",
+  "category": "Grocery",
+  "unit_price": 80.47,
+  "cost": 65.69
+ },
+ {
+  "product_id": "P012",
+  "name": "Grocery Item 12",
+  "category": "Grocery",
+  "unit_price": 42.2,
+  "cost": 31.8
+ },
+ {
+  "product_id": "P013",
+  "name": "Grocery Item 13",
+  "category": "Grocery",
+  "unit_price": 51.25,
+  "cost": 30.78
+ },
+ {
+  "product_id": "P014",
+  "name": "Grocery Item 14",
+  "category": "Grocery",
+  "unit_price": 303.67,
+  "cost": 229.61
+ },
+ {
+  "product_id": "P015",
+  "name": "Grocery Item 15",
+  "category": "Grocery",
+  "unit_price": 161.24,
+  "cost": 94.95
+ },
+ {
+  "product_id": "P016",
+  "name": "Grocery Item 16",
+  "category": "Grocery",
+  "unit_price": 176.15,
+  "cost": 120
+ },
+ {
+  "product_id": "P017",
+  "name": "Grocery Item 17",
+  "category": "Grocery",
+  "unit_price": 47.28,
+  "cost": 32.67
+ },
+ {
+  "product_id": "P018",
+  "name": "Grocery Item 18",
+  "category": "Grocery",
+  "unit_price": 321.32,
+  "cost": 262.01
+ },
+ {
+  "product_id": "P019",
+  "name": "Grocery Item 19",
+  "category": "Grocery",
+  "unit_price": 191.78,
+  "cost": 152.86
+ },
+ {
+  "product_id": "P020",
+  "name": "Grocery Item 20",
+  "category": "Grocery",
+  "unit_price": 259.18,
+  "cost": 173.74
+ },
+ {
+  "product_id": "P021",
+  "name": "Electronics Item 1",
+  "category": "Electronics",
+  "unit_price": 57377.64,
+  "cost": 37195.12
+ },
+ {
+  "product_id": "P022",
+  "name": "Electronics Item 2",
+  "category": "Electronics",
+  "unit_price": 9261.35,
+  "cost": 7211.08
+ },
+ {
+  "product_id": "P023",
+  "name": "Electronics Item 3",
+  "category": "Electronics",
+  "unit_price": 19851.93,
+  "cost": 12271.02
+ },
+ {
+  "product_id": "P024",
+  "name": "Electronics Item 4",
+  "category": "Electronics",
+  "unit_price": 22553.52,
+  "cost": 16844.17
+ },
+ {
+  "product_id": "P025",
+  "name": "Electronics Item 5",
+  "category": "Electronics",
+  "unit_price": 4564.99,
+  "cost": 3419.27
+ },
+ {
+  "product_id": "P026",
+  "name": "Electronics Item 6",
+  "category": "Electronics",
+  "unit_price": 41219.28,
+  "cost": 22769.35
+ },
+ {
+  "product_id": "P027",
+  "name": "Electronics Item 7",
+  "category": "Electronics",
+  "unit_price": 48516.81,
+  "cost": 27540.23
+ },
+ {
+  "product_id": "P028",
+  "name": "Electronics Item 8",
+  "category": "Electronics",
+  "unit_price": 16864.07,
+  "cost": 11953.77
+ },
+ {
+  "product_id": "P029",
+  "name": "Electronics Item 9",
+  "category": "Electronics",
+  "unit_price": 33332.15,
+  "cost": 24325.28
+ },
+ {
+  "product_id": "P030",
+  "name": "Electronics Item 10",
+  "category": "Electronics",
+  "unit_price": 23839.22,
+  "cost": 18720.61
+ },
+ {
+  "product_id": "P031",
+  "name": "Electronics Item 11",
+  "category": "Electronics",
+  "unit_price": 27245.07,
+  "cost": 17104.83
+ },
+ {
+  "product_id": "P032",
+  "name": "Electronics Item 12",
+  "category": "Electronics",
+  "unit_price": 49411.7,
+  "cost": 29931.29
+ },
+ {
+  "product_id": "P033",
+  "name": "Electronics Item 13",
+  "category": "Electronics",
+  "unit_price": 57935.1,
+  "cost": 36854.61
+ },
+ {
+  "product_id": "P034",
+  "name": "Electronics Item 14",
+  "category": "Electronics",
+  "unit_price": 36563.25,
+  "cost": 27306.44
+ },
+ {
+  "product_id": "P035",
+  "name": "Electronics Item 15",
+  "category": "Electronics",
+  "unit_price": 37431.73,
+  "cost": 29945.66
+ },
+ {
+  "product_id": "P036",
+  "name": "Electronics Item 16",
+  "category": "Electronics",
+  "unit_price": 16283.52,
+  "cost": 10380.77
+ },
+ {
+  "product_id": "P037",
+  "name": "Electronics Item 17",
+  "category": "Electronics",
+  "unit_price": 56803.12,
+  "cost": 45685.21
+ },
+ {
+  "product_id": "P038",
+  "name": "Electronics Item 18",
+  "category": "Electronics",
+  "unit_price": 51793.63,
+  "cost": 29099.45
+ },
+ {
+  "product_id": "P039",
+  "name": "Electronics Item 19",
+  "category": "Electronics",
+  "unit_price": 22237,
+  "cost": 18650.35
+ },
+ {
+  "product_id": "P040",
+  "name": "Electronics Item 20",
+  "category": "Electronics",
+  "unit_price": 57434.07,
+  "cost": 48302.88
+ },
+ {
+  "product_id": "P041",
+  "name": "Clothing Item 1",
+  "category": "Clothing",
+  "unit_price": 3624.33,
+  "cost": 2512.98
+ },
+ {
+  "product_id": "P042",
+  "name": "Clothing Item 2",
+  "category": "Clothing",
+  "unit_price": 2629.78,
+  "cost": 1870.11
+ },
+ {
+  "product_id": "P043",
+  "name": "Clothing Item 3",
+  "category": "Clothing",
+  "unit_price": 3245.02,
+  "cost": 2133.13
+ },
+ {
+  "product_id": "P044",
+  "name": "Clothing Item 4",
+  "category": "Clothing",
+  "unit_price": 2230.12,
+  "cost": 1895.36
+ },
+ {
+  "product_id": "P045",
+  "name": "Clothing Item 5",
+  "category": "Clothing",
+  "unit_price": 4625.18,
+  "cost": 2967.29
+ },
+ {
+  "product_id": "P046",
+  "name": "Clothing Item 6",
+  "category": "Clothing",
+  "unit_price": 600.62,
+  "cost": 374.47
+ },
+ {
+  "product_id": "P047",
+  "name": "Clothing Item 7",
+  "category": "Clothing",
+  "unit_price": 2359.01,
+  "cost": 1981.99
+ },
+ {
+  "product_id": "P048",
+  "name": "Clothing Item 8",
+  "category": "Clothing",
+  "unit_price": 3475.14,
+  "cost": 2018.59
+ },
+ {
+  "product_id": "P049",
+  "name": "Clothing Item 9",
+  "category": "Clothing",
+  "unit_price": 372.33,
+  "cost": 227.4
+ },
+ {
+  "product_id": "P050",
+  "name": "Clothing Item 10",
+  "category": "Clothing",
+  "unit_price": 3685.18,
+  "cost": 2105.78
+ },
+ {
+  "product_id": "P051",
+  "name": "Clothing Item 11",
+  "category": "Clothing",
+  "unit_price": 1442.87,
+  "cost": 998.28
+ },
+ {
+  "product_id": "P052",
+  "name": "Clothing Item 12",
+  "category": "Clothing",
+  "unit_price": 3502.3,
+  "cost": 2079.22
+ },
+ {
+  "product_id": "P053",
+  "name": "Clothing Item 13",
+  "category": "Clothing",
+  "unit_price": 641.3,
+  "cost": 355.4
+ },
+ {
+  "product_id": "P054",
+  "name": "Clothing Item 14",
+  "category": "Clothing",
+  "unit_price": 2915.99,
+  "cost": 2335.79
+ },
+ {
+  "product_id": "P055",
+  "name": "Clothing Item 15",
+  "category": "Clothing",
+  "unit_price": 992.57,
+  "cost": 808.14
+ },
+ {
+  "product_id": "P056",
+  "name": "Clothing Item 16",
+  "category": "Clothing",
+  "unit_price": 1092.45,
+  "cost": 644.93
+ },
+ {
+  "product_id": "P057",
+  "name": "Clothing Item 17",
+  "category": "Clothing",
+  "unit_price": 4048.51,
+  "cost": 3190.2
+ },
+ {
+  "product_id": "P058",
+  "name": "Clothing Item 18",
+  "category": "Clothing",
+  "unit_price": 4462.55,
+  "cost": 3290.08
+ },
+ {
+  "product_id": "P059",
+  "name": "Clothing Item 19",
+  "category": "Clothing",
+  "unit_price": 2874.68,
+  "cost": 1871.48
+ },
+ {
+  "product_id": "P060",
+  "name": "Clothing Item 20",
+  "category": "Clothing",
+  "unit_price": 272.18,
+  "cost": 216.32
+ },
+ {
+  "product_id": "P061",
+  "name": "Home Item 1",
+  "category": "Home",
+  "unit_price": 5282.66,
+  "cost": 4243.53
+ },
+ {
+  "product_id": "P062",
+  "name": "Home Item 2",
+  "category": "Home",
+  "unit_price": 2563.28,
+  "cost": 1793.62
+ },
+ {
+  "product_id": "P063",
+  "name": "Home Item 3",
+  "category": "Home",
+  "unit_price": 2586.09,
+  "cost": 2023.95
+ },
+ {
+  "product_id": "P064",
+  "name": "Home Item 4",
+  "category": "Home",
+  "unit_price": 11988.65,
+  "cost": 9129.3
+ },
+ {
+  "product_id": "P065",
+  "name": "Home Item 5",
+  "category": "Home",
+  "unit_price": 8738.2,
+  "cost": 6532.98
+ },
+ {
+  "product_id": "P066",
+  "name": "Home Item 6",
+  "category": "Home",
+  "unit_price": 1448.28,
+  "cost": 1187.88
+ },
+ {
+  "product_id": "P067",
+  "name": "Home Item 7",
+  "category": "Home",
+  "unit_price": 4280.02,
+  "cost": 3388.08
+ },
+ {
+  "product_id": "P068",
+  "name": "Home Item 8",
+  "category": "Home",
+  "unit_price": 7399.25,
+  "cost": 5464.81
+ },
+ {
+  "product_id": "P069",
+  "name": "Home Item 9",
+  "category": "Home",
+  "unit_price": 3900.15,
+  "cost": 2623.82
+ },
+ {
+  "product_id": "P070",
+  "name": "Home Item 10",
+  "category": "Home",
+  "unit_price": 646.24,
+  "cost": 448.22
+ },
+ {
+  "product_id": "P071",
+  "name": "Home Item 11",
+  "category": "Home",
+  "unit_price": 4872.56,
+  "cost": 3245.35
+ },
+ {
+  "product_id": "P072",
+  "name": "Home Item 12",
+  "category": "Home",
+  "unit_price": 3992.61,
+  "cost": 3163.09
+ },
+ {
+  "product_id": "P073",
+  "name": "Home Item 13",
+  "category": "Home",
+  "unit_price": 1403.45,
+  "cost": 1027.34
+ },
+ {
+  "product_id": "P074",
+  "name": "Home Item 14",
+  "category": "Home",
+  "unit_price": 10873.67,
+  "cost": 7004.36
+ },
+ {
+  "product_id": "P075",
+  "name": "Home Item 15",
+  "category": "Home",
+  "unit_price": 3109.47,
+  "cost": 2311.75
+ },
+ {
+  "product_id": "P076",
+  "name": "Home Item 16",
+  "category": "Home",
+  "unit_price": 4972.65,
+  "cost": 3001.24
+ },
+ {
+  "product_id": "P077",
+  "name": "Home Item 17",
+  "category": "Home",
+  "unit_price": 10015.59,
+  "cost": 7777.82
+ },
+ {
+  "product_id": "P078",
+  "name": "Home Item 18",
+  "category": "Home",
+  "unit_price": 9772.3,
+  "cost": 6675.77
+ },
+ {
+  "product_id": "P079",
+  "name": "Home Item 19",
+  "category": "Home",
+  "unit_price": 1359.54,
+  "cost": 890.36
+ },
+ {
+  "product_id": "P080",
+  "name": "Home Item 20",
+  "category": "Home",
+  "unit_price": 8631.31,
+  "cost": 6652.84
+ },
+ {
+  "product_id": "P081",
+  "name": "Beauty Item 1",
+  "category": "Beauty",
+  "unit_price": 2944.57,
+  "cost": 2475.81
+ },
+ {
+  "product_id": "P082",
+  "name": "Beauty Item 2",
+  "category": "Beauty",
+  "unit_price": 2440.18,
+  "cost": 1600.52
+ },
+ {
+  "product_id": "P083",
+  "name": "Beauty Item 3",
+  "category": "Beauty",
+  "unit_price": 813.04,
+  "cost": 595.79
+ },
+ {
+  "product_id": "P084",
+  "name": "Beauty Item 4",
+  "category": "Beauty",
+  "unit_price": 436.69,
+  "cost": 331.92
+ },
+ {
+  "product_id": "P085",
+  "name": "Beauty Item 5",
+  "category": "Beauty",
+  "unit_price": 2241.43,
+  "cost": 1584.41
+ },
+ {
+  "product_id": "P086",
+  "name": "Beauty Item 6",
+  "category": "Beauty",
+  "unit_price": 2721.34,
+  "cost": 2301.13
+ },
+ {
+  "product_id": "P087",
+  "name": "Beauty Item 7",
+  "category": "Beauty",
+  "unit_price": 365.38,
+  "cost": 288.11
+ },
+ {
+  "product_id": "P088",
+  "name": "Beauty Item 8",
+  "category": "Beauty",
+  "unit_price": 521.5,
+  "cost": 416.61
+ },
+ {
+  "product_id": "P089",
+  "name": "Beauty Item 9",
+  "category": "Beauty",
+  "unit_price": 1431.04,
+  "cost": 1125.03
+ },
+ {
+  "product_id": "P090",
+  "name": "Beauty Item 10",
+  "category": "Beauty",
+  "unit_price": 2533.07,
+  "cost": 2129.41
+ },
+ {
+  "product_id": "P091",
+  "name": "Beauty Item 11",
+  "category": "Beauty",
+  "unit_price": 2794.32,
+  "cost": 1657.2
+ },
+ {
+  "product_id": "P092",
+  "name": "Beauty Item 12",
+  "category": "Beauty",
+  "unit_price": 2388.46,
+  "cost": 1644.67
+ },
+ {
+  "product_id": "P093",
+  "name": "Beauty Item 13",
+  "category": "Beauty",
+  "unit_price": 765.01,
+  "cost": 489.99
+ },
+ {
+  "product_id": "P094",
+  "name": "Beauty Item 14",
+  "category": "Beauty",
+  "unit_price": 154.9,
+  "cost": 96.17
+ },
+ {
+  "product_id": "P095",
+  "name": "Beauty Item 15",
+  "category": "Beauty",
+  "unit_price": 1524.53,
+  "cost": 970.46
+ },
+ {
+  "product_id": "P096",
+  "name": "Beauty Item 16",
+  "category": "Beauty",
+  "unit_price": 2448.69,
+  "cost": 1575.17
+ },
+ {
+  "product_id": "P097",
+  "name": "Beauty Item 17",
+  "category": "Beauty",
+  "unit_price": 2802.61,
+  "cost": 2037.98
+ },
+ {
+  "product_id": "P098",
+  "name": "Beauty Item 18",
+  "category": "Beauty",
+  "unit_price": 201.83,
+  "cost": 111.52
+ },
+ {
+  "product_id": "P099",
+  "name": "Beauty Item 19",
+  "category": "Beauty",
+  "unit_price": 2291.38,
+  "cost": 1326.81
+ },
+ {
+  "product_id": "P100",
+  "name": "Beauty Item 20",
+  "category": "Beauty",
+  "unit_price": 1355.35,
+  "cost": 750.65
+ },
+ {
+  "product_id": "P101",
+  "name": "Toys Item 1",
+  "category": "Toys",
+  "unit_price": 1835.89,
+  "cost": 1028.21
+ },
+ {
+  "product_id": "P102",
+  "name": "Toys Item 2",
+  "category": "Toys",
+  "unit_price": 574.31,
+  "cost": 343.99
+ },
+ {
+  "product_id": "P103",
+  "name": "Toys Item 3",
+  "category": "Toys",
+  "unit_price": 452.54,
+  "cost": 368.11
+ },
+ {
+  "product_id": "P104",
+  "name": "Toys Item 4",
+  "category": "Toys",
+  "unit_price": 2821.33,
+  "cost": 1616.06
+ },
+ {
+  "product_id": "P105",
+  "name": "Toys Item 5",
+  "category": "Toys",
+  "unit_price": 2670.76,
+  "cost": 1531.84
+ },
+ {
+  "product_id": "P106",
+  "name": "Toys Item 6",
+  "category": "Toys",
+  "unit_price": 1937.15,
+  "cost": 1175.11
+ },
+ {
+  "product_id": "P107",
+  "name": "Toys Item 7",
+  "category": "Toys",
+  "unit_price": 3944.72,
+  "cost": 3134.36
+ },
+ {
+  "product_id": "P108",
+  "name": "Toys Item 8",
+  "category": "Toys",
+  "unit_price": 1486.12,
+  "cost": 1236.22
+ },
+ {
+  "product_id": "P109",
+  "name": "Toys Item 9",
+  "category": "Toys",
+  "unit_price": 3752.65,
+  "cost": 2857.79
+ },
+ {
+  "product_id": "P110",
+  "name": "Toys Item 10",
+  "category": "Toys",
+  "unit_price": 3411.14,
+  "cost": 2486.53
+ },
+ {
+  "product_id": "P111",
+  "name": "Toys Item 11",
+  "category": "Toys",
+  "unit_price": 1807.02,
+  "cost": 1405.21
+ },
+ {
+  "product_id": "P112",
+  "name": "Toys Item 12",
+  "category": "Toys",
+  "unit_price": 1580.4,
+  "cost": 1020.05
+ },
+ {
+  "product_id": "P113",
+  "name": "Toys Item 13",
+  "category": "Toys",
+  "unit_price": 1913.67,
+  "cost": 1287.88
+ },
+ {
+  "product_id": "P114",
+  "name": "Toys Item 14",
+  "category": "Toys",
+  "unit_price": 2459.15,
+  "cost": 1537.82
+ },
+ {
+  "product_id": "P115",
+  "name": "Toys Item 15",
+  "category": "Toys",
+  "unit_price": 2134.77,
+  "cost": 1184.96
+ },
+ {
+  "product_id": "P116",
+  "name": "Toys Item 16",
+  "category": "Toys",
+  "unit_price": 1494.12,
+  "cost": 1263.06
+ },
+ {
+  "product_id": "P117",
+  "name": "Toys Item 17",
+  "category": "Toys",
+  "unit_price": 2395.28,
+  "cost": 1913.53
+ },
+ {
+  "product_id": "P118",
+  "name": "Toys Item 18",
+  "category": "Toys",
+  "unit_price": 226.9,
+  "cost": 142.13
+ },
+ {
+  "product_id": "P119",
+  "name": "Toys Item 19",
+  "category": "Toys",
+  "unit_price": 2440.21,
+  "cost": 1409.97
+ },
+ {
+  "product_id": "P120",
+  "name": "Toys Item 20",
+  "category": "Toys",
+  "unit_price": 3217.66,
+  "cost": 2275.17
+ }
+]

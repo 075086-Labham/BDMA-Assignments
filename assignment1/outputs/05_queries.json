@@ -1,0 +1,714 @@
+{
+  "file": "05_queries.json",
+  "generated_from": "assignment1/outputs/05_queries.out",
+  "author": "Labham Jain (lj)",
+  "engine": "MongoDB 7.0.50 (mongosh)",
+  "note": "Real output of the script run; $date/$numberLong are Extended-JSON wrappers for ISODate/Long.",
+  "raw_output": [
+    "",
+    "===== Q1 FILTER: delivered UPI orders at store S03 in 2024 (count) =====",
+    "45",
+    "",
+    "===== Q2 FILTER + PROJECTION + SORT + LIMIT: 5 most valuable Delivered orders =====",
+    "[",
+    "  {",
+    "    order_id: 'O01079',",
+    "    customer_id: 'C0320',",
+    "    order_date: ISODate('2023-06-20T00:00:00.000Z'),",
+    "    order_total: 457112.65",
+    "  },",
+    "  {",
+    "    order_id: 'O00876',",
+    "    customer_id: 'C0416',",
+    "    order_date: ISODate('2024-06-12T00:00:00.000Z'),",
+    "    order_total: 454753.47",
+    "  },",
+    "  {",
+    "    order_id: 'O01080',",
+    "    customer_id: 'C0473',",
+    "    order_date: ISODate('2024-11-06T00:00:00.000Z'),",
+    "    order_total: 381941.13",
+    "  },",
+    "  {",
+    "    order_id: 'O02895',",
+    "    customer_id: 'C0427',",
+    "    order_date: ISODate('2024-03-24T00:00:00.000Z'),",
+    "    order_total: 356417.12",
+    "  },",
+    "  {",
+    "    order_id: 'O01410',",
+    "    customer_id: 'C0496',",
+    "    order_date: ISODate('2023-07-11T00:00:00.000Z'),",
+    "    order_total: 344265.42",
+    "  }",
+    "]",
+    "",
+    "===== Q3 COUNT per status =====",
+    "[",
+    "  {",
+    "    _id: 'Delivered',",
+    "    orders: 2570",
+    "  },",
+    "  {",
+    "    _id: 'Cancelled',",
+    "    orders: 220",
+    "  },",
+    "  {",
+    "    _id: 'Returned',",
+    "    orders: 135",
+    "  }",
+    "]",
+    "",
+    "===== Q4 COMPARISON + ARRAY query: Electronics products priced above 30000 (sorted, projected) =====",
+    "[",
+    "  {",
+    "    product_id: 'P033',",
+    "    name: 'Electronics Item 13',",
+    "    unit_price: 57935.1",
+    "  },",
+    "  {",
+    "    product_id: 'P040',",
+    "    name: 'Electronics Item 20',",
+    "    unit_price: 57434.07",
+    "  },",
+    "  {",
+    "    product_id: 'P021',",
+    "    name: 'Electronics Item 1',",
+    "    unit_price: 57377.64",
+    "  },",
+    "  {",
+    "    product_id: 'P037',",
+    "    name: 'Electronics Item 17',",
+    "    unit_price: 56803.12",
+    "  },",
+    "  {",
+    "    product_id: 'P038',",
+    "    name: 'Electronics Item 18',",
+    "    unit_price: 51793.63",
+    "  },",
+    "  {",
+    "    product_id: 'P032',",
+    "    name: 'Electronics Item 12',",
+    "    unit_price: 49411.7",
+    "  },",
+    "  {",
+    "    product_id: 'P027',",
+    "    name: 'Electronics Item 7',",
+    "    unit_price: 48516.81",
+    "  },",
+    "  {",
+    "    product_id: 'P026',",
+    "    name: 'Electronics Item 6',",
+    "    unit_price: 41219.28",
+    "  },",
+    "  {",
+    "    product_id: 'P035',",
+    "    name: 'Electronics Item 15',",
+    "    unit_price: 37431.73",
+    "  },",
+    "  {",
+    "    product_id: 'P034',",
+    "    name: 'Electronics Item 14',",
+    "    unit_price: 36563.25",
+    "  },",
+    "  {",
+    "    product_id: 'P029',",
+    "    name: 'Electronics Item 9',",
+    "    unit_price: 33332.15",
+    "  }",
+    "]",
+    "",
+    "===== Q5 EMBEDDED ARRAY: orders containing a line with qty >= 4 (count) and one sample =====",
+    "1259",
+    "{",
+    "  order_id: 'O00211',",
+    "  lines: [",
+    "    {",
+    "      product_id: 'P089',",
+    "      qty: 4,",
+    "      unit_price: 1431.04,",
+    "      line_total: 5724.16",
+    "    },",
+    "    {",
+    "      product_id: 'P033',",
+    "      qty: 4,",
+    "      unit_price: 57935.1,",
+    "      line_total: 231740.4",
+    "    }",
+    "  ]",
+    "}",
+    "",
+    "===== Q6 REFERENCE ($lookup orders -> customers): top 5 customers by Delivered revenue =====",
+    "[",
+    "  {",
+    "    orders: 9,",
+    "    customer_id: 'C0496',",
+    "    name: 'Saanvi Gupta',",
+    "    city: 'Mumbai',",
+    "    tier: 'Silver',",
+    "    revenue: 1008421.8",
+    "  },",
+    "  {",
+    "    orders: 7,",
+    "    customer_id: 'C0473',",
+    "    name: 'Arjun Joshi',",
+    "    city: 'Jaipur',",
+    "    tier: 'Gold',",
+    "    revenue: 810859.94",
+    "  },",
+    "  {",
+    "    orders: 10,",
+    "    customer_id: 'C0439',",
+    "    name: 'Riya Singh',",
+    "    city: 'Jaipur',",
+    "    tier: 'Silver',",
+    "    revenue: 756306.05",
+    "  },",
+    "  {",
+    "    orders: 7,",
+    "    customer_id: 'C0493',",
+    "    name: 'Aditya Singh',",
+    "    city: 'Hyderabad',",
+    "    tier: 'Bronze',",
+    "    revenue: 751128.52",
+    "  },",
+    "  {",
+    "    orders: 9,",
+    "    customer_id: 'C0002',",
+    "    name: 'Aarav Mehta',",
+    "    city: 'Chennai',",
+    "    tier: 'Bronze',",
+    "    revenue: 740474.56",
+    "  }",
+    "]",
+    "",
+    "===== Q7 EMBEDDED + REFERENCE ($unwind lines, $lookup products): revenue by product category (Delivered) =====",
+    "[",
+    "  {",
+    "    units: 2553,",
+    "    category: 'Electronics',",
+    "    revenue: 84805848.86",
+    "  },",
+    "  {",
+    "    units: 2392,",
+    "    category: 'Home',",
+    "    revenue: 13435583.45",
+    "  },",
+    "  {",
+    "    units: 2397,",
+    "    category: 'Clothing',",
+    "    revenue: 5756087.98",
+    "  },",
+    "  {",
+    "    units: 2395,",
+    "    category: 'Toys',",
+    "    revenue: 4956489.25",
+    "  },",
+    "  {",
+    "    units: 2254,",
+    "    category: 'Beauty',",
+    "    revenue: 3747749.01",
+    "  },",
+    "  {",
+    "    units: 2319,",
+    "    category: 'Grocery',",
+    "    revenue: 383754.48",
+    "  }",
+    "]",
+    "",
+    "===== Q8 REFERENCE ($lookup orders -> stores): orders and revenue by region =====",
+    "[",
+    "  {",
+    "    orders: 980,",
+    "    region: 'South',",
+    "    revenue: 42996588.23",
+    "  },",
+    "  {",
+    "    orders: 633,",
+    "    region: 'North',",
+    "    revenue: 29308049.27",
+    "  },",
+    "  {",
+    "    orders: 622,",
+    "    region: 'West',",
+    "    revenue: 26857585.29",
+    "  },",
+    "  {",
+    "    orders: 335,",
+    "    region: 'East',",
+    "    revenue: 13923290.24",
+    "  }",
+    "]",
+    "",
+    "===== Q9 Monthly Delivered revenue, 2024 (date operators) =====",
+    "[",
+    "  {",
+    "    orders: 117,",
+    "    month: 1,",
+    "    revenue: 4411729.79",
+    "  },",
+    "  {",
+    "    orders: 92,",
+    "    month: 2,",
+    "    revenue: 2764279.84",
+    "  },",
+    "  {",
+    "    orders: 93,",
+    "    month: 3,",
+    "    revenue: 4737043.37",
+    "  },",
+    "  {",
+    "    orders: 124,",
+    "    month: 4,",
+    "    revenue: 4733002.59",
+    "  },",
+    "  {",
+    "    orders: 105,",
+    "    month: 5,",
+    "    revenue: 3870849.09",
+    "  },",
+    "  {",
+    "    orders: 134,",
+    "    month: 6,",
+    "    revenue: 6994967.65",
+    "  },",
+    "  {",
+    "    orders: 113,",
+    "    month: 7,",
+    "    revenue: 5336449.51",
+    "  },",
+    "  {",
+    "    orders: 116,",
+    "    month: 8,",
+    "    revenue: 4701265.73",
+    "  },",
+    "  {",
+    "    orders: 94,",
+    "    month: 9,",
+    "    revenue: 3795077.21",
+    "  },",
+    "  {",
+    "    orders: 107,",
+    "    month: 10,",
+    "    revenue: 5604286.5",
+    "  },",
+    "  {",
+    "    orders: 108,",
+    "    month: 11,",
+    "    revenue: 5155374.61",
+    "  },",
+    "  {",
+    "    orders: 97,",
+    "    month: 12,",
+    "    revenue: 3981792.78",
+    "  }",
+    "]",
+    "",
+    "===== Q10 Customers with NO orders (anti-join with $lookup) =====",
+    "customers without any order: 1  (of 500 customers)",
+    "",
+    "===== Q11 Quarantined orders by reason (audit of what cleaning set aside) =====",
+    "[",
+    "  {",
+    "    _id: 'unknown_customer',",
+    "    n: 19",
+    "  },",
+    "  {",
+    "    _id: 'unknown_product',",
+    "    n: 17",
+    "  },",
+    "  {",
+    "    _id: 'non_positive_qty',",
+    "    n: 15",
+    "  },",
+    "  {",
+    "    _id: 'future_order_date',",
+    "    n: 14",
+    "  },",
+    "  {",
+    "    _id: 'unknown_store',",
+    "    n: 12",
+    "  }",
+    "]",
+    "",
+    "===== Q12 Validator test: inserting an invalid order must be rejected =====",
+    "Rejected as expected: code 121 - Document failed validation",
+    ""
+  ],
+  "sections": [
+    {
+      "title": "Q1 FILTER: delivered UPI orders at store S03 in 2024 (count)",
+      "items": [
+        45
+      ]
+    },
+    {
+      "title": "Q2 FILTER + PROJECTION + SORT + LIMIT: 5 most valuable Delivered orders",
+      "items": [
+        [
+          {
+            "order_id": "O01079",
+            "customer_id": "C0320",
+            "order_date": {
+              "$date": "2023-06-20T00:00:00.000Z"
+            },
+            "order_total": 457112.65
+          },
+          {
+            "order_id": "O00876",
+            "customer_id": "C0416",
+            "order_date": {
+              "$date": "2024-06-12T00:00:00.000Z"
+            },
+            "order_total": 454753.47
+          },
+          {
+            "order_id": "O01080",
+            "customer_id": "C0473",
+            "order_date": {
+              "$date": "2024-11-06T00:00:00.000Z"
+            },
+            "order_total": 381941.13
+          },
+          {
+            "order_id": "O02895",
+            "customer_id": "C0427",
+            "order_date": {
+              "$date": "2024-03-24T00:00:00.000Z"
+            },
+            "order_total": 356417.12
+          },
+          {
+            "order_id": "O01410",
+            "customer_id": "C0496",
+            "order_date": {
+              "$date": "2023-07-11T00:00:00.000Z"
+            },
+            "order_total": 344265.42
+          }
+        ]
+      ]
+    },
+    {
+      "title": "Q3 COUNT per status",
+      "items": [
+        [
+          {
+            "_id": "Delivered",
+            "orders": 2570
+          },
+          {
+            "_id": "Cancelled",
+            "orders": 220
+          },
+          {
+            "_id": "Returned",
+            "orders": 135
+          }
+        ]
+      ]
+    },
+    {
+      "title": "Q4 COMPARISON + ARRAY query: Electronics products priced above 30000 (sorted, projected)",
+      "items": [
+        [
+          {
+            "product_id": "P033",
+            "name": "Electronics Item 13",
+            "unit_price": 57935.1
+          },
+          {
+            "product_id": "P040",
+            "name": "Electronics Item 20",
+            "unit_price": 57434.07
+          },
+          {
+            "product_id": "P021",
+            "name": "Electronics Item 1",
+            "unit_price": 57377.64
+          },
+          {
+            "product_id": "P037",
+            "name": "Electronics Item 17",
+            "unit_price": 56803.12
+          },
+          {
+            "product_id": "P038",
+            "name": "Electronics Item 18",
+            "unit_price": 51793.63
+          },
+          {
+            "product_id": "P032",
+            "name": "Electronics Item 12",
+            "unit_price": 49411.7
+          },
+          {
+            "product_id": "P027",
+            "name": "Electronics Item 7",
+            "unit_price": 48516.81
+          },
+          {
+            "product_id": "P026",
+            "name": "Electronics Item 6",
+            "unit_price": 41219.28
+          },
+          {
+            "product_id": "P035",
+            "name": "Electronics Item 15",
+            "unit_price": 37431.73
+          },
+          {
+            "product_id": "P034",
+            "name": "Electronics Item 14",
+            "unit_price": 36563.25
+          },
+          {
+            "product_id": "P029",
+            "name": "Electronics Item 9",
+            "unit_price": 33332.15
+          }
+        ]
+      ]
+    },
+    {
+      "title": "Q5 EMBEDDED ARRAY: orders containing a line with qty >= 4 (count) and one sample",
+      "items": [
+        1259,
+        {
+          "order_id": "O00211",
+          "lines": [
+            {
+              "product_id": "P089",
+              "qty": 4,
+              "unit_price": 1431.04,
+              "line_total": 5724.16
+            },
+            {
+              "product_id": "P033",
+              "qty": 4,
+              "unit_price": 57935.1,
+              "line_total": 231740.4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Q6 REFERENCE ($lookup orders -> customers): top 5 customers by Delivered revenue",
+      "items": [
+        [
+          {
+            "orders": 9,
+            "customer_id": "C0496",
+            "name": "Saanvi Gupta",
+            "city": "Mumbai",
+            "tier": "Silver",
+            "revenue": 1008421.8
+          },
+          {
+            "orders": 7,
+            "customer_id": "C0473",
+            "name": "Arjun Joshi",
+            "city": "Jaipur",
+            "tier": "Gold",
+            "revenue": 810859.94
+          },
+          {
+            "orders": 10,
+            "customer_id": "C0439",
+            "name": "Riya Singh",
+            "city": "Jaipur",
+            "tier": "Silver",
+            "revenue": 756306.05
+          },
+          {
+            "orders": 7,
+            "customer_id": "C0493",
+            "name": "Aditya Singh",
+            "city": "Hyderabad",
+            "tier": "Bronze",
+            "revenue": 751128.52
+          },
+          {
+            "orders": 9,
+            "customer_id": "C0002",
+            "name": "Aarav Mehta",
+            "city": "Chennai",
+            "tier": "Bronze",
+            "revenue": 740474.56
+          }
+        ]
+      ]
+    },
+    {
+      "title": "Q7 EMBEDDED + REFERENCE ($unwind lines, $lookup products): revenue by product category (Delivered)",
+      "items": [
+        [
+          {
+            "units": 2553,
+            "category": "Electronics",
+            "revenue": 84805848.86
+          },
+          {
+            "units": 2392,
+            "category": "Home",
+            "revenue": 13435583.45
+          },
+          {
+            "units": 2397,
+            "category": "Clothing",
+            "revenue": 5756087.98
+          },
+          {
+            "units": 2395,
+            "category": "Toys",
+            "revenue": 4956489.25
+          },
+          {
+            "units": 2254,
+            "category": "Beauty",
+            "revenue": 3747749.01
+          },
+          {
+            "units": 2319,
+            "category": "Grocery",
+            "revenue": 383754.48
+          }
+        ]
+      ]
+    },
+    {
+      "title": "Q8 REFERENCE ($lookup orders -> stores): orders and revenue by region",
+      "items": [
+        [
+          {
+            "orders": 980,
+            "region": "South",
+            "revenue": 42996588.23
+          },
+          {
+            "orders": 633,
+            "region": "North",
+            "revenue": 29308049.27
+          },
+          {
+            "orders": 622,
+            "region": "West",
+            "revenue": 26857585.29
+          },
+          {
+            "orders": 335,
+            "region": "East",
+            "revenue": 13923290.24
+          }
+        ]
+      ]
+    },
+    {
+      "title": "Q9 Monthly Delivered revenue, 2024 (date operators)",
+      "items": [
+        [
+          {
+            "orders": 117,
+            "month": 1,
+            "revenue": 4411729.79
+          },
+          {
+            "orders": 92,
+            "month": 2,
+            "revenue": 2764279.84
+          },
+          {
+            "orders": 93,
+            "month": 3,
+            "revenue": 4737043.37
+          },
+          {
+            "orders": 124,
+            "month": 4,
+            "revenue": 4733002.59
+          },
+          {
+            "orders": 105,
+            "month": 5,
+            "revenue": 3870849.09
+          },
+          {
+            "orders": 134,
+            "month": 6,
+            "revenue": 6994967.65
+          },
+          {
+            "orders": 113,
+            "month": 7,
+            "revenue": 5336449.51
+          },
+          {
+            "orders": 116,
+            "month": 8,
+            "revenue": 4701265.73
+          },
+          {
+            "orders": 94,
+            "month": 9,
+            "revenue": 3795077.21
+          },
+          {
+            "orders": 107,
+            "month": 10,
+            "revenue": 5604286.5
+          },
+          {
+            "orders": 108,
+            "month": 11,
+            "revenue": 5155374.61
+          },
+          {
+            "orders": 97,
+            "month": 12,
+            "revenue": 3981792.78
+          }
+        ]
+      ]
+    },
+    {
+      "title": "Q10 Customers with NO orders (anti-join with $lookup)",
+      "items": [
+        "customers without any order: 1  (of 500 customers)"
+      ]
+    },
+    {
+      "title": "Q11 Quarantined orders by reason (audit of what cleaning set aside)",
+      "items": [
+        [
+          {
+            "_id": "unknown_customer",
+            "n": 19
+          },
+          {
+            "_id": "unknown_product",
+            "n": 17
+          },
+          {
+            "_id": "non_positive_qty",
+            "n": 15
+          },
+          {
+            "_id": "future_order_date",
+            "n": 14
+          },
+          {
+            "_id": "unknown_store",
+            "n": 12
+          }
+        ]
+      ]
+    },
+    {
+      "title": "Q12 Validator test: inserting an invalid order must be rejected",
+      "items": [
+        "Rejected as expected: code 121 - Document failed validation"
+      ]
+    }
+  ]
+}

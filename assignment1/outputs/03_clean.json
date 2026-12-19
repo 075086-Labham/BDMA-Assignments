@@ -1,0 +1,77 @@
+{
+  "file": "03_clean.json",
+  "generated_from": "assignment1/outputs/03_clean.out",
+  "author": "Labham Jain (lj)",
+  "engine": "MongoDB 7.0.50 (mongosh)",
+  "note": "Real output of the script run; $date/$numberLong are Extended-JSON wrappers for ISODate/Long.",
+  "raw_output": [
+    "{",
+    "  'products.category_normalised': 12,",
+    "  'products.negative_price_made_positive': 4,",
+    "  'customers.email_missing_retained_as_null': 35,",
+    "  'customers.loyalty_tier_missing_set_Unassigned': 20,",
+    "  'customers.future_joined_set_null': 10,",
+    "  'customers.duplicate_removed': 12,",
+    "  'orders.line_qty_cast_to_int': 30,",
+    "  'orders.payment_missing_set_Unknown': 18,",
+    "  'orders.order_total_cast_to_number': 39,",
+    "  'orders.date_reformatted_dd/mm/yyyy': 16,",
+    "  'orders.status_normalised': 30,",
+    "  'orders.payment_normalised': 59,",
+    "  'orders.quarantined_reason.unknown_customer': 19,",
+    "  'orders.quarantined_reason.unknown_product': 17,",
+    "  'orders.quarantined_reason.future_order_date': 14,",
+    "  'orders.total_recomputed_from_lines': 22,",
+    "  'orders.quarantined_reason.non_positive_qty': 15,",
+    "  'orders.quarantined_reason.unknown_store': 12,",
+    "  'orders.exact_duplicate_removed': 25,",
+    "  'orders.quarantined_total': 75,",
+    "  final_counts: {",
+    "    stores: 8,",
+    "    customers: 500,",
+    "    products: 120,",
+    "    orders: 2925,",
+    "    orders_quarantine: 75",
+    "  }",
+    "}",
+    "Indexes + $jsonSchema validator applied to orders",
+    ""
+  ],
+  "sections": [
+    {
+      "title": null,
+      "items": [
+        {
+          "products.category_normalised": 12,
+          "products.negative_price_made_positive": 4,
+          "customers.email_missing_retained_as_null": 35,
+          "customers.loyalty_tier_missing_set_Unassigned": 20,
+          "customers.future_joined_set_null": 10,
+          "customers.duplicate_removed": 12,
+          "orders.line_qty_cast_to_int": 30,
+          "orders.payment_missing_set_Unknown": 18,
+          "orders.order_total_cast_to_number": 39,
+          "orders.date_reformatted_dd/mm/yyyy": 16,
+          "orders.status_normalised": 30,
+          "orders.payment_normalised": 59,
+          "orders.quarantined_reason.unknown_customer": 19,
+          "orders.quarantined_reason.unknown_product": 17,
+          "orders.quarantined_reason.future_order_date": 14,
+          "orders.total_recomputed_from_lines": 22,
+          "orders.quarantined_reason.non_positive_qty": 15,
+          "orders.quarantined_reason.unknown_store": 12,
+          "orders.exact_duplicate_removed": 25,
+          "orders.quarantined_total": 75,
+          "final_counts": {
+            "stores": 8,
+            "customers": 500,
+            "products": 120,
+            "orders": 2925,
+            "orders_quarantine": 75
+          }
+        },
+        "Indexes + $jsonSchema validator applied to orders"
+      ]
+    }
+  ]
+}

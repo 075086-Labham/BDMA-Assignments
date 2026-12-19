@@ -1,0 +1,109 @@
+{
+  "file": "sample_documents.json",
+  "generated_from": "assignment1/outputs/sample_documents.out",
+  "author": "Labham Jain (lj)",
+  "engine": "MongoDB 7.0.50 (mongosh)",
+  "note": "Real output of the script run; $date/$numberLong are Extended-JSON wrappers for ISODate/Long.",
+  "raw_output": [
+    "{",
+    "  store_id: 'S01',",
+    "  city: 'Delhi',",
+    "  region: 'North',",
+    "  opened: '2014-03-01'",
+    "}",
+    "{",
+    "  customer_id: 'C0042',",
+    "  name: 'Ishaan Joshi',",
+    "  email: 'user42@example.com',",
+    "  city: 'Jaipur',",
+    "  joined: ISODate('2022-09-27T00:00:00.000Z'),",
+    "  loyalty_tier: 'Gold'",
+    "}",
+    "{",
+    "  product_id: 'P081',",
+    "  name: 'Beauty Item 1',",
+    "  category: 'Beauty',",
+    "  unit_price: 2944.57,",
+    "  cost: 2475.81",
+    "}",
+    "{",
+    "  order_id: 'O00211',",
+    "  customer_id: 'C0086',",
+    "  store_id: 'S04',",
+    "  order_date: ISODate('2023-01-16T00:00:00.000Z'),",
+    "  payment_method: 'Card',",
+    "  status: 'Delivered',",
+    "  lines: [",
+    "    {",
+    "      product_id: 'P089',",
+    "      qty: 4,",
+    "      unit_price: 1431.04,",
+    "      line_total: 5724.16",
+    "    },",
+    "    {",
+    "      product_id: 'P033',",
+    "      qty: 4,",
+    "      unit_price: 57935.1,",
+    "      line_total: 231740.4",
+    "    }",
+    "  ],",
+    "  order_total: 237464.56",
+    "}",
+    ""
+  ],
+  "sections": [
+    {
+      "title": null,
+      "items": [
+        {
+          "store_id": "S01",
+          "city": "Delhi",
+          "region": "North",
+          "opened": "2014-03-01"
+        },
+        {
+          "customer_id": "C0042",
+          "name": "Ishaan Joshi",
+          "email": "user42@example.com",
+          "city": "Jaipur",
+          "joined": {
+            "$date": "2022-09-27T00:00:00.000Z"
+          },
+          "loyalty_tier": "Gold"
+        },
+        {
+          "product_id": "P081",
+          "name": "Beauty Item 1",
+          "category": "Beauty",
+          "unit_price": 2944.57,
+          "cost": 2475.81
+        },
+        {
+          "order_id": "O00211",
+          "customer_id": "C0086",
+          "store_id": "S04",
+          "order_date": {
+            "$date": "2023-01-16T00:00:00.000Z"
+          },
+          "payment_method": "Card",
+          "status": "Delivered",
+          "lines": [
+            {
+              "product_id": "P089",
+              "qty": 4,
+              "unit_price": 1431.04,
+              "line_total": 5724.16
+            },
+            {
+              "product_id": "P033",
+              "qty": 4,
+              "unit_price": 57935.1,
+              "line_total": 231740.4
+            }
+          ],
+          "order_total": 237464.56
+        }
+      ]
+    }
+  ]
+}

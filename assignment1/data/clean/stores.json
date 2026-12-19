@@ -1,0 +1,50 @@
+[
+ {
+  "store_id": "S01",
+  "city": "Delhi",
+  "region": "North",
+  "opened": "2014-03-01"
+ },
+ {
+  "store_id": "S02",
+  "city": "Mumbai",
+  "region": "West",
+  "opened": "2016-09-01"
+ },
+ {
+  "store_id": "S03",
+  "city": "Bengaluru",
+  "region": "South",
+  "opened": "2010-09-01"
+ },
+ {
+  "store_id": "S04",
+  "city": "Kolkata",
+  "region": "East",
+  "opened": "2018-01-01"
+ },
+ {
+  "store_id": "S05",
+  "city": "Chennai",
+  "region": "South",
+  "opened": "2015-07-01"
+ },
+ {
+  "store_id": "S06",
+  "city": "Pune",
+  "region": "West",
+  "opened": "2010-12-01"
+ },
+ {
+  "store_id": "S07",
+  "city": "Jaipur",
+  "region": "North",
+  "opened": "2019-08-01"
+ },
+ {
+  "store_id": "S08",
+  "city": "Hyderabad",
+  "region": "South",
+  "opened": "2013-08-01"
+ }
+]

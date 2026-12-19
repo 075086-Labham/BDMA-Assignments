@@ -1,0 +1,40 @@
+{
+  "file": "01_load_raw.json",
+  "generated_from": "assignment1/outputs/01_load_raw.out",
+  "author": "Labham Jain (lj)",
+  "engine": "MongoDB 7.0.50 (mongosh)",
+  "note": "Real output of the script run; $date/$numberLong are Extended-JSON wrappers for ISODate/Long.",
+  "raw_output": [
+    "stores_raw inserted: 8",
+    "customers_raw inserted: 512",
+    "products_raw inserted: 120",
+    "orders_raw inserted: 3025",
+    "",
+    "Collections now in retail_a1:",
+    "[",
+    "  'customers_raw',",
+    "  'stores_raw',",
+    "  'products_raw',",
+    "  'orders_raw'",
+    "]",
+    ""
+  ],
+  "sections": [
+    {
+      "title": null,
+      "items": [
+        "stores_raw inserted: 8",
+        "customers_raw inserted: 512",
+        "products_raw inserted: 120",
+        "orders_raw inserted: 3025",
+        "Collections now in retail_a1:",
+        [
+          "customers_raw",
+          "stores_raw",
+          "products_raw",
+          "orders_raw"
+        ]
+      ]
+    }
+  ]
+}

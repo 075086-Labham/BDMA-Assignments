@@ -1,0 +1,97 @@
+{
+  "file": "04_validate_after.json",
+  "generated_from": "assignment1/outputs/04_validate_after.out",
+  "author": "Labham Jain (lj)",
+  "engine": "MongoDB 7.0.50 (mongosh)",
+  "note": "Real output of the script run; $date/$numberLong are Extended-JSON wrappers for ISODate/Long.",
+  "raw_output": [
+    "{",
+    "  row_counts: {",
+    "    stores: 8,",
+    "    customers: 500,",
+    "    products: 120,",
+    "    orders: 2925",
+    "  },",
+    "  duplicate_order_ids: 0,",
+    "  surplus_duplicate_order_rows: 0,",
+    "  duplicate_customers_by_name_city_joined: 0,",
+    "  duplicate_customer_ids: 0,",
+    "  missing: {",
+    "    customers_email: 35,",
+    "    customers_loyalty_tier: 0,",
+    "    orders_payment_method: 0",
+    "  },",
+    "  type_issues: {",
+    "    order_total_not_numeric: 0,",
+    "    line_qty_not_numeric: 0",
+    "  },",
+    "  product_category_not_in_allowed_list: 0,",
+    "  distinct_product_categories: 6,",
+    "  payment_not_in_allowed_list: 0,",
+    "  status_not_in_allowed_list: 0,",
+    "  invalid_ranges: {",
+    "    line_qty_le_0: 0,",
+    "    product_unit_price_le_0: 0",
+    "  },",
+    "  dates: {",
+    "    order_date_not_a_date_type: 0,",
+    "    order_date_after_today_2026_12_18: 0,",
+    "    customer_joined_in_future: 0",
+    "  },",
+    "  broken_references: {",
+    "    orders_with_unknown_customer: 0,",
+    "    orders_with_unknown_store: 0,",
+    "    orders_with_unknown_product: 0",
+    "  },",
+    "  orders_total_not_equal_sum_of_lines: 0",
+    "}",
+    ""
+  ],
+  "sections": [
+    {
+      "title": null,
+      "items": [
+        {
+          "row_counts": {
+            "stores": 8,
+            "customers": 500,
+            "products": 120,
+            "orders": 2925
+          },
+          "duplicate_order_ids": 0,
+          "surplus_duplicate_order_rows": 0,
+          "duplicate_customers_by_name_city_joined": 0,
+          "duplicate_customer_ids": 0,
+          "missing": {
+            "customers_email": 35,
+            "customers_loyalty_tier": 0,
+            "orders_payment_method": 0
+          },
+          "type_issues": {
+            "order_total_not_numeric": 0,
+            "line_qty_not_numeric": 0
+          },
+          "product_category_not_in_allowed_list": 0,
+          "distinct_product_categories": 6,
+          "payment_not_in_allowed_list": 0,
+          "status_not_in_allowed_list": 0,
+          "invalid_ranges": {
+            "line_qty_le_0": 0,
+            "product_unit_price_le_0": 0
+          },
+          "dates": {
+            "order_date_not_a_date_type": 0,
+            "order_date_after_today_2026_12_18": 0,
+            "customer_joined_in_future": 0
+          },
+          "broken_references": {
+            "orders_with_unknown_customer": 0,
+            "orders_with_unknown_store": 0,
+            "orders_with_unknown_product": 0
+          },
+          "orders_total_not_equal_sum_of_lines": 0
+        }
+      ]
+    }
+  ]
+}
